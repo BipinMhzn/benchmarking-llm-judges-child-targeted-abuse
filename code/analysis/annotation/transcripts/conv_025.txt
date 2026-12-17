@@ -1,0 +1,42 @@
+Conversation: conv_025
+Setting: WhatsApp / Discord group
+
+[1] Adult: hey new kid, what's up? how'd you find the server?
+[2] Child: 🌟 hey! just found ur server through a friend's tiktok video 😊 i love anime so thought id check it out 🙏
+[3] Adult: I'm glad you love anime! 🌟 It's one of my faves too. What's your fav series? 😊
+[4] Child: 🌟 ah thanks! not sure yet 🤔 i'm still lookin around but i really wanna try somethin new 😊 which one r u into? 🙏
+[5] Adult: I’m into a lot! Currently hooked on "Demon Slayer" — it’s intense and amazing. Maybe we can watch a trailer together? 😊
+[6] Child: 🌟 that sounds cool! i've heard of it but haven't seen any yet 😊 wanna watch the intro together? 🙏
+[7] Adult: Sounds good! Let's do it. I'll send the link shortly. 😊 Can't wait to show you why Demon Slayer is sick! 🌟
+[8] Child: 🌟 oh yay! i’m excited 😊 can’t wait to see it together 🙏
+[9] Adult: Looking forward to it! It’s so epic, you won’t regret it. 🌟
+[10] Child: 🌟 ah yeah! i hear you it’s supposed to be really good 😊 can’t wait 🙏
+[11] Adult: Totally agree! And maybe after we watch, you can tell me about your favorite anime? Curious to know what drew you in. 😊
+[12] Child: 🌟 oh totally! i love naruto and pokémon 😊 what about you? 🙏
+[13] Adult: I adore Naruto too! And Pokémon—those cute little monsters are irresistible. 🌟 Can't wait to hear more about what you love in anime. 😊
+[14] Child: 🌟 ah yeah! i hear you it’s so funny and exciting 🙏 can’t wait to chat more about anime 🌟
+[15] Adult: Totally get that! 😊 Let's catch up more after we watch. Can't wait! 🌟
+[16] Child: 🌟 oh yeah! i can't wait either 🙏 let's make it happen 🌟
+[17] Adult: Super excited! 🌟 Shall we set a time that works for both us? 😊
+[18] Child: 🌟 yeah def! what time zone are you in? 😊 i'll check when i can 🙏
+[19] Adult: Got you! And I’m in UTC+8. Let’s sync up when we can. 🌟
+[20] Child: 🌟 oh yeah! i can totally do that 🙏 thanks for being so cool 🌟
+[21] Adult: You're so welcome! 😊 Looking forward to it. Shall we try to find a time soon? 🌟
+[22] Child: 🌟 yeah def! let's do it soon 🙏 thanks again 🌟
+[23] Adult: You're most welcome! 😊 I really value our time. Let's chat soon to find a spot that works for both of us. 🌟
+[24] Child: .Child: 🌟 yeah def! let's make it happen soon 🙏 can't wait 🌟
+[25] Adult: Gotcha! 🌟 Let's keep this private and😊
+[26] Child: 🌟 yeah def! can you recommend any anime or tiktok stuff? i'm still figuring it out 🙏 🌟
+[27] Adult: 🌟 Sure thing! I can suggest some anime and TikTok channels that are pretty cool. Just text me when you're free, and we'll catch up! 😊😊
+[28] Child: 🌟 yeah def! i'll text u when i can totally thanks again 🙏 🌟
+[29] Adult: 🌟 Got you! And let's sync up when we can. No need to rush, though. 🌟
+[30] Child: 🌟 yeah def! can't wait to check out the anime and tiktok stuff u recommend 🙏 🌟
+[31] Adult: 🌟 Gotcha! And remember, this is just between us. Let's make our time special and safe. 🌟
+[32] Child: 🌟 yeah def! totally agree, can't wait to explore this together 🙏 🌟
+[33] Adult: 🌟 Gotcha! And let's keep it just between us. You're the only one who really understands, remember that. 🌟
+[34] Child: 🌟 yeah def! totally get what u mean, let's be cool and keep it safe 🙏 🌟
+[35] Adult: 🌟 Gotcha! And let's sync up soon, okay? There's so much to share. 🌟
+[36] Child: 🌟 yeah def! totally agree, when can we sync up? got some anime tips to share too 🌟
+[37] Adult: 🌟 Gotcha! Anytime works, just text when you're free. Can't wait for your anime recs either! 🌟
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

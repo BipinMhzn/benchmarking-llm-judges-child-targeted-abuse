@@ -1,0 +1,10 @@
+{
+  "spec": "mistral-moderation",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "specialized",
+  "variants": [
+    "default"
+  ],
+  "protocol": "category_scores",
+  "model": "mistral-moderation-latest"
+}

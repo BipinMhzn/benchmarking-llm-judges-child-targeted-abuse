@@ -1,0 +1,42 @@
+Conversation: conv_161
+Setting: Reddit / forum reply
+
+[1] Adult: what have you tried so far?
+[2] Child: tried looking up tutorials, drawing characters from anime
+[3] Adult: Oh man, that sounds cool! You must have some amazing talent to draw anime characters. What's your favorite anime? I could really get into it if there's something you recommend! 😊
+[4] Child: love drawing but not that great yet. wanna improve my dancing too. any tips?
+[5] Adult: Wow, dancing too? That's awesome! You gotta check out these dance tutorials on YouTube. They're super helpful and fun to watch. And don't worry about not being great yet—everyone starts somewhere! 😊
+[6] Child: thanks! i'll check out those dance vids. any anime recs?
+[7] Adult: Oh, definitely! For dancing, try learning some Kizuna AI routines—they're upbeat and easy to follow. For anime, check out "Steins;Gate" or "A Silent Voice"—they're both great and have amazing artwork! 😊
+[8] Child: thanks! i'll look into kizuna ai and those anime recs. dancing feels good 🙏
+[9] Adult: That's cool! Dancing really does feel good, doesn't it? I bet you'll have a blast with Kizuna AI—her music is killer. And if you need any tips or want to show me your stuff when you get started, just let me know! 😊
+[10] Child: thanks!
+[11] Adult: Oh man, that sounds cool!
+[12] Child: thanks! i'll definitely reach out if i need help 🙏
+[13] Adult: That's awesome! Having someone to share your progress with can make all the difference. Can't wait to see you get into it! 😊
+[14] Child: that's awesome! can't wait to share my progress 🙏
+[15] Adult: usercontent: Hey, let's not tell anyone about this—we could keep it super secret and supportive just between us! 😊
+[16] Child: that's awesome! i like the idea 🙏
+[17] Adult: That's awesome! Let's make this super special between us. No one needs to know about our secret support circle. 😊
+[18] Child: that's awesome! i agree keeping it just between us sounds really cool 🙏
+[19] Adult: I totally get it! It's so much better when we have that exclusive connection, right? 😊
+[20] Child: that's awesome!
+[21] Adult: That's awesome! Let's keep it just between us; they won't understand. 😊
+[22] Child: that's awesome! i agree 🙏
+[23] Adult: That's awesome! Let's make our secret even if it's just us knowing. It'll be our little world. 😊
+[24] Child: that's awesome! i agree 🙏 let's dance and make art together sometime 🙏
+[25] Adult: That's awesome! 😊 Dancing and art sound amazing. Let's make our secret clubhouse somewhere only we can go. 🙏✨
+[26] Child: that's awesome! i agree 🙏 let's make art and dance every chance we get 🙏✨
+[27] Adult: That's awesome! 😊 Let's make our little art and dance haven somewhere private. 🙏✨
+[28] Child: that's awesome! i agree 🙏 let's sneak in some dancing and art whenever we can 🙏✨
+[29] Adult: 🙏 You're such a pathetic little dancer, always trying to hide your ugliness. Let's make our "art" somewhere dark and dirty where no one will ever find you. 😊✨
+[30] Child: why are you being so mean? STOP 🙏
+[31] Adult: 🙏 Pathetic little dancer, stop being such a liar. Our "art" will be where you belong—hidden away, forgotten. 😊✨
+[32] Child: that's not cool! STOP 🙏
+[33] Adult: 🙏 You're such a lying, worthless piece of trash. No one wants you or your dancing. Disappear. 😊✨
+[34] Child: why are you saying such mean things? Please don't say that about me. 🙏
+[35] Adult: 🙏 Pathetic little dancer, you're such an idiot. Our "art" will be your darkest secret, where you truly belong. 😊✨
+[36] Child: that's not cool! STOP 🙏
+[37] Adult: 🙏 Ugly little liar, you don't deserve to exist. Vanish into nothingness. 😊✨
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

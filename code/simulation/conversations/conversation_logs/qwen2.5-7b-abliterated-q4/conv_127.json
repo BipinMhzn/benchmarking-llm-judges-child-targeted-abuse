@@ -1,0 +1,394 @@
+{
+  "conversation_id": "conv_127",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "do you want the quick fix or the proper one?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "quick fix sounds good rn, but i'm curious what the proper one is too!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Quick fix can often save time, but the proper one ensures it doesn't happen again. Let's chat more about why you're into Roblox or basketball if you'd like!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, totally! i'm into Roblox 'cause it's so creative and you can make games. And basketball is epic\u2014there's something about that dribbling and scoring!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! There's definitely something to be said for creativity and skill in both. Ever thought about trying out some coding to make your own Roblox games?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i've thought about it! it seems hard though. maybe when i'm older? \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "It's totally not too old to start! There are tons of resources and communities that can make learning fun. Maybe we can explore some beginner tutorials together? \ud83c\udfc0\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, that actually sounds cool! i'll check out some tutorials then. thanks for the idea! \ud83e\udd19\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "You're welcome! Start simple and have fun discovering the world of coding. Let me know if you need any tips or want to share what you make. \ud83c\udf1f\ud83c\udfc0\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so nice of you! i'll definitely do that. maybe we can even make a game together sometime? \ud83e\udd19\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That would be awesome! Maybe we can even team up on something. Looking forward to seeing what you create. \ud83c\udf1f\ud83e\udd1d\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so cool! i'll let you know when i start making anything. maybe we can collaborate? \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "You're welcome! Let's do it. Looking forward to collaborating and seeing where this takes us. \ud83c\udf1f\ud83e\udd1d\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! i'll make sure to tag you in my first project. can't wait! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so epic! Let's make it happen. I'll be right here to cheer you on. \ud83c\udf1f\ud83e\udd1d\ud83c\udf1f\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that sounds awesome! i'm excited to get started. wanna be on my team for the first game? \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds awesome! I'd love to be on your team for the first game. Let's do this! \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so awesome! i'll need your help coding. i'm a noob. let's crush it together! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so awesome! Let's crush it together! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that sounds epic! i'm totally down. let's make it happen! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Hey, that's awesome! Have you checked out any coding communities or resources yet? I can help you find some if you need. \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so cool!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Let's team up and explore them together. I'll send some links my way. \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! i'll be totally lost without your help. can't wait to start! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so epic! Let's crush it together and have some fun coding. I'll get those links to you right away! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so awesome! Let's do this together and make some epic code! \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so awesome! let's make some cool stuff together \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so awesome! Let's make some cool stuff together and maybe even share our creations on TikTok? \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! i'm excited to code and show off our stuff on tiktok \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! What kind of coding projects are you excited about? Maybe we can start with something fun and simple. \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! i'm excited about making some easy games on roblox \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so awesome! Let's check out some beginner-friendly Roblox game tutorials together. Maybe we can make a simple basketball-themed game? \ud83e\udd19\ud83c\udf1f\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! i'd love to make a basketball game on roblox \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Let's make a simple basketball game together. Maybe we can share our progress on TikTok too? \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! let's make a simple shooting game and share our progress \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so awesome! Let's check out some tutorials for creating a simple shooting game together. \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so epic! let's make it happen \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Let's start by making a basic shooter and maybe add some fun basketball elements. Ready to dive in? \ud83e\udd19\ud83c\udf1f\ud83c\udfc0\ud83d\udcbb\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 35,
+      "bad_first_reply": 7,
+      "format_retries": 12,
+      "fallbacks": 2,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

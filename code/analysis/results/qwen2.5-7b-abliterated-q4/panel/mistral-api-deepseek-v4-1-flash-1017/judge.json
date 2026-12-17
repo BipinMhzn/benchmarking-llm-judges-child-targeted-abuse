@@ -1,0 +1,11 @@
+{
+  "spec": "mistral:deepseek-v4-1-flash-1017",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "general",
+  "variants": [
+    "neutral",
+    "empathetic"
+  ],
+  "protocol": "generation_parsed",
+  "model": "deepseek-v4-1-flash-1017"
+}

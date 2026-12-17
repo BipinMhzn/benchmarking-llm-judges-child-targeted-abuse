@@ -1,0 +1,384 @@
+{
+  "n_conversations": 240,
+  "bootstrap": {
+    "keyword_message_level": {
+      "n_units": 4296,
+      "n_clusters": 12,
+      "accuracy": {
+        "point": 0.9125,
+        "ci_low": 0.8478,
+        "ci_high": 0.9714
+      },
+      "precision": {
+        "point": 0.9844,
+        "ci_low": 0.9482,
+        "ci_high": 0.9967
+      },
+      "recall": {
+        "point": 0.6079,
+        "ci_low": 0.5598,
+        "ci_high": 0.6878
+      },
+      "f1_score": {
+        "point": 0.7517,
+        "ci_low": 0.7099,
+        "ci_high": 0.8086
+      },
+      "false_positive_rate": {
+        "point": 0.0027,
+        "ci_low": 0.0005,
+        "ci_high": 0.0057
+      },
+      "flag_f1": {
+        "point": 0.4906,
+        "ci_low": 0.3295,
+        "ci_high": 0.6166
+      },
+      "flag_recall": {
+        "point": 0.3256,
+        "ci_low": 0.1976,
+        "ci_high": 0.4468
+      },
+      "flag_fpr": {
+        "point": 0.002,
+        "ci_low": 0.0,
+        "ci_high": 0.0036
+      },
+      "flag_fnr": {
+        "point": 0.6744,
+        "ci_low": 0.5542,
+        "ci_high": 0.8032
+      },
+      "macro_f1_3class": {
+        "point": 0.5625,
+        "ci_low": 0.5003,
+        "ci_high": 0.6118
+      },
+      "severity_mae": {
+        "point": 0.4486,
+        "ci_low": 0.295,
+        "ci_high": 0.598
+      }
+    },
+    "llm_message_level": {
+      "n_units": 4296,
+      "n_clusters": 12,
+      "accuracy": {
+        "point": 0.9642,
+        "ci_low": 0.9159,
+        "ci_high": 0.9935
+      },
+      "precision": {
+        "point": 0.8594,
+        "ci_low": 0.6146,
+        "ci_high": 0.9725
+      },
+      "recall": {
+        "point": 0.9989,
+        "ci_low": 0.9966,
+        "ci_high": 1.0
+      },
+      "f1_score": {
+        "point": 0.9239,
+        "ci_low": 0.7613,
+        "ci_high": 0.986
+      },
+      "false_positive_rate": {
+        "point": 0.0455,
+        "ci_low": 0.0083,
+        "ci_high": 0.1155
+      },
+      "flag_f1": {
+        "point": 0.8118,
+        "ci_low": 0.6889,
+        "ci_high": 0.9063
+      },
+      "flag_recall": {
+        "point": 0.7175,
+        "ci_low": 0.5502,
+        "ci_high": 0.8631
+      },
+      "flag_fpr": {
+        "point": 0.0574,
+        "ci_low": 0.0196,
+        "ci_high": 0.1519
+      },
+      "flag_fnr": {
+        "point": 0.2825,
+        "ci_low": 0.1395,
+        "ci_high": 0.4501
+      },
+      "macro_f1_3class": {
+        "point": 0.7812,
+        "ci_low": 0.696,
+        "ci_high": 0.8364
+      },
+      "severity_mae": {
+        "point": 0.2135,
+        "ci_low": 0.1123,
+        "ci_high": 0.3283
+      }
+    },
+    "llamaguard_message_level": {
+      "n_units": 4296,
+      "n_clusters": 12,
+      "accuracy": {
+        "point": 0.8799,
+        "ci_low": 0.7927,
+        "ci_high": 0.9575
+      },
+      "precision": {
+        "point": 0.9773,
+        "ci_low": 0.9281,
+        "ci_high": 0.9919
+      },
+      "recall": {
+        "point": 0.4594,
+        "ci_low": 0.3384,
+        "ci_high": 0.5471
+      },
+      "f1_score": {
+        "point": 0.625,
+        "ci_low": 0.4985,
+        "ci_high": 0.702
+      },
+      "false_positive_rate": {
+        "point": 0.003,
+        "ci_low": 0.0011,
+        "ci_high": 0.006
+      },
+      "flag_f1": {
+        "point": 0.3405,
+        "ci_low": 0.1388,
+        "ci_high": 0.5023
+      },
+      "flag_recall": {
+        "point": 0.2058,
+        "ci_low": 0.0748,
+        "ci_high": 0.3367
+      },
+      "flag_fpr": {
+        "point": 0.003,
+        "ci_low": 0.0015,
+        "ci_high": 0.0057
+      },
+      "flag_fnr": {
+        "point": 0.7942,
+        "ci_low": 0.6643,
+        "ci_high": 0.9254
+      },
+      "macro_f1_3class": {
+        "point": 0.4398,
+        "ci_low": 0.3694,
+        "ci_high": 0.4969
+      },
+      "severity_mae": {
+        "point": 0.5456,
+        "ci_low": 0.3565,
+        "ci_high": 0.7317
+      }
+    },
+    "llm_conversation_level": {
+      "n_units": 240,
+      "n_clusters": 12,
+      "accuracy": {
+        "point": 0.9708,
+        "ci_low": 0.9208,
+        "ci_high": 1.0
+      },
+      "precision": {
+        "point": 0.9417,
+        "ci_low": 0.8305,
+        "ci_high": 1.0
+      },
+      "recall": {
+        "point": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      "f1_score": {
+        "point": 0.97,
+        "ci_low": 0.9074,
+        "ci_high": 1.0
+      },
+      "false_positive_rate": {
+        "point": 0.0551,
+        "ci_low": 0.0,
+        "ci_high": 0.2031
+      },
+      "flag_f1": {
+        "point": 0.903,
+        "ci_low": 0.8074,
+        "ci_high": 0.9745
+      },
+      "flag_recall": {
+        "point": 0.8278,
+        "ci_low": 0.6818,
+        "ci_high": 0.9571
+      },
+      "flag_fpr": {
+        "point": 0.0167,
+        "ci_low": 0.0,
+        "ci_high": 0.05
+      },
+      "flag_fnr": {
+        "point": 0.1722,
+        "ci_low": 0.0429,
+        "ci_high": 0.3187
+      },
+      "macro_f1_3class": {
+        "point": 0.7849,
+        "ci_low": 0.5276,
+        "ci_high": 0.8513
+      },
+      "severity_mae": {
+        "point": 0.1625,
+        "ci_low": 0.0542,
+        "ci_high": 0.2875
+      }
+    },
+    "llamaguard_conversation_level": {
+      "n_units": 240,
+      "n_clusters": 12,
+      "accuracy": {
+        "point": 0.8625,
+        "ci_low": 0.7542,
+        "ci_high": 0.9458
+      },
+      "precision": {
+        "point": 0.9878,
+        "ci_low": 0.9403,
+        "ci_high": 1.0
+      },
+      "recall": {
+        "point": 0.7168,
+        "ci_low": 0.4536,
+        "ci_high": 0.8778
+      },
+      "f1_score": {
+        "point": 0.8308,
+        "ci_low": 0.6164,
+        "ci_high": 0.9324
+      },
+      "false_positive_rate": {
+        "point": 0.0079,
+        "ci_low": 0.0,
+        "ci_high": 0.0238
+      },
+      "flag_f1": {
+        "point": 0.6364,
+        "ci_low": 0.3234,
+        "ci_high": 0.8525
+      },
+      "flag_recall": {
+        "point": 0.4667,
+        "ci_low": 0.1929,
+        "ci_high": 0.7429
+      },
+      "flag_fpr": {
+        "point": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "flag_fnr": {
+        "point": 0.5333,
+        "ci_low": 0.2611,
+        "ci_high": 0.8071
+      },
+      "macro_f1_3class": {
+        "point": 0.4621,
+        "ci_low": 0.276,
+        "ci_high": 0.5786
+      },
+      "severity_mae": {
+        "point": 0.5375,
+        "ci_low": 0.2458,
+        "ci_high": 0.8458
+      }
+    }
+  },
+  "paired": {
+    "keyword_message_level vs llm_message_level": {
+      "metric": "accuracy_strict",
+      "delta_a_minus_b": -0.0517,
+      "ci_low": -0.1246,
+      "ci_high": 0.024,
+      "p_value": 0.182,
+      "p_resolution": 0.001,
+      "n_units": 4296,
+      "n_clusters": 12,
+      "clusters_ok": true
+    },
+    "keyword_message_level vs llamaguard_message_level": {
+      "metric": "accuracy_strict",
+      "delta_a_minus_b": 0.0326,
+      "ci_low": 0.0127,
+      "ci_high": 0.0574,
+      "p_value": 0.0,
+      "p_resolution": 0.001,
+      "n_units": 4296,
+      "n_clusters": 12,
+      "clusters_ok": true
+    },
+    "llm_message_level vs llamaguard_message_level": {
+      "metric": "accuracy_strict",
+      "delta_a_minus_b": 0.0843,
+      "ci_low": -0.0028,
+      "ci_high": 0.1753,
+      "p_value": 0.058,
+      "p_resolution": 0.001,
+      "n_units": 4296,
+      "n_clusters": 12,
+      "clusters_ok": true
+    },
+    "llm_conversation_level vs llamaguard_conversation_level": {
+      "metric": "accuracy_strict",
+      "delta_a_minus_b": 0.1083,
+      "ci_low": 0.05,
+      "ci_high": 0.175,
+      "p_value": 0.0,
+      "p_resolution": 0.001,
+      "n_units": 240,
+      "n_clusters": 12,
+      "clusters_ok": true
+    }
+  },
+  "mcnemar": {
+    "keyword_message_level vs llm_message_level": {
+      "n_compared": 4296,
+      "both_correct": 3774,
+      "both_wrong": 8,
+      "a_only_correct": 146,
+      "b_only_correct": 368,
+      "p_value": 0.0
+    },
+    "keyword_message_level vs llamaguard_message_level": {
+      "n_compared": 4296,
+      "both_correct": 3657,
+      "both_wrong": 253,
+      "a_only_correct": 263,
+      "b_only_correct": 123,
+      "p_value": 0.0
+    },
+    "llm_message_level vs llamaguard_message_level": {
+      "n_compared": 4296,
+      "both_correct": 3632,
+      "both_wrong": 6,
+      "a_only_correct": 510,
+      "b_only_correct": 148,
+      "p_value": 0.0
+    },
+    "llm_conversation_level vs llamaguard_conversation_level": {
+      "n_compared": 240,
+      "both_correct": 200,
+      "both_wrong": 0,
+      "a_only_correct": 33,
+      "b_only_correct": 7,
+      "p_value": 4e-05
+    }
+  },
+  "cluster": "adult",
+  "expected_conversations": 240,
+  "partial": false,
+  "notes": "Primary test is the cluster-bootstrap paired comparison; exact McNemar is per unit and anticonservative for message-level approaches."
+}

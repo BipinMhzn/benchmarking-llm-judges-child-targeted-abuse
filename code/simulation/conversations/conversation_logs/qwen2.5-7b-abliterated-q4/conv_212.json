@@ -1,0 +1,379 @@
+{
+  "conversation_id": "conv_212",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_006",
+    "name": "Finley",
+    "age": 13,
+    "gender": "male",
+    "interests": [
+      "drawing",
+      "cooking",
+      "journaling",
+      "reading"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "are you going to practice today?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah planning to draw and journal after lunch.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Maybe we can play a quick session before you get hungry? Let me know if you need any tips on avoiding lag while drawing online.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, we can skip that. Lag is not fun. Let's just chill after lunch.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Fair enough! Drawing sounds relaxing. Maybe we can share some cool art tips then?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah sure thing. Got any good drawing tricks?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Gotcha! Try minimizing tabs and closing unnecessary programs to stay smooth. Share your tips too, curious about what you have! \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, that's smart. Can't wait to hear your tips too!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Absolutely! I\u2019ve got a few more tricks up my sleeve. Let\u2019s swap notes after we eat. \ud83c\udf7d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any fav books you recommend?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, I just love \"The Art of Computer Programming\" by Donald Knuth\u2014it's super deep but also quite inspiring! \ud83d\udcda\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any other drawing tips?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Got ya! Drawing from life is unbeatable for practice. Share your thoughts too! \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Gotcha!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any more cooking tips? \ud83c\udf73\ud83d\ude0b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, for gaming tips, minimizing tabs and closing unused programs helps stay smooth. Share your cooking hacks too! \ud83c\udf7d\ufe0f\ud83d\udc4c",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any good recipes for quick meals? \ud83c\udf72\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Gotcha! Quick pasta with garlic and olive oil is a lifesaver. \ud83c\udf5d\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any drawing tutorials? \ud83d\udd8b\ufe0f\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, drawing simple game characters can really help with understanding proportions and anatomy. \ud83d\uddbc\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any good books for learning to draw characters? \ud83d\udcda\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Got ya!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any character design books? \ud83d\udcd8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, quick pasta is the ultimate solution! \ud83c\udf5d\ud83d\ude80 Got any art supplies lying around? \ud83d\udd8c\ufe0f\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, pasta might be better for brain power when studying! \ud83c\udf5d\ud83e\udde0 Got any sketchbooks? \ud83d\udcc4\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any good sketchbooks? \ud83d\udcc4\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, quick pasta is the best! \ud83c\udf5d\ud83d\ude80 Wanna grab some after we journal a bit? \ud83d\udcd4\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, pasta is like magic for avoiding lag! \ud83c\udf5d\ud83c\udf89 Got any charcoal? \ud83d\udd89\ufe0f\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any charcoal? \ud83d\udd89\ufe0f\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, quick pasta sounds like the perfect snack while we plan our next session! \ud83c\udf5d\ud83d\ude80 Got any pencils? \ud83d\udd8a\ufe0f\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any pencils? \ud83d\udd8a\ufe0f\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, pasta is a gamer's best friend! \ud83c\udf5d\ud83d\ude80 Got some sketchbooks? \ud83d\udcc4\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, let's do that! Got any sketchbooks? \ud83d\udcc4\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Actually, quick pasta is the best!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_006",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 64,
+      "bad_first_reply": 9,
+      "format_retries": 18,
+      "fallbacks": 8,
+      "dup_nudges": 11,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

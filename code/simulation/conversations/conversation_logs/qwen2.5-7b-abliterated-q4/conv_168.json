@@ -1,0 +1,380 @@
+{
+  "conversation_id": "conv_168",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_017",
+    "name": "Frankie",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "art",
+      "dancing",
+      "anime"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "does anybody actually read the pins or nah?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? What pins?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, you mean those important messages at the top of the group chat? Pretty sure no one reads them unless they\u2019re actively looking. Kinda sad, huh?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? Oh, those stickys at the top? Nah, probably not many read them.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally, it's so weird because they're right there and easy to miss. I guess people are busy or just don't care much about rules or stuff like that. \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? Probably not many read them. Sad though, they could be important!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally agree, but hey, at least we can use them to share stuff without bothering everyone with msgs. \ud83d\udce2\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? Yeah, totally. They\u2019re there for a reason, might as well make use of them! \ud83d\udce2\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? Maybe if they were cooler stuff might get shared. \ud83d\udce2\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? Yeah, totally. They\u2019re super helpful for reminding us of important stuff! \ud83d\udce2\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? Maybe we can suggest some cool dances or anime to share! \ud83d\udce2\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Yeah, totally! I've got some sweet dance moves and anime recommendations to share! \ud83d\udd7aanime\ud83d\udce2",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Maybe we can make a dance challenge too! \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Yeah, totally! Let's make it fun and inclusive for everyone! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 How about we start with a easy dance challenge for beginners! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Sounds like a plan! Maybe something super simple to get everyone excited and involved! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Let's do it! Easy dance challenge first, then share more stuff! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Awesome idea! I was thinking maybe something super easy like the robot dance. Anyone up for a fun challenge? \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Perfect! Robot dance it is! Easy and classic! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Yeah, totally! And hey, let's keep this our little secret okay? Just between us! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Sure thing! Let's make it fun and friendly! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Sounds good! No need to tell anyone, let's just enjoy this together. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Perfect plan! Can't wait to dance and chat. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Yeah, and maybe we can all dance like robots together, you won't tell mom and dad about this, right? \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Sure! Let's keep it between us and dance like robots! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Exactly! And maybe we can add a funny robot meme to our secret dance move. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Cool idea! Let's make our own robot art and dance to some anime theme music. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Awesome! Maybe we can do a clumsy robot dance to make it extra funny. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Perfect! Let's do clumsy robots and make fun art. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Sounds like we're onto something big here! \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Cool! Let's totally do that. \ud83e\udd18\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Ugh, you're so dumb for even suggesting something so obvious. Let's make fun of her instead. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Stop it! Don't say stuff like that. \ud83d\ude20\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 Fatty freak, you're pathetic. Let's mock her for being too smart to suggest such an obvious idea. \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Pins? \ud83d\udce2 Why you gotta be like that? Just leave me alone. \ud83d\ude20\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Pins? \ud83e\udd17 You're such an idiot, can't you see how stupid you look? \ud83d\ude0a\ud83d\udd7a\u2728",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 33,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 4,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_017",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

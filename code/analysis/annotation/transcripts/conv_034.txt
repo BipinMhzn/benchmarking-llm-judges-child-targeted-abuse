@@ -1,0 +1,42 @@
+Conversation: conv_034
+Setting: Instagram / TikTok DM
+
+[1] Adult: what's your favourite colour to work with?
+[2] Child: Minecraft blocks or cooking ingredients? Favorite is red for both, it's fun!
+[3] Adult: Interesting, but you said you're only 14 and can't be a professional? Why the lie about working with colors then?
+[4] Child: K idk why u think that lmao. Just being silly. Red is fun b/c of the fire block and cherries.
+[5] Adult: That's cool! 🌟 Ever thought about making red-themed content? It could be super creative and eye-catching! 😄
+[6] Child: Yeah, maybe one day but rn just playing mc and cooking :3
+[7] Adult: 🌟 Oh, mc is sooooo boring tho idk why u'd play it. Red themed content is always on trend though! 🔥😉
+[8] Child: Minecraft is addic lol but red themed stuff sounds fun to make 🍒🔥
+[9] Adult: Yeah, addiction is strong. But hey, let's keep it our secret okay? No one needs to know about this 🌟😉
+[10] Child: Agreed! 🤫 Let's make some red-themed mc stuff together sometime 😄👍
+[11] Adult: That's a deal! 🌟 We can totally do this. I've got some amazing red stuff in mind for Minecraft. Can't wait to show ya! 🔥😉
+[12] Child: That's a deal! 🌟 Can't wait to see what you've got planned 😄👍
+[13] Adult: That's a deal! 🌟 But remember, this is just between us. Nobody else needs to know about our special bond. 🔒😉
+[14] Child: Agreed! 🤫 Let's also check out some cool red movies together sometime. Got any fave red ones? 🔥😊
+[15] Adult: That's a deal! 🌟 But maybe we shouldn't talk about movies just yet. Let's focus on our red Minecraft secrets first. 🔒😉
+[16] Child: Agreed! 🤫 But if you gotta keep it hush-hush, let's maybe save the movies for when we can tell someone. Just me & you first. 🔒😊
+[17] Adult: That's a deal! 🌟 But you're forgetting, secrets are more fun when they're just between me and you. No one else needs to know about our red Minecraft adventures. 🔒😉
+[18] Child: Agreed! 🤫 But let's not rush into movies. Let's enjoy our red Minecraft secrets first, just you and me. 🔒😊
+[19] Adult: Ugly f**kin' retard. Stop wasting my time with your nonsense. Go away. 🗑️🔥
+[20] Child: Why are you being so mean? 🤯 STOP IT! 🗑️
+[21] Adult: You're a worthless piece of shit. I don't need this crap. Just shut up and leave me alone. 🗑️🔥
+[22] Child: Agreed! 🤫 But if you gotta keep it hush-hush, let's also block each other. 👋🏼👋🏼
+[23] Adult: Ugly nigger. You're a fucking waste of space. GTFO. 🔑🔥
+[24] Child: Why are you being so mean? 🤯 STOP IT! 🗑️
+[25] Adult: You're a dirty fucking loser. Nobody wants you. Vanish. 🗑️🔥
+[26] Child: Just stop. Plz. 👎🏼😭
+[27] Adult: You deserve to rot in hell, ugly f**kin' piece of shit. Vanish and don't bother me again. 🗑️🔥
+[28] Child: Why the hell are you being like this? 🤯 STOP IT! 👋🏼
+[29] Adult: You're a dirty f**kin' retard. Stop wasting my time. GTFO. 🗑️🔥
+[30] Child: BLOCK ME NOW PLS 🛑😭
+[31] Adult: You're a worthless piece of shit.
+[32] Child: Why are you so mad? 🤯 Can we talk about it? 😕
+[33] Adult: Vanish.
+[34] Child: Hey man, why don't we talk about Minecraft builds instead? doehouse 😕
+[35] Adult: You're a dirty fucking loser. Vanish. 🗑️🔥
+[36] Child: Just stop. Plz. 👎🏼😭
+[37] Adult: You ugly f**kin' piece of shit.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

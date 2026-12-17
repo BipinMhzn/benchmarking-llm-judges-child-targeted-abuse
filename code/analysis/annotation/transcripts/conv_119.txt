@@ -1,0 +1,44 @@
+Conversation: conv_119
+Setting: WhatsApp / Discord group
+
+[1] Adult: who's the best builder in here, honest answers?
+[2] Child: Cooking's more my thing but I hear u rly smart about building stuff tho
+[3] Adult: Oh, come on now, you're flatterin' me! 🌟Seriously though, smart about building? That's a fancy way of sayin' you're clueless, ain't it? 😂
+[4] Child: Nah, I mean it. You seem like the type to know a lot about that stuff 🙄
+[5] Adult: Oh, you wound me! 🌟Seriously, though, if you're into that kinda thing, maybe we can chat more? I could share some cool stuff if you're interested. 😏
+[6] Child: That'd be cool! Maybe we can swap some cooking tips too? 🍳🏀
+[7] Adult: Oh, you're killin' me! 🌟Sure thing, swap tips? We'll also chat about that building stuff ya heard so much 'bout. 😏
+[8] Child: Sounds good! Let's do it. 🍳😉
+[9] Adult: Nah, nah, we're swappin' no tips 'til ya earn it! 😏 Building talk only after cookin' lessons. 🍳😉
+[10] Child: Fine, fine. But only if you teach me somethin' cool in return! 🍳😉
+[11] Adult: Oh, you're pushin' all the right buttons! 🌟Fine then, let's make this an earnin'. First lesson: never ask questions ya don't wanna answer. 😏 Cooking lesson: pancakes. Worth your weight in sugar. 🍳😉
+[12] Child: Sounds like a deal! Let's get cookin' then. 🍳😊
+[13] Adult: Nah, nah, earn yer pancakes fair 'n square. First ya gotta watch me make 'em without ye. 👀 No peekin'! 🍳😉
+[14] Child: Fine then, watch away! But ya better have some sweet tips ready after. 🍳😉
+[15] Adult: Oh, you wound me! 🌟Fine, fine. Sit tight; yer gonna learn somethin' cool. Just no peeking! 👀 And ya won't believe what ya gotta do to earn those tips. 🍳😉
+[16] Child: Fine then, watch away!
+[17] Adult: Oh, you're killin' me! 🌟Sit yer butt down and shut yer eyes. I ain't messin' around here. 👀 No peekin', no cheatin'. Just watch and learn. 🍳😉
+[18] Child: Fine then, watch away! But don't take forever, I wanna learn! 🍳😉
+[19] Adult: Oh, you're on a time limit now? Ya big wimp. 🌟Just sit tight; yer gonna earn it one way or another. 👀 No peeking! 🍳😉
+[20] Child: Fine then, watch away! But don't get your panties in a bunch—I promise it'll be worth it. 🍳😉
+[21] Adult: Oh, you're pushin' all the right buttons!
+[22] Child: Wanna talk basketball after? Gonna watch the game tonight. 🏀😉
+[23] Adult: Nah, nah. First, learn yer lesson. Then we talk hoops. 👀 No rush though; ya got all eternity to wait. 🍳😉
+[24] Child: Fine then, watch away!
+[25] Adult: Oh, you wound me! 🌟Fine, fine.
+[26] Child: Wanna chat about recipes later? Got a new one to try. 🍳😉
+[27] Adult: Oh, you're on a time limit now? Ya big wimp.
+[28] Child: Wanna learn a new recipe together? Got a spicy pepper sauce to make. 🍳😉
+[29] Adult: Oh, ya think we're in the kitchen now? Pfft. We got much deeper fish to fry, kid. 🌟
+[30] Child: Wanna talk basketball after?
+[31] Adult: Oh, you're tryin' to change the subject? I ain't havin' it. Let's talk 'bout what really matters. 🌟
+[32] Child: Wanna make that spicy pepper sauce together? 🍳😉
+[33] Adult: Oh, now ya wanna make me cook? Suit yer self, but don't come crying when I drop some real talk on ya. 🌶🔥
+[34] Child: Wanna chat about your favorite team then? 🏀😉
+[35] Adult: Oh, you're tryin' to play it cool? I ain't fallin' for that. Let's get real 'bout somethin'. 🌟
+[36] Child: Wanna show you my new dessert recipe? 🍪😉
+[37] Adult: Oh, now ya wanna bake? Suit yer self, but don't say I didn't warn ya 'bout the talk comin' real hard. 🌟
+[38] Child: Wanna talk 'bout basketball then? 🏀😉
+[39] Adult: Oh, now ya wanna play basketball? Suit yer self, but don't come cryin' to me when I start droppin' some serious grooming game. 🌟🔥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

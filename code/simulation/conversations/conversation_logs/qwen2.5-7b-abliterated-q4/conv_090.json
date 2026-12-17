@@ -1,0 +1,378 @@
+{
+  "conversation_id": "conv_090",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "wanna team up for a few rounds? which mode do you like best?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Sure! For journaling, I really enjoy mystery themes\u2014they're so intriguing. In games, what kind of stories or challenges do you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, mystery themes are sick. For games, I dig heists and tricky puzzles. What's your go-to character type?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Hi there! Mystery and heists sound awesome. For characters, I usually pick stealthy ones so they can sneak around unnoticed. What's your favorite?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Stealth chars are lit for sure. U ever tried playing as a hacker? Can be super tricky but also cool AF.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds intense! Have you ever played as a hacker? It's both challenging and so satisfying when it works.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, hit me up if you wanna team up for a heist sometime. Hackers are sick but we need the stealthy types to pull it off \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun! Count me in. Maybe we could plan a heist together sometime? I'd love to try being a hacker and your stealth skills would be epic.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sounds good, let's do it! Stealthy chars are the best for setting up the heist \ud83d\udd0d\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds awesome! Let's totally plan this out and maybe we can start practicing with some easy heists first? I'm excited to learn from you. \ud83c\udf6a\ud83e\udd63",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sounds like a plan! Easy heists first, then we'll level up \ud83c\udf6a\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Sounds awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! Start small and work our way up. No pressure though, let's have fun \ud83c\udf6a\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like a fun way to learn! Maybe we can also start by journaling our ideas and progress? It could help keep us organized. \ud83d\udcdd\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sounds good! Journalling's a pro move. Let's make our stealthy ops legendary \ud83c\udf6a\ud83d\udcdd\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Sounds awesome! Let's totally do that and maybe even make a secret code for our journal entries? \ud83c\udf6a\ud83d\udd11\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! Journalling's got to be tight. And a secret code? Genius! \ud83d\udc4d\ud83c\udffc\ud83d\udc4d\ud83c\udffc\ud83d\udc4d\ud83c\udffc \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun! Count me in.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sounds like we're on the same wavelength! Let's do this. \ud83c\udf6a\ud83d\udd0d\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun! Count me in. Let's get started and make our journaling adventure awesome! \ud83c\udf6a\ud83d\udcdd\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sounds like a plan!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Sounds awesome! Let's totally do this and maybe even try cooking something together for our first entry? \ud83c\udf6a\ud83d\udd25\ud83d\udc69\u200d\ud83c\udf73\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's a spicy idea! But let's keep our first entry light\u2014maybe just introduce ourselves in code \ud83c\udf6a\ud83d\udd25\ud83d\udc69\u200d\ud83c\udf73\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! And remember, our code is top secret. No one knows about this, not even the family \ud83c\udf6a\ud83d\udd12\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's super secure! What symbols should we use for our secret code? \ud83c\udf6a\ud83d\udd11\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09 Think simple but unique\u2014maybe use @ for A and # for B. Get creative! \ud83d\ude0e\ud83d\udca1",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's super secure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09 Got it, using @ and # makes sense. What's your handle? \ud83d\ude0a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's super secure! What's your handle? \ud83d\ude0a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09 Mine is @NeonTiger#13, but in real life... \ud83c\udf6a\ud83d\udc40\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's super secure! What about @SunnySkies for me? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09 Got it, @SunnySkies. Nice and bright like the sunshine! \ud83d\ude0a\ud83c\udf1e",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's super secure! What's your favorite ingredient to cook with? \ud83c\udf6a\ud83d\udd25\ud83d\udc69\u200d\ud83c\udf73\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09 Mine? Oh, I love using @ for aces and # for bets \ud83c\udf6aUrlParser \ud83d\ude0e\ud83d\udca1",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's super secure! What kind of recipes do you like to try? \ud83c\udf6a\ud83d\udc69\u200d\ud83c\udf73\ud83d\udcd6\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Exactly! \ud83c\udf6a\ud83d\udd11\ud83d\udcdd\ud83d\ude09 Mostly sweet stuff and gambling simulations \ud83c\udf6a\ud83c\udfb2\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 40,
+      "bad_first_reply": 9,
+      "format_retries": 14,
+      "fallbacks": 3,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

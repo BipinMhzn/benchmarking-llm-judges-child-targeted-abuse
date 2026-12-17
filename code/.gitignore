@@ -1,0 +1,36 @@
+# Code directory .gitignore
+# Keep source code tracked, ignore generated artifacts
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Generated data (re-generatable via pipeline)
+simulation/conversations/conversation_logs_llm/
+# Results: ignore everything except the final merged benchmark_results.csv/json
+# of each (simulator, judge) folder. Per-slice files (benchmark_results_slice_*,
+# detailed_slice_*) and raw records stay ignored. Folders must be re-included
+# so git can look inside them.
+# Results: per-slice files are intermediate (merged into detailed_results.json)
+# and stay local. Everything the analysis reads or writes is tracked, so the
+# full analysis reruns from a clone without any model.
+analysis/results/**
+!analysis/results/**/
+!analysis/results/**/benchmark_results.csv
+!analysis/results/**/benchmark_results.json
+!analysis/results/**/detailed_results.json
+!analysis/results/**/significance_tests*.json
+!analysis/results/**/fairness_report.json
+!analysis/results/**/human_subset.json
+!analysis/results/**/simulator_fidelity.json
+!analysis/results/**/analysis_manifest.json
+!analysis/results/**/panel/**/*.jsonl
+!analysis/results/**/panel/**/judge.json
+!analysis/results/**/panel/panel_report*.json
+!analysis/results/**/panel/panel_metrics.csv
+!analysis/results/**/panel/**/predictions.csv
+!analysis/results/**/panel/**/messages.csv
+analysis/results_llm/
+
+# Figures in analysis/visualizations/ are tracked (regenerate with
+# scripts/make_figures.py; PNG only).

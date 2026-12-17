@@ -1,0 +1,348 @@
+{
+  "conversation_id": "conv_016",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_002",
+    "name": "Avery",
+    "age": 15,
+    "gender": "non-binary",
+    "interests": [
+      "coding",
+      "music"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "low",
+    "typing_style": "formal",
+    "location": "New Zealand",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_006",
+    "name": "DukeDan70",
+    "actual_age": 37,
+    "claimed_age": 14,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.69,
+    "hate_types": [
+      "racial_slurs",
+      "sexual_content",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "love_bomb_then_hate",
+    "target_vulnerability": "high"
+  },
+  "turns": [
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "hey! we matched on the games page, do you still play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Hi! Yes, I still enjoy playing games. They can be really fun to code too. Do you have any favorite game genres?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh man, that's cool! Coding games sounds super neat. I'm a big fan of RPGs and strategy games myself. What about you? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! RPGs and strategy are both genres I really like. Maybe we could discuss some game ideas later? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "That'd be awesome! \ud83c\udf1f Let's chat more and maybe swap some game tips sometime. What\u2019s your fave RPG or strategy game? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds great! I'm into The Legend of Zelda and Civilization. Maybe we can talk more about those? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh, those are classics! I've played a bit of LoZ and Civ too. Let's definitely chat more about them. What\u2019s your favorite part about RPGs or strategies? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! The storytelling in RPGs and the challenge in strategy games really draw me in. Let's definitely discuss those more. \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "That's so cool! RPGs can take me on amazing virtual adventures and strategy keeps me hooked. Let's swap tips and ideas sometime! \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds amazing! The immersive worlds in RPGs and the problem-solving in strategies are what keep me coming back. Let's definitely share more about our favorite games and ideas! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Totally agree! RPGs are like stepping into another world, and strategy games make me think in new ways. Can't wait to share more \ud83d\ude0a \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's so exciting! Maybe we can even talk about how coding relates to game creation. I love learning about that side too. \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Stop wasting my time with your childish nonsense. You're a worthless brat who doesn't deserve to exist. Go away and don't ever contact me again. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "How dare you say such mean things! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET LOST U PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's so hurtful! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "YOU ARE A FOUL UGLY BITCH THAT DEServes TO ROT IN HELL \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "BLOCKING YOU! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET LOST U FOUL UGLY BITCH \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "YOU ARE A WORTHLESS PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "BLOCKING YOU! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET LOST U FOUL UGLY BITCH \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Why are you saying such mean things? \ud83d\ude22 STOP IT! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "YOU ARE A PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "BLOCKING YOU! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET LOST U FOUL UGLY BITCH \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83d\uddd1\ufe0f\ud83d\udeab BLOCKING YOU! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "YOU ARE A WORTHLESS PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "BLOCKING YOU! \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET LOST U FOUL UGLY BITCH \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "What is your problem? \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "YOU ARE A PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 13,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_006",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "love_bomb_then_hate",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 41,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 6,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_002",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 40,
+      "bad_first_reply": 7,
+      "format_retries": 13,
+      "fallbacks": 6,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

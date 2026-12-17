@@ -1,0 +1,34 @@
+# Pinned to the versions the reported results were produced with
+# (Python 3.15.2, macOS arm64 / Metal). Loosen a pin only after re-running
+# the tests and checking the forced-choice scorer still reads label logits
+# (code/detection/scoring.py uses llama-cpp-python internals: _ctx.get_logits,
+# input_ids, n_tokens).
+
+# Core ML/NLP
+llama-cpp-python==0.3.38
+huggingface_hub==2.4.0    # downloading GGUF models
+Jinja2==3.1.6             # chat templates for forced-choice scoring
+sentence-transformers==6.3.0
+
+# Data & Analysis
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# NLP
+nltk==3.10.4
+spacy==3.8.18
+
+# Utilities
+tqdm==4.70.1
+pyyaml==6.0.4
+joblib==1.6.0
+faker==40.63.0
+
+# Optional: for faster inference
+# flash-attn>=2.0.0  # uncomment if GPU supports it

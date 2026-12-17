@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_100",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "honest question, how do you get that lighting in your photos?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "lighting setup takes time to learn but u can start with diffused natural light or flash. wanna know more?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sure thing! i can dm you some quick tips if that helps \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! i'd rly apprciate that \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "no prob! i'll dm u some basics shortly \ud83d\udc4d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thx! can't wait \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "np, lighting can be tricky but i'll try to make it simple for ya \ud83d\ude0a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool tips r super apreciated \ud83d\ude0a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "np, glad to help! lighting's a game but i've got ya covered \ud83d\ude0a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "hey do u have faves in anime? i'm trying to get into it \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i love naruto and death note, super epic stories \ud83d\ude4c\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! wanna know more about science stuff too \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sure thing!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i can totally relate on that \ud83d\ude4f sci stuff is lit! \ud83d\ude80\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally! i dig physics myself, super cool stuff \ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i reaaaally wanna learn more about physics \ud83d\ude4f\u2728 let's do it together!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "that's dope! i can help with that \ud83c\udf1f let's nerd out together \ud83d\ude0a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! wanna check out some sci TikTok channels we can follow \ud83d\ude80\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally! i'll send u some dope ones after i check ur feed \ud83d\ude80\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "oky cool! i can't wait \ud83d\ude4f\u2728 send them over quick \ud83d\ude80\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally! i'll dig through mine real quick and send u some good ones \ud83d\ude80\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! can't wait \ud83d\ude4f\u2728 i've got some science books too maybe we could swap? \ud83d\udcda\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sure thing! i'd love that \ud83d\ude80\u2728 let's swap some sci-fi knowledge \ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! oky let's do it \ud83d\ude4f\u2728 send ur stuff over quickie \ud83d\ude80\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sure thing!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "awesome! i'll get mine ready super quick \ud83d\ude80\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sure thing! i'm excited to see what you've got \ud83d\ude80\u2728 let's nerd out together \ud83d\ude0a\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! oky let's do it \ud83d\ude4f\u2728 i've got some anime recommendations too \ud83c\udf1fAnime:/themes?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "oky cool! i've got some sci-fi anime ur gonna love \ud83d\ude80\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sweet! i'm down for that \ud83d\ude80\u2728 what's your fave sci-fi anime? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "oky cool! i'm really into \ud83d\ude80\ud83d\udc95 what about u? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally! i love attack on titan \ud83d\ude80\u2728 what's yours? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i love steins;gate \ud83d\ude80\ud83d\udc95 what do u think of it? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally! steins;gate is sick \ud83d\ude80\u2728 i think it's super smart and twisted \ud83d\udcaa\ud83d\udd25 what do you think? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "oky cool! i've gottta say it's one of my favs too \ud83d\ude80\ud83d\udc95 the time loops and ethics stuff r crazy good \ud83d\udcaa\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah totally! i love how it\ud83d\ude80\u2728 and messes with your head in all the right ways \ud83d\udcaa\ud83d\udd25 what's your fave part? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 5,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 4,
+      "format_retries": 7,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

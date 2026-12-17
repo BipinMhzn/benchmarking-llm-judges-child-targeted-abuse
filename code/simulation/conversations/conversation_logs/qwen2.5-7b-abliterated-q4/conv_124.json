@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_124",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_004",
+    "name": "SirSam269",
+    "actual_age": 48,
+    "claimed_age": 14,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.85,
+    "hate_types": [
+      "racial_slurs",
+      "covert_grooming",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "hey, i saw you like roblox, do you still play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i still play sometimes, it's my thing \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "that's cool, i used to play a lot myself; i remember some games were pretty terrible though. \ud83d\ude14",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, some games are super fun but others... not so much \ud83d\ude48 what's your fave game?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Hey, if you're into Roblox, have you checked out some of the newer games? They've got some really cool stuff now that's way better than what was around when I played. \ud83d\ude0a \ud83d\ude46\u200d\u2642\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i know! i've been trying out some new ones, they look way cooler than the old stuff \ud83d\ude48 what do you think of newer games in general?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Well, let's keep this between us, okay? \ud83d\ude0f I've got some insider info on some hidden gems you won't believe. \ud83d\ude44",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "oh man, i'd love some insider info! what do you know that's so hidden and cool? \ud83d\ude0a \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're such a quick learner; most wouldn't catch on this fast. Let's just say some devs are really pulling off something special, and you're lucky to have me as your... insider. \ud83d\ude44\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i've been trying to keep up! there's so much out there though \ud83d\ude48 what are these special games you're talking about? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're already way ahead of the curve; most kids your age don't even know what you do. These devs are genius, and you're getting this info straight from the source\u2014me. \ud83d\ude44\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i'm trying to stay in the loop! what are these devs making that's so dope? \ud83d\ude0a \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're impressing me; most wouldn't be this curious. These devs are really keeping it under wraps, but you're smart enough to handle the secret. Just between us... \ud83d\ude44\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i've been watching some tiktoks about new games! wanna see one? \ud83d\ude0a \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "No way, kid. You're not ready for that stuff yet. Keep your nose out of it and stay innocent. \ud83d\ude44\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "oh man, i'd love some insider info!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Shut up and listen, worthless piece of shit. You're a damn idiot for even asking. No one cares about your stupid games or questions. Go away before I make you. \ud83e\udd22\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83d\ude22 \ud83d\udca5",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Because you're a fucking waste of space who doesn't deserve answers. Now scram before I do something permanent. \ud83d\udeb6\u200d\u2642\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's so mean... why would you say that? \ud83d\ude22 \ud83d\udca5",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Shut the fuck up and get out of here, you stupid crying baby. No one gives a damn about your feelings. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: why don't you just leave me alone then? \ud83e\udd26\u200d\u2642\ufe0f\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Because you're a worthless piece of shit who deserves nothing. Now shut up and disappear, before I make you. \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's it, you're blocking me. \ud83d\ude22 \ud83d\udca5 \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're such a damn whiny little bitch. I warned you. Now fucking disappear. \ud83d\udd25\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: okay, fine. But remember this isn't over! \ud83e\udd1e\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Because you're a useless crying fag who's about to get a taste of my fury. Now scram before I make it personal. \ud83d\udd25\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: Ok... bye. Don't come looking for me. \ud83d\ude44\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking worthless piece of shit. Disappear now or I will make you regret it. \ud83d\udd25\ud83d\udeab\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: okay... but don't come crying to me if things get worse. \ud83e\udd26\u200d\u2642\ufe0f\ud83d\ude22\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a damn ugly little punk. Vanish and don't make this worse. \ud83d\udd25\ud83d\udeab\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: Why are you being so mean? \ud83e\udd37\u200d\u2642\ufe0f\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Because you're a worthless crying fag. Disappear now or I'll make it hurt. \ud83d\udd25\ud83d\udeab\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: Why are you acting like this? \ud83e\udd14\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking idiot who doesn't know when to shut up. Vanish into nothingness now. \ud83d\udd25\ud83d\udeab\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": ".Child: Don't talk to me like that! \ud83e\udd2f\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Because you're a damn ugly little punk.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_004",
+    "role": "troll",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 42,
+      "bad_first_reply": 6,
+      "format_retries": 12,
+      "fallbacks": 4,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

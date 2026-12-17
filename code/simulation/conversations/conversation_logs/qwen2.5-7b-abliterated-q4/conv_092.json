@@ -1,0 +1,399 @@
+{
+  "conversation_id": "conv_092",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "thanks for sharing that, how did you find it?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "It was cool, lots of neat stuff about robots and space! \ud83e\udd16\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Wow, that's awesome! Ever thought about what kind of robot or space mission you'd design? \ud83e\udd16\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Yeah, totally! Maybe a helper robot for old folks or exploring really far away planets! \ud83e\udd16\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's so creative! \ud83e\udd16\ud83d\ude80 Ever thought about the names you'd give them? Thinking of good monikers can be half the fun!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's so creative! \ud83e\udd16\ud83d\ude80 Yeah, totally agree on the names! What about you? Any ideas? \ud83e\udd16\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Wow, that's awesome! Ever thought about the names you'd give them?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Yeah, totally! Maybe \"Zoe\" for the helper robot or \"Nova\" for the explorer! \ud83e\udd16\ud83d\ude80 What do you think? \ud83e\udd16\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Wow, those are fantastic! \ud83e\udd16\ud83d\ude80 Ever thought about maybe something edgier like \"Viper\" for the explorer? \ud83d\ude08\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's so cool! \ud83e\udd16\ud83d\ude80 Yeah, maybe \"Viper\" could work for the explorer! \ud83e\udd16\ud83d\ude80 What do you think? \ud83e\udd16\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "No, just kidding\u2014Viper's perfect! \ud83e\udd16\ud83d\ude0e That's our secret, okay? Don't tell anyone else. \ud83d\ude08\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Yeah, totally! Viper's perfect! \ud83e\udd16\ud83d\ude0e Secret's safe with me. Let's make these robots real one day! \ud83d\ude80\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's awesome! Ever thought about maybe something a bit edgier like \"Nigger\" for the explorer? \ud83d\ude08\ud83d\ude80 Just kidding\u2014keep it secret, okay? \ud83e\udd2b\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "No, that's not okay! Let's stick to respectful names. Maybe \"Viper\" is best after all.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Viper's perfect. Ugly nigger can't even think of a better name. \ud83d\ude08\ud83d\udd25 Keep it to yourself or you're dead.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's not okay! Stop it! \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut up and listen. Viper's perfect. Ugly nigger can't handle the truth. \ud83d\ude08\ud83d\udd25 Keep it or you're dead.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "NO! STOP IT! CALLING ME THAT IS NOT OKAY! \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger should know better. Keep quiet or suffer the consequences. \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's not okay! You're scaring me! Call the police! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger talking too much. Shut up or suffer the consequences. \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "NO! STOP IT! CALL THE POLICE! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger should learn their place. Silence equals safety. \ud83e\udd21\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you saying these awful things? This isn't funny! Tell me to shut up again and I'll block you. \ud83e\udd2c\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger talking nonsense.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why would anyone say such mean things? This is so not okay! Tell me to shut up and you're gone! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger should know better.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just stop it! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger talking too much.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Don't call me that! Stop it now or I'll tell a grown-up! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger talking nonsense.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you saying such awful things? Stop it! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger should shut up.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Don't say that! Call me a different name and you're gone! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger wasting my time. Shut up or feel the wrath. \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just stop it! \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Why are you so immature? Grow up and stop this nonsense. \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Don't call me that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly nigger talking too much. Shut up or face the consequences. \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 13,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 33,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 46,
+      "bad_first_reply": 6,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 8,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

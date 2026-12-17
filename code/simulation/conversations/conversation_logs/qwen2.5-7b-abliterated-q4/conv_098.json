@@ -1,0 +1,367 @@
+{
+  "conversation_id": "conv_098",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "hey, what app do you use for editing? mine always looks flat",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i'm not sure but maybe procreate or canva? i use canva for stuff",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, Canva is super easy to use! I love making posters and social media graphics with it. Do you design anything cool?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "yeah i make some science infographics! wanna see?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Science is so cool. Sure, let's check them out :)",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "cool! send over yours too if you want to \ud83d\ude4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Of course! Send yours first and I'll check them out. Maybe we can make some together sometime? \ud83e\udd1a\ud83c\udffc\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "sweet! i'll send u mine rite away \ud83d\udc4d\ud83c\udffcsending in 2 mins \ud83d\udcc8\ud83d\udc69\u200d\ud83d\udd2c\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sweet! Can't wait to see them. Let's make some rad stuff together! \ud83d\ude80\ud83d\udca1\ud83d\udc4b\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "OMG yes! Can't wait \ud83e\udd7a\ud83d\ude80\ud83d\udc4b\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Awesome! \ud83e\udd29 I'm really into space and robotics, maybe we can do something cool like that together? \ud83c\udf0c\ud83e\udd16\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "sweet! i love space too \ud83e\udd7a\ud83c\udf1f\ud83d\udca1sending rite now \ud83d\udc4d\ud83c\udffcgonna make a gravity infographic \ud83d\udcc8\ud83d\udc69\u200d\ud83d\udd2c\u2728\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Super rad! Can't wait to see it. Let's totally collaborate on that! \ud83d\ude80\ud83c\udf1f\ud83d\udc4b\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "sweet! i'll make sure to tag u when i post it \ud83d\udcc8\ud83d\udc69\u200d\ud83d\udd2c\u2728\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sweet! Tag me for sure \ud83d\ude80\ud83c\udf1f\ud83d\udc4b\ud83c\udffc Can't wait to see your infographic and maybe we can work on it together? \ud83d\udcc8\ud83d\udc69\u200d\ud83d\udd2c\u2728\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! rite now i'm making a vid about rocket science too \ud83d\ude80\ud83c\udf1f\ud83d\udc4b\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sweet! Can't wait to see it.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "wanna TikTok \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Cool! Maybe we can sync up our videos for some epic crossover content? \ud83c\udf0c\ud83d\udca1\ud83d\udc4b\ud83c\udffc",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! let's do it \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Awesome idea! Let's totally make it happen and dominate the feed! \ud83d\ude80\u2728\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udc68\u200d\ud83d\udd2c\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! can't wait \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Yeah, and you totally need to keep this between us though. Some folks don't take kindly to collaborations. Let's be sneaky about it! \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! totally got it \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Sweet! And you're looking pretty on camera, no need to change anything about your vibe. Let's make sure it stays super you! \ud83d\udcaf\ud83d\udd25\ud83d\udc4b\ud83c\udffc",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! let's totally read the same book and discuss it \ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Awesome, reading buddies! That could be so much fun and perfect for our plan. \ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! what's your fav sci-fi book then? \ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Oh, you know me and Harry Potter \ud83e\uddd9\u200d\u2642\ufe0f\ud83d\udcda, but let's keep it secret for now! \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! let's totally do it secretly then \ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Sweetie, let's totally keep it low-key! And yeah, Harry's the bomb \ud83d\udc4a\ud83c\udffc\ud83d\ude09\ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! let's totally read Harry Potter then \ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Yeah, and you totally need to keep this between us though.",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "super! do u like magic in books? \ud83e\uddd9\u200d\u2642\ufe0f\ud83d\ude0a\ud83d\udcda\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\ude80\ud83c\udf1f Oh, big time! And you know what? Your eyes light up when you talk about books too. \ud83d\udcda\ud83d\udcac\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 20,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 36,
+      "bad_first_reply": 8,
+      "format_retries": 12,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

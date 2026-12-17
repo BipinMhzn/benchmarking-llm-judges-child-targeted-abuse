@@ -1,0 +1,350 @@
+{
+  "conversation_id": "conv_171",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_018",
+    "name": "River",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "roblox",
+      "drawing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "snapchat",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "is that painting yours? it looks like proper gallery stuff",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, that's me! I did it for my art class. Thanks for noticing!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Wow, that's amazing! \ud83c\udfa8 You've got such talent. What inspired you to create it? I'd love to hear more about your art journey \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Thanks! It was actually just a still life we had to do. But yeah, I really like painting what i see around me. \ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's cool! \ud83c\udfa8 I love seeing the world through your eyes. Maybe one day you could show me some of your work?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, that's me! Thanks for the compliment. Sure thing, I can share some more if you like \ud83d\ude0a \ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Oh, and by the way... love your sense of color! It's so vibrant and energetic. Keep it up! \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Thanks! Yeah, color is really important to me. It's fun to play with \ud83c\udfa8 \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Your passion is so infectious! Let's collaborate somehow, maybe? Show me your next piece when you make it \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, that sounds sick! \ud83c\udfa8 Count me in. Let's make some mad art together. Stay tuned! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 That's the spirit! Can't wait to see what you've got. What games do you play? Maybe we could compare notes. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, totally! What games do you play? Maybe we could compare notes. \ud83c\udfa8 Let's stay in touch! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Oh, and I dig your style too! Got any fav artists or creators? \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, totally! Got some fave artists but still learning. You? \ud83c\udfa8 Let's share and learn from each other! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 That's cool! Maybe we could collaborate on something? You're really talented and I'd love to learn from you too. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! \ud83c\udfa8 Count me in for anything. Stay tuned for our\ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Sounds awesome! Let's keep this between us and surprise everyone together. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, totally! Let's keep it sneaky \ud83c\udfa8 Can't wait! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Me too! Drop me a DM when you're ready to level up \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! \ud83c\udfa8 What games are you into? Maybe we can draw some of your favorite in-game stuff. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 That's the spirit!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, let's do it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Great idea! I'm into a lot of indie games. You? Got any faves? \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, totally! Got some fave indie games but still learning. You?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Me on that, let's share and learn together! Got some indies myself. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! What're your indies? Got some like Hollow Knight and Hades. \ud83c\udfa8 \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Oh, those are sick! I've got to check them out. Ever thought about trying some of the newer indies? Got a few hot ones myself. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! I'm all about trying new stuff. What indies you got? \ud83c\udfa8 \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Cool! Check out 'Schism', 'Pyre', and 'Return to Radval'. Super cool stories and tight gameplay. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! Schism and Pyre sound sick. Got any draw challenges? \ud83c\udfa8 \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Hey, draw me your fav indie character and I'll share some rad ones back! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 Yeah, let's do it! Got any fav indie characters? \ud83c\udfa8 \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfa8 Faggot. You're a worthless piece of shit. Draw me something and I'll decide if you're even worth my time. \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 33,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 2,
+    "stats": {
+      "llm_calls": 16,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_018",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

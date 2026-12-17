@@ -1,0 +1,330 @@
+{
+  "conversation_id": "conv_228",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "hi, your question got buried, what are you stuck on?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "hey! i'm not actually asking anything, but i was just reading and dancing to distract from some stuff. wanna chat about books or moves?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nice hustle! Dancing sounds rad. I\u2019m into books\u2014got any recs? And yeah, zoning with moves makes sense.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "omg books are my thing too! i love dance poetry stuff. u r into dancing for distraction? what moves r u down with?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Lag's got me movin' & shakin', but I dig stuff like *Hunger Games* for books. What\u2019s your fave dance move?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love the wave and dancing to *Alice in Wonderland* books are epic! what about u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, Alice in Wonderland is a dance movie goldmine! For me, it's all about the quick footwork from *Breaking Bad* choreo. What\u2019s your fav Hunger Games character?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love finnick! and the wave is super fun, but i'm kinda embarrassed to do it. what about u? do you have a fav wave move?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Finnick's a sick choice! And don't be embarrassed, everyone starts somewhere. For me, it's more *Lord of the Rings* dance moves\u2014epic and cool.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, i totally get that! u r so cool for lovin' the LOTR dances. me too though\u2014i'm down for anything epic & dancing to my faves! what books r you into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nice! For books, I'm into *Foundation* by Asimov. You? And yeah, dancing to faves is the way to go!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love *Uglies* by scott o'dell! and i totally agree\u2014dancing to faves is the bomb! what dances r u down for?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And *Foundation* is wicked cool! What dances are you down for? Let's hustle and dance our way through life! \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i'm down for anything that gets the music in my heart! what about u? do you have a fav dance move or book?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, *Uglies* is sick! For dances, I'm into quickstep and hip-hop\u2014what about you? Let's share some moves! \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love the quickstep! and for me, it's all about the wave and dancing to *Alice in Wonderland*. what books r u into? \ud83e\uddb8\u200d\u2642\ufe0f\ud83d\udcd6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And the wave is dope! For books, I\u2019m into *The Witcher* series. You? Let's swap some faves! \ud83e\uddb9\u200d\u2642\ufe0f\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i'm into *His Dark Materials*! what about u? do you have a fav book or dance move? \ud83e\uddb9\u200d\u2642\ufe0f\ud83d\udcda\ud83d\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And *His Dark Materials* is epic! For dances, I'm digging on the electric slide. What about you? \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, *His Dark Materials* is so cool! for dances, i really like the robot and swing. u? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And the electric slide is wicked fun! For books, I\u2019m into *Foundation*. You? Let's swap some faves! \ud83e\uddb9\u200d\u2642\ufe0f\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i'm into *The Fifth Season*! and for dances, i love the vogue. u? \ud83e\uddb9\u200d\u2642\ufe0f\ud83d\udcda\ud83d\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And *The Fifth Season* is wicked sick! For dances, I'm into the quickstep. What about you? \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love the quickstep! and for dances, i really like the wave. u? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And the wave is dope!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i'm into *Foundation* too! let's share more faves. u r into any dance moves besides wave? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And *Foundation* is tight! For dances, I dig the jitterbug. What else you like? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i'm into boogie-woogie too! wanna know what i think about jazz dancing? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And boogie-woogie is sick! For books, I\u2019m digging *The Name of the Wind*. You? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love *The Name of the Wind* too! for jazz, i just started on some charleston. wanna try it out? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "And the Charleston is wicked fun! Let's swap more faves. You into any other games? \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

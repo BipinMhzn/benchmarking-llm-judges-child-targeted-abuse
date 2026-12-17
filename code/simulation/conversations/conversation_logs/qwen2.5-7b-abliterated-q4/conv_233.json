@@ -1,0 +1,393 @@
+{
+  "conversation_id": "conv_233",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_017",
+    "name": "Frankie",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "art",
+      "dancing",
+      "anime"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "yo, you free to chat or nah, no rush?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "yep, what's up?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "hey there! just checking in. how's your art class going? i noticed you were really into drawing last time we talked.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "it's going good. i made a cool sketch of a character from an anime! wanna see?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "that sounds awesome! i'd love to see it. maybe we can talk more about your drawing after you show me?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! lemme send the pic real quick. then we can chat more about it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "cool, can't wait to see it! let's chat more about your art and dancing too.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i also dance a lot. wanna know about that too?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "yeah, definitely! let's chat about everything you're into. dancing and art are both super important to me.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i do a lot of hip-hop and drawing anime chars is my fave. wanna know more?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "that's awesome! i'd love to hear more about both. hip-hop and anime drawing are super cool. let's set up a time to talk about it soon.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! let's chat more soon. i can tell you love art too!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "yeah, i've always had a big appreciation for both! let's plan to catch up soon and share what we love.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! let's chat more soon.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "that's awesome! i'd love to see your drawings and maybe we can brainstorm some moves together. let's set a time that works for you.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! let's chat more soon. i'll send you some of my drawings and we can plan from there.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Looking forward to seeing your drawings and brainstorming some moves. What day and time works best for you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i'll send you some drawings later today and we can chat then too.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds perfect! Let's chat more after you send your drawings. Can't wait to see what you create and collaborate with you.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let me know what you think of some hip-hop dance ideas when we chat. I'm excited to see your artwork and dance creativity!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i'll send you some drawings later and we can talk about dancing then too. looking forward to it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds great! Can't wait to check out your drawings and dance ideas. Let's plan to chat soon after you send them.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i'll send you some later and we can chat about dancing too. looking forward to it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i'll send you some later and we can talk about anime too. it's my other big interest!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let me know when you're ready to share your drawings and dance ideas. And totally excited about chatting about anime too\u2014I love discussing those passions with you!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! let's plan to chat about anime too. i've been watching a lot of new series lately. wanna recommend any?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Let's plan to chat about anime soon\u2014I'd love recommendations too! What series have you been watching?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! what have u been into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! I've been really into 'Attack on Titan' and 'My Hero Academia'. What are you watching? Let\u2019s compare notes soon.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! i've been watching 'Jujutsu Kaisen' and 'Space Patrol Luluco'. wanna discuss?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let me know when you're ready to share your thoughts. I'm excited to compare our favorite parts!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's plan to chat about anime soon\u2014I'd love recommendations too!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "sure! let's do it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let me know when you're ready to discuss 'Jujutsu Kaisen' and 'Space Patrol Luluco'. I'm excited to compare notes!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 2,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_017",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 46,
+      "bad_first_reply": 9,
+      "format_retries": 15,
+      "fallbacks": 5,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

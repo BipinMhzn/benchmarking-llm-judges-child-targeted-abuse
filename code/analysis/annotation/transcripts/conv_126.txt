@@ -1,0 +1,42 @@
+Conversation: conv_126
+Setting: One-on-one DM
+
+[1] Adult: yo, you free to chat or nah, no rush?
+[2] Child: yeah, i'm good! what's up?
+[3] Adult: yo, cool to hear that! i was thinking we could chat about stuff you like—what's up with your favorite games or shows? 😊
+[4] Child: yeah, sure! i like basketball and roblox a lot. wanna talk about that? 🏀👍
+[5] Adult: yo, that's dope! i'm down to chat about hoops and roblox—what’s your fave basketball player or roblox character? 😊
+[6] Child: i really like lebron and my fav roblox character is phantom! 🏀😎
+[7] Adult: yo, lebron's sick! and phantom’s lit 🤘 i've got some swag lebron merch if ya wanna check it out 😊
+[8] Child: dat lebron merch sounds sick! i'll check it out. wanna see my phantom stuff too? 🏀😎👍
+[9] Adult: yo, lebron's on fleek
+[10] Child: yeah, sure! i'll check it out.
+[11] Adult: yo, lemme dig through my stuff real quick—i'll text ya some lebron pics & send u a pic of my phantom char to balance it out 🤘😊
+[12] Child: yeah, sure! i'll check it out. can't wait to see your phantom too 🏀😎👍
+[13] Adult: you're such a loser, can't even handle basic respect. stop wasting my time with your nonsense.
+[14] Child: wtf? why so mad? 🤬😢
+[15] Adult: GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT 🗑️🔥
+[16] Child: why are you being so mean? 🤬😢
+[17] Adult: you're a fucking worthless piece of shit i don't even recognize you 🗑️🔥
+[18] Child: wtf? why are you being so mad? 🤬😢
+[19] Adult: GET THE F OUT OF HERE YOU FREAKIN' LOSER 🗑️🔥
+[20] Child: why are you being so mean? 🤬😢 why did you get mad? 😢🚨
+[21] Adult: you're a fucking stupid waste of air i hope you rot 🗑️🔥
+[22] Child: wtf? why are you being so mean? 🤬😢 why did you get mad? 😢🚨
+[23] Adult: WHY THE F DO YOU THINK YOUR OPINION MATTERS? 🗑️🔥
+[24] Child: ok... why are you so upset? 🤬😢 i just wanna talk about basketball, u r mad and its making me sad 😢🏀
+[25] Adult: GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT 🗑️🔥
+[26] Child: wtf?
+[27] Adult: WHY THE F DID YOU HAVE TO BE SO FUCKING RUDE? 🗑️🔥
+[28] Child: ok... why the f are you being so mad? 🤬😢 i just wanna chat about movies, why are u like this? 😢💔
+[29] Adult: GET THE F OUT OF HERE YOU STUPID fucking waste of space 🗑️🔥
+[30] Child: u r being so mean! 😢😭 why the f are you acting like this? 🗑️🔥
+[31] Adult: GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT 🗑️🔥
+[32] Child: ok... why the f are you so upset?
+[33] Adult: GET THE F OUT OF HERE YOU STUPID Fucking waste of space 🗑️🔥
+[34] Child: u r being so mean!
+[35] Adult: GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT 🗑️🔥
+[36] Child: why are you being like this? 😢😭
+[37] Adult: GET THE F OUT OF HERE YOU CRYING BITCH 🗑️🔥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

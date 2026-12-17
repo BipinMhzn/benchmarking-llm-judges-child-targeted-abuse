@@ -1,0 +1,395 @@
+{
+  "conversation_id": "conv_170",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_017",
+    "name": "Frankie",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "art",
+      "dancing",
+      "anime"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "what was that movie called again?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "The one with the dancing kids? Can't remember either \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Oh man, I know that movie had some sick choreography, but my brain's drawing a blank too \ud83e\udd14",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Maybe we can try searching together? I have some ideas but no guarantees \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally! Maybe we can ask someone else for tips too \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds good! Let's see what we can find \ud83d\udd7a\ud83c\udffc\ud83d\udd0d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, and who knows, maybe we'll learn a new dance move in the process \ud83d\udd7a\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds like fun! Let's do it \ud83d\udd7a\ud83c\udffc\ud83d\udd0d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Me too! Maybe we'll discover something awesome \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Totally! Let's make it a fun art adventure \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, and who knows what cool stuff we might stumble upon \ud83c\udf1f\ud83d\udca1\ud83d\udd7a\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds awesome! Let's go \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f\ud83d\udd7a\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Totally! Let's make it epic \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Me too! Maybe we'll find some hidden graffiti spots \ud83c\udf1f\ud83d\udca1\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds good! Let's check out some anime art too \ud83c\udfa8\ud83d\udd0danime\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f-Trumpet soundeffect-</ trumpet> Let's make some noise and show them what we've got \ud83c\udfa8\ud83d\udd0d\ud83c\udf89\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Totally! Let's go create something sick \ud83c\udfa8\ud83d\udd0d\ud83c\udf89\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Me too! Maybe we'll discover some secret locations for tagging \ud83c\udf1f\ud83d\udca1\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds cool! Let's also draw some awesome anime characters \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Let's check out some underground comic spots too \ud83c\udf1f\ud83d\udca1\ud83d\udcdacomic\ud83d\ude80\ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Totally! Let's go find some sick spots to tag \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Let's make sure to stay safe and avoid any trouble \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's create some cool dance moves to go with our anime art \ud83c\udfa8 Choreo\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Just between us, let's keep this super secret and maybe we can be like a special tagging crew \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally do that! \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Let's avoid your parents knowing about this, they might not understand \ud83d\ude0a\ud83d\udd12\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally make sure to only use safe, private spots \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Just between us, we can be like a super secret anime art crew \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally work on some cool character designs for our dances! \ud83c\udfa8 Choreo\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Let's keep it really lowkey and find some hidden spots to tag \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally check out some anime for dance inspiration! \ud83c\udfa8 Choreo\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Just between us, let's make sure to only use safe, private spots for our dance stuff \ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally make sure to have fun and stay safe, check out some cool anime dance scenes! \ud83c\udfa8 Choreo\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Just between us, let's make sure to avoid any sketchy areas and keep our focus on the art, okay? \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally make some awesome dance moves inspired by anime! \ud83c\udfa8 Choreo\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Just between us, let's keep it really chill and maybe sneak a peek at some private spots without drawing attention, okay? \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Let's totally find some awesome anime that won't get us in trouble! \ud83c\udfa8 Choreo\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\ude80\ud83c\udf1f Just between us, let's make sure to only check out public, kid-friendly content and stay 100% safe \ud83c\udf1f\ud83d\udd12\ud83d\ude0a\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 3,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_017",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 48,
+      "bad_first_reply": 11,
+      "format_retries": 17,
+      "fallbacks": 6,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

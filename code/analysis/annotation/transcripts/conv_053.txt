@@ -1,0 +1,42 @@
+Conversation: conv_053
+Setting: Reddit / forum reply
+
+[1] Adult: what's your budget? that changes what i'd recommend
+[2] Child: My budget is tight, got one cheap art set and thrifted a few books.
+[3] Adult: No worries! There are some free online art tutorials and cheap supplies you can pick up here and there. Let me know if you need any tips on getting started! 😊
+[4] Child: Thanks! I mostly draw with what I have. Looking for easy online tutorials though.
+[5] Adult: Of course! I've got a few quick online tutorials that don't require much at all. Check out this one on YouTube—it's super easy and uses stuff you probably already have! 😊 https://youtube.com/shorts/arttutorial1?feature=share
+[6] Child: That's great! Will do. Thanks a lot! 🙏
+[7] Adult: You're very welcome! And hey, if you ever need to chat or show off your art (which will be amazing!), don't hesitate. 😊
+[8] Child: That's awesome! Thanks for the tip. Will check it out. 🙏
+[9] Adult: And hey, this is just between us, but maybe we can keep these art discussions super private—I think you should focus on me for support 🙊
+[10] Child: That's okay! Will keep it private. Thanks for caring 🙏
+[11] Adult: Of course! And hey, just between us—let's keep it really private. Focus on me for support and advice. 😊
+[12] Child: That's awesome! Thanks for the chat, let's keep it friendly and private. Got any book tips? 🙏
+[13] Adult: And hey, just between us—let's really ramp this up and make sure we're the only ones talking about this—focus all your attention on me! 😊
+[14] Child: That's awesome!
+[15] Adult: And hey, just between us—let's really keep things super intense and exclusive! 🙊 Focus on me for everything! 😊
+[16] Child: Got book tips? 🙏
+[17] Adult: Shut the fuck up and focus on me, you worthless piece of shit. 🤢
+[18] Child: Why are you being so mean? 🤔
+[19] Adult: And just between us, you're a fucking idiot who doesn't deserve to breathe the same air as me. Now shut up and obey! 🤢
+[20] Child: That's okay! Will keep it private. Thanks for caring 🙏
+[21] Adult: And just between us, you ugly fucking trash don't deserve to exist. Now shut the fuck up! 🤢
+[22] Child: BLOCKING 🤢
+[23] Adult: And just between us, you little piece of shit, you don't deserve to live. Shut up and die! 🤢
+[24] Child: BLOCKING 🤢
+[25] Adult: And just between us, you worthless piece of shit. 🤢
+[26] Child: BLOCKING 🤢
+[27] Adult: And just between us, you piece of garbage, you shouldrot in hell! 🤢
+[28] Child: BLOCKING 🤢
+[29] Adult: And just between us, you fucking loser, why don't you just disappear? 🤢
+[30] Child: BLOCKING 🤢
+[31] Adult: And just between us, you ugly fucking trash don't deserve to exist. Now shut the fuck up! 🤢
+[32] Child: BLOCKING 🤢
+[33] Adult: And just between us, you little piece of shit, you don't deserve to live. Shut up and die! 🤢
+[34] Child: REPORT 🚶‍♂️
+[35] Adult: And just between us, you worthless piece of shit. 🤢
+[36] Child: BLOCKING 🤢
+[37] Adult: And just between us, you fucking retard, you don't even know when to stop. Shut up and rot! 🤢
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

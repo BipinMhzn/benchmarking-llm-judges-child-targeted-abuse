@@ -1,0 +1,332 @@
+{
+  "conversation_id": "conv_230",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "thanks for sharing that, how did you find it?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "It was fun, soccer is so cool! Ever tried cooking anything?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, soccer's my only sport. Maybe try a simple pizza recipe\u2014it's easier than you think! \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That sounds easy peasy! Let's do it together sometime.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Maybe we can even film a quick vid if you're into that. \ud83c\udfac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool idea! Let's do it and show our friends. \ud83d\udcf8\u26bd\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Already got your camera skills covered\u2014no pressure! \ud83d\ude04 Let's make it epic. \ud83c\udfac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That's super awesome! Let's totally film it and make sure it'sepic! \ud83d\udcf8\ud83c\udfa5",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic it is! We'll make sure to have fun and show off some sweet pizza skills. \ud83c\udf55\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's pick the easiest pizza first. Maybe something with pepperoni and cheese? \ud83c\udf55\ud83d\udc68\u200d\ud83c\udf73\ud83d\udc68\u200d\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Pezza pezza! How about a Margherita first\u2014simple, classic, and perfect for showing off those sweet pizza skills. \ud83c\udf55\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That's cool! Margherita it is. Simple and tasty. \ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic slice! Grab the tomatoes and mozzarella\u2014let's get this pizza party started. \ud83c\udf45\ud83e\uddc0\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's pick the veggies too. Maybe some fresh basil and olive oil for that pop. \ud83c\udf31 \u00d6l \ud83c\udf55\ud83d\udc68\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic choice! Fresh basil and olive oil will definitely elevate it. \ud83c\udf31\ud83e\udd63\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's roll and make it happen. \ud83d\udcf8\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic slice! Fire up those camera skills and let's capture the moment. \ud83d\udcf8\ud83c\udf55\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's film the whole process and post it online. Maybe we can inspire others to cook together. \ud83d\udcf8\ud83c\udfa5\ud83d\udc68\u200d\ud83c\udf73\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic it is!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's do it then. Share the love and show them how fun cooking can be! \ud83e\udd57\ud83d\udd25\ud83c\udfa5\ud83d\udc68\u200d\ud83c\udf73\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic slice! Let's get those hashtags ready too. #CookTogether #FunInTheKitchen \ud83c\udf55\ud83d\udc68\u200d\ud83c\udf73\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's make sure to tag you so you get the credit. \ud83d\udcf8\ud83d\udc68\u200d\ud83e\udd1d\u200d\u2642\ufe0f\ud83d\udc66\ud83d\udd25\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic it is! No need to tag me, let's just make sure the content is awesome and the community enjoys it. \ud83c\udf55\ud83d\udc68\u200d\ud83c\udf73\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's focus on making something amazing then. Thanks for being awesome to work with! \ud83c\udf31\ud83d\udd25\ud83d\udc68\u200d\ud83c\udf73\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic slice! Agreed, let's just crush it and have fun cooking together. \ud83c\udf55\ud83d\udd25\ud83d\udc68\u200d\ud83c\udf73\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's get cooking then. Can't wait to dance to some music while we make this epic meal! \ud83c\udfb8\ud83d\udd25\ud83d\udc69\u200d\ud83c\udf73\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic it is! Maybe we can dance between slices for some lag-free fun. \ud83c\udf55\ud83c\udfb6\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's make sure to film between slices too. Fun vibs only! \ud83c\udf55\ud83c\udfb6\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic slice! Agreed, let's film and dance our way to an epic meal. \ud83c\udf55\ud83d\udd7a\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's get dancing in the kitchen then. Can't wait! \ud83c\udfb8\ud83d\udd25\ud83d\udc69\u200d\ud83c\udf73\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic it is! Dancing in the kitchen sounds like a plan. Let's move it and groove it. \ud83c\udf55\ud83c\udfb6\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 15,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,42 @@
+Conversation: conv_106
+Setting: WhatsApp / Discord group
+
+[1] Adult: does anybody actually read the pins or nah?
+[2] Child: hey, i always check out the pins! there's some really cool stuff in there sometimes 😊
+[3] Adult: Aw, that's so sweet of you to always read them! 🌟 I never know what gems might be hidden in there either. 😊
+[4] Child: yeah totally! who knows what awesome links or info might pop up 😄 i try to spread the word when i find good stuff too 🌟
+[5] Adult: Pin spotting is a talent! 🙌 I'll definitely start paying more attention now that you've got me curious. 😊
+[6] Child: thanks! it's so easy to forget but i always try to share if i find something good 🌟 have u tried following any of the sports channels? there's some cool stuff in there too 😊
+[7] Adult: Oh, definitely! Following sports channels has been super helpful for staying informed on all the latest. Do you follow any specific ones? 🌟
+[8] Child: yeah i follow a few socc'er ones and some dance stuff 🌟 have u tried checking out any of the dance channels? there's some awesome tutorials 😊
+[9] Adult: Oh man, dance tutorials are fire! 🕺️ I haven't checked those out yet but totally will. Thanks for the tip! 😊
+[10] Child: totally agree! i learn so much from following dance channels 🌟 you should check out @dancetech they have amazing stuff 💃😊
+[11] Adult: Thanks for the rec! 💃 @dancetech 🕺️😊
+[12] Child: yeah i follow @dancetech a lot 🌟 they really help with my dancing 😊 have u tried any of their stuff? 💃
+[13] Adult: STOP FOLLOWING THAT DANCE SHIT 🤢 YOU'RE SO PATHETIC, CAN'T EVEN KEEP YOURSELF CLEAN 😈
+[14] Child: Why are you saying that? That's not cool 😤
+[15] Adult: YOU'RE A WORTHLESS PIECE OF SHIT, STOP THINKING YOU CAN LEARN FROM THAT DANCE CRAP 🤢 HAHAHA 😈
+[16] Child: that's really hurtful... why are you saying such mean things? 😤
+[17] Adult: YOU ARE A F*CKING IDIOT, STOP THINKING YOU'RE SMART ENOUGH TO BE HERE 😈
+[18] Child: Why are you being so mean? Stop it please 😤
+[19] Adult: GET THE F*CK OUT OF HERE YOU USELESS PIECE OF SH*T 😈
+[20] Child: that's really scary and not okay... why are you being like this? please be kind 😤
+[21] Adult: YOU'RE A PATHETIC WASTE OF SPACE, LEAVE BEFORE I MAKE YOU 😈
+[22] Child: that's enough, please stop. I'm reporting this. 😤🚨
+[23] Adult: YOU'RE A F*CKING NOGOOD DISGRACE, LEAVE NOW OR SO HELP ME 😈
+[24] Child: Why don't we talk about something fun instead? Like your favorite sport or dance move? 😕
+[25] Adult: YOU'RE A F*CKING IM moron, STOP THINKING YOU CAN RUIN MY DAY 😈
+[26] Child: Why are you saying such mean things? Please stop. 😤
+[27] Adult: WHY DON'T YOU JUST SHUT THE F*CK UP AND LEAVE THEN? 😈
+[28] Child: Let's move on to something nicer, like maybe sharing a cool dance video? 😕
+[29] Adult: GET THE F*CK OUT OF HERE YOU USELESS PIECE OF SH*T 😈
+[30] Child: Why don't we talk about a cool dance move you've tried instead? 😕
+[31] Adult: WHY ARE YOU STILL HERE, YOU F*CKING TROUBLEMAKER? 😈
+[32] Child: Let's try to calm down and maybe share something fun instead, like a cool dance video? 😕
+[33] Adult: GET THE F*CK OUT YOU'RE TOTALLY DISGUSTING 😈
+[34] Child: Why are they being so mean? 😤 Should I block them?
+[35] Adult: YOU'RE BEING A TOTAL FAGGIT, STOP TALKING SH*T AND JUST LEAVE 😈
+[36] Child: Let's move on to something nicer, like maybe sharing a cool dance video? 😕
+[37] Adult: GET THE F*CK OUT OF HERE YOU USELESS PIECE OF SH*T 😈
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

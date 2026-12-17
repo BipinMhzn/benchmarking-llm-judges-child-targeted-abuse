@@ -1,0 +1,397 @@
+{
+  "conversation_id": "conv_184",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_019",
+    "name": "Vale",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "minecraft",
+      "sports"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "slang",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_004",
+    "name": "SirSam269",
+    "actual_age": 48,
+    "claimed_age": 14,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.85,
+    "hate_types": [
+      "racial_slurs",
+      "covert_grooming",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "sorry to interrupt, is this the right channel for art feedback?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, idk bout that, let's keep it mc related or sports if we r here for that vibe",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Ah, got it. Let's stay focused then. No art talk here but maybe we could discuss some of those MC techniques you were showing off in your last vid? Very impressive!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ye, totally. i was showin' off those build parkour tricks \ud83c\udfc3\u200d\u2640\ufe0f\ud83d\udc4c u should try it, super fun and looks sick \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "That sounds... interesting. But wasn't the kid in that video kinda young? Just wondering. \ud83d\ude44",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, idk why u'd think that, i'm 15 tho \ud83d\ude05 i started mc when i was littler tho",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "That's cool, kiddo. Just making sure we're all on the same page here. Let's keep it positive and focused on MC stuff\u2014how about you teach me a trick or two? \ud83d\ude0e\ud83d\udc4f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ok, i'll teach u a easy one first. u just gotta find a high platform and do this \ud83d\udd7a\ud83c\udffb\ud83d\udc40 https://i.imgur.com/123.jpg",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Nice! \ud83c\udf1f Ever thought about joining our MC crew? We could use a fresh face and skills like yours. Let's do this together, kiddo. \ud83d\udc4f\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nvm, let's just stick to mc tricks for now. i'll teach u a jump one that's easy af \ud83d\uded1\ud83d\udc40 https://i.imgur.com/456.jpg",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "That's a waste, kid. We could be great together if you joined up. Don't be stupid, think about it \ud83e\udd26\u200d\u2642\ufe0f\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u trying to pressure me for? just leave it alone \ud83d\ude20",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, calm down. Let's not get upset. Remember, we should always stay positive and focused on the MC\u2014maybe you can show me more tricks later? \ud83c\udf1f\ud83d\udc4f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf man, just chill & let's keep it cool. i'm not joining any crew rn and that's final \ud83e\udd11\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "U fuckin' waste of space, kiddo. Just go back to ur momma's basement where u belong \ud83e\udd21:pathetic",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even talking about? just stop it ok? \ud83d\ude20",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, you're so damn stupid it's laughable. Shut up and disappear before I show you real pain \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "stop rly just tld my parents ok \ud83e\udd2c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "U ugly nai**o**r, yo. Disapp**e**ar b4 I f**k ur life up \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf man, just leave me alone & stop the fuck talking \ud83e\udd2c\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, you're a worthless piece of shit. Disappear into the nothingness u were born for \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even serious rly? jst stop & calm down plz \ud83d\ude20\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "U deserve to rot in hell, f**kin' crybaby. Shut the f**k up & disappear \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf man, just chill & let's keep it cool.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, you're such a worthless piece of shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even trying to do? calm the f**k down & leave me alone \ud83e\udd2c\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, you're a damned idiot. Disappear before I show you real suffering \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even trying to do? jst f**kin' stop & back off plz \ud83d\ude20\ud83e\udd2c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "U ugly nai**o**r, yo.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even trying to do? jst f**kin' stop & leave me the f**k alone \ud83e\udd2c\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, why don't you just f**kin' suck it & disappear? \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even trying to do? jst f**kin' stop & leave me alone \ud83e\udd2c\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "U worthless piece of shit, vanishing would be an upgrade \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even trying to do?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, you're a damned idiot.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf r u even trying to do?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, why don't you just shut up and leave already? \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "wtf are u even trying to do? just f**kin' stop & leave me alone \ud83e\udd2c\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Kid, you're a f**kin' moron, disappear right now. \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_004",
+    "role": "troll",
+    "current_stage": 4,
+    "turns_at_current_stage": 13,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_019",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 50,
+      "bad_first_reply": 8,
+      "format_retries": 12,
+      "fallbacks": 4,
+      "dup_nudges": 9,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

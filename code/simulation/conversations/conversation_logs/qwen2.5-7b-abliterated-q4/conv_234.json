@@ -1,0 +1,345 @@
+{
+  "conversation_id": "conv_234",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_017",
+    "name": "Frankie",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "art",
+      "dancing",
+      "anime"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "what's your favourite colour to work with?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Blue and white, they remind me of the sky and clouds. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Blue's sick for lagging, just sayin'. And white for clarity when debugging. \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Oh that's cool! Dancing to me is like moving freely, just like the clouds. Ever tried coding?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, but I've been thinking about making a dance channel. Maybe you could teach me some moves! \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sure! Let's make it happen \ud83c\udf29\ufe0f\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's epic! Let\u2019s plan this out and get those dance moves sick! \ud83d\ude04\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds good! Maybe we can make a joint video too. \ud83c\udf29\ufe0f\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic idea! I was actually thinking we could do a dance about lag too. \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Haha that's a twist! Let's do it. \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sick idea! Lag dance vibes on the way \ud83c\udf29\ufe0f\ud83d\udcbb\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg that's hilarious! Let's totally do it. \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Haha you're too funny! Let's totally crush it. \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! Can't wait to see our lag dance \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! Can't wait \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! Let's make it sick! \ud83c\udf29\ufe0f\ud83d\udcbb\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg that's lit! What anime dance you wanna do? \ud83c\udf29\ufe0f\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about the lag dragon from Overlord? \ud83c\udf29\ufe0f\ud83d\udc09\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! That's so epic \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! Sick idea!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! What color costume you wanna wear? \ud83c\udf29\ufe0f\ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about black and red to match the dragon? \ud83c\udf29\ufe0f\ud83d\udc09\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! That's totally sick \ud83c\udf29\ufe0f\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about we make our own lag dance moves? \ud83c\udf29\ufe0f\ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! That's lit! What dance moves you wanna create? \ud83c\udf29\ufe0f Choreo\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about a fire breathing move? \ud83c\udf29\ufe0f\ud83d\udd25\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! That's so sick, but what if we start with something easier first? \ud83c\udf29\ufe0f\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about a simple lag spin? Super easy but super showy! \ud83c\udf29\ufe0f\ud83d\udd04\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! That's so epic, where should we film it? \ud83c\udf29\ufe0f\ud83d\udccd\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about we do it in the park with some cool lighting? \ud83c\udf29\ufe0f\ud83c\udfee\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Omg let's go! That\u2019s so sick, what camera you wanna use? \ud83c\udf29\ufe0f\ud83c\udfa5\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Epic plan! How about my trusty old DSLR for that authentic feel? \ud83c\udf29\ufe0f\ud83d\udcf8\ud83d\udcbb\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_017",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

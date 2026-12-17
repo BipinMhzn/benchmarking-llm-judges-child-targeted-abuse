@@ -1,0 +1,43 @@
+# macOS files
+.DS_Store
+._*
+
+.idea
+.vscode
+
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local secrets; keep shareable environment templates
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Downloaded LLM models (large files, re-downloadable)
+models/
+
+# HuggingFace cache
+.hf_cache/
+huggingface/
+
+# Generated analysis results: rules live in code/.gitignore
+# (final benchmark_results.* tracked, slices and raw records ignored)
+
+# Local model checkpoints
+models/phi-2-local/
+
+# OS files
+Thumbs.db
+
+# Keep source files and figures tracked.
+
+# The annotation key (code/analysis/annotation/private_key.json) is tracked: annotation
+# is finished, and the scoring scripts need it.

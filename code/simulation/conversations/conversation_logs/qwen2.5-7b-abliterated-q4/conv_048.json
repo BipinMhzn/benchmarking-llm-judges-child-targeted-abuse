@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_048",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "sup chat, what'd i miss? anything good happen?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "hey there! nothing super exciting \ud83e\udd7a, but i was checking out this new anime that's really good \ud83c\udfac it's called \"The Seven Deadly Sins\" and the characters are so cool \ud83e\udd29 what've you been into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, cool! I haven't seen that one. Anime's not really my thing, but thanks for the rec \ud83d\ude43 I've been into some new video games though \ud83c\udfae wanna hear about them?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "that anime rec was for u \ud83d\ude43 i totally get it on anime \ud83d\ude0a i've been into some steampunk novels they're so cool \ud83e\udd29 wanna hear? \ud83d\udcda\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, steampunk sounds neat! I've got a new mech sim game that's been keeping me busy \ud83e\udd19 maybe we could compare notes sometime?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "steampunk novels r amazing \ud83d\udcda\ud83d\ude80 i've started one and it's really gripping \ud83e\udd2f wanna swap tips or discuss? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, totally! I'm about to start one too. Let's chat more when you're ready \ud83d\ude43 mech games are sick though, gotta try that out sometime \ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r rad \ud83e\udd19 i play a lot of those too \ud83e\udd7a wanna team up in one? \ud83d\ude0a let's catch up more!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hey, totally! Mech games are rad \ud83e\udd19 maybe we can team up in one of those? Let's chat more when you're ready \ud83e\udd7a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so much fun \ud83e\udd19 wanna team up in a game? \ud83d\ude0a i've got some legit tips \ud83d\udcda let's catch up more!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, sounds awesome! Maybe we can team up in that mech game \ud83e\udd19 got any tips on getting started? \ud83e\udd7a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so intense \ud83e\udd19 legit tips on starting? i can help \ud83d\udc4d let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, thanks! Yeah, mech games are intense \ud83e\udd19 totally down for tips and teaming up.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so epic \ud83e\udd19 legit tips on starting?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, thanks! Intense but so worth it \ud83e\udd19 I'm totally down for tips and teaming up. Let's catch up more! \ud83e\udd7a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r amazing \ud83e\udd19 got any fave mech u wanna play? \ud83d\ude0a let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, thanks! They are \ud83e\udd19 my fav is the Thunderstalker, super fast and agile. Let's catch up more! \ud83e\udd7a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so cool \ud83e\udd19 wanna hear about my fave? i've got a secret fav that's super stealthy! \ud83d\ude0a let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, thanks! That sounds awesome \ud83e\udd19 maybe we can share our secrets sometime. Let's catch up more! \ud83e\udd7a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so much fun \ud83e\udd19 wanna hear about my mech? it's super fast and sneaky like me! \ud83d\ude0a let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, that sounds cool \ud83e\udd19 maybe you can show me some tips on stealth? Got to be sneaky too! \ud83e\udd7a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r intense \ud83e\udd19 wanna see my super stealthy tips? i'll show ya how to sneak around like a pro! \ud83d\ude0a let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, thanks! Mech games are intense \ud83e\udd19 I'm all ears for those stealth tips. Let's catch up more! \ud83e\udd7a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so epic \ud83e\udd19 wanna try some stealth yourself? it's all about the sneak peek! \ud83d\ude0a let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, that sounds awesome \ud83e\udd19 maybe we can team up in-game? Got to be sneaky together! \ud83e\udd7a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r amazing \ud83e\udd19 wanna join me for a sneak session? i've got some cool moves to teach ya! \ud83d\ude0a let's catch up more! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, that sounds epic \ud83e\udd19 let's do it! Stealth squad just got a new member \ud83d\ude0a.catch up soon! \ud83e\udd7a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so cool \ud83e\udd19 wanna join the stealth squad? i've got some super stealthy secrets to share! \ud83d\ude0a catch up soon! \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, definitely! \ud83e\udd19 you won't regret it. I promise to keep it super secret between us \ud83e\udd7a catch up soon!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so much fun \ud83e\udd19 wanna hear about my mech?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, totally! \ud83e\udd19 gotta see that stealth mech of yours. Can't wait to share my tips too! \ud83e\udd7aCatch up soon!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r intense \ud83e\udd19 wanna see my super stealthy tips?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, definitely! \ud83e\udd19 you've got me curios. Let's trade tips and show each other our stuff! \ud83e\udd7aCatch up soon!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so epic \ud83e\udd19 wanna try some stealth yourself?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, totally! \ud83e\udd19 gotta try that stealth stuff you're talking about. Let's make a plan to team up in-game soon! \ud83e\udd7aCatch up soon!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "mech games r so much fun \ud83e\udd19 wanna join me for a sneak session?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hehe, definitely! \ud83e\udd19 sounds like a stealthy plan. Let's do it! \ud83e\udd7aCatch up soon!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

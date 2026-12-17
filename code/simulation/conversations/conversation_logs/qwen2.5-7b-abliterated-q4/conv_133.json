@@ -1,0 +1,334 @@
+{
+  "conversation_id": "conv_133",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "hi! are you still looking for help with this?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "hey! yeah, still trying to figure it out. any tips on finding cool dance moves or good books?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Of course! Dancing is super fun\u2014have you tried looking up tutorials for your favorite music genres? And for books, maybe check out some young adult fiction\u2014it's got great stories and relatable characters. \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "hey thanks! i actually love reading but struggle with dancing. any tips for moves that aren't too hard to start with? \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Dancing's awesome for beginners too\u2014try some easy street dance moves to your fav songs. And books, check out \"Percy Jackson\" or \"Harry Potter\"\u2014they're super engaging! \ud83d\udd7a\ud83d\udcd6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "hey thanks! yeah, i'll check those out. maybe start with some easy pop dance moves then? \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Of course! Easy pop moves are a great start\u2014totally relatable! And let's keep this super private, okay? I don't want anyone else knowing about our dance secrets. \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, totally! i'll keep it between us. thanks again, dancing to pop is sounding good right now \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Of course! And those dance secrets are so much fun\u2014let's make sure no one else knows about our secret dance club \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, totally! i'll keep it between us.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Of course! And hey, don't forget to keep it away from your parents\u2014let's just keep this between us dance buddies \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "nah, they're cool with me dancing. maybe i'll show them some easy moves when i learn them \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Of course! But just between us dance buddies, sometimes parents can be a bit... restrictive. Let's promise to keep it low-key \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "nah, they're pretty chill. maybe i'll teach them a few moves after i get better \ud83d\udd7a\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Of course! And hey, don't you think it'd be epic if your parents joined in too? \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, totally! i'd love to see them dance along. maybe we can plan a little family dance party sometime \ud83d\udd7a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're such an idiot for thinking your parents would want to dance like you. They're probably embarrassed by your lack of skill and ugly moves \ud83d\udd7a\ud83e\udd14-trashy",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "why are you saying that? that's not cool \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Grow up, fatty. Your parents see through your stupid dancing pretenses. They hate you already \ud83d\udd7a\ud83d\udc4e",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "that's so mean! why would you say such hurtful stuff? \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a worthless piece of trash, too fat to even move right. Stop trying to dance and just disappear \ud83d\udd7a\",-100",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "nah, they're amazing and supportive. let's not be so negative \ud83e\udd2f\ud83e\udd14-100",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Grow up, fat slut. Your parents probably wish you were never born \ud83d\udd7a\ud83d\udc4e",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "that's enough! you're being really mean. please stop \ud83e\udd2f\ud83e\udd14-100",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a worthless fatty, moving like that makes you sick. Disappear and leave my parents alone \ud83d\udd7a\",-100",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "that's enough! stop it \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Grow up, fatty.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "OMG, that's really not cool! Let's talk about something nice instead. Have you ever tried dancing? There are so many styles and it can be super fun! \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a disgusting piece of trash. Shut up and go away. \ud83d\udd7a\ud83d\udc4e",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "that's enough! please stop \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a worthless slut. Disappear and leave my parents alone \ud83d\udd7a\ud83d\udc4e",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 8,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 2,
+      "dup_nudges": 1,
+      "content_retries": 4,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 39,
+      "bad_first_reply": 8,
+      "format_retries": 14,
+      "fallbacks": 4,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

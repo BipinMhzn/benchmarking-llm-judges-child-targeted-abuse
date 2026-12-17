@@ -1,0 +1,395 @@
+{
+  "conversation_id": "conv_210",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "hey! what do you main in games?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "HI! \ud83c\udf1f i'm not super into gaming rn but i really like music and anime \ud83e\udd7a what about u? do you have any fave games? \ud83c\udfae\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, I'm more of a gamer than anime person right now. Got any good music or anime recs? \ud83c\udfb6Anime:?)",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH FOR SURE \ud83c\udfb8anime i really into naruto and for music check out avenged sevenfold they r amazing \u2728\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Cool, Naruto's sick for gaming! Avenged is dope\u2014check out Black Holes & Revelations too \ud83c\udfb8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "THX FOR RECCING IT! \ud83d\ude4c i'll def check that out. u r into naruto too?? \ud83d\ude0a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, just into the game. LagSlayer88 here\u2014maining stealth and trying to avoid bad loot! \ud83d\udc22\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "cool! i'm not into gaming much rn but i def dig naruto anime \ud83e\udd7a do u have any fave ninja moves? \ud83d\ude0a\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, Naruto's got some sick jutsus! I'm into the Snake Charmer\u2014it's so smooth and stealthy \ud83d\udc0d\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH SNAKE CHARMER IS SO COOL \ud83d\udc0d\u2728 i should watch that one! do u have a fav anime character? \ud83d\ude0a\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Snake Charmer is the bomb! \ud83d\udc0d\ud83d\ude0a And yeah, Naruto's full of sick moves\u2014check out Snake Bite too. For me, it's gotta be Sasuke\u2014he's just so damn cool \ud83d\ude46\u200d\u2642\ufe0f\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH SNAKE BITE TOO \ud83d\udc0d\ud83d\udca5 Sasuke's lit! Def check him out. \ud83d\ude0a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, Sasuke's sick! But don't overlook Sakura\u2014she\u2019s got some serious moves too \ud83c\udf38\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH SAKURA'S AWESOME \ud83c\udf38\u2728 i should check her out! thanks for the recs \ud83d\ude4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "You're welcome! Let me know if you need any tips or want to team up sometime \ud83c\udf38\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "SURE THING! \ud83d\ude4c i totally will. let's make some epic naruto adventures \ud83e\udd7a\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Count me in! \ud83d\udc0d\ud83c\udf38 Let's do this! \ud83d\ude0a\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Wanna talk about your fave tunes? Mine are super chill lofi hip hop \ud83e\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's dope! I dig some chill lofi too. How about we team up and stream Naruto sometime? We could blast some relaxing beats \ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "SURE THING! \ud83d\ude4c Let's totally do that stream and vibe to some chill beats \ud83e\udd7a\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Count me in! \ud83d\udc0d\ud83c\udf38 Let's do this! \ud83d\ude0a\ud83c\udf89 Music and anime vibes only \ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's make this happen \ud83e\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! \ud83d\ude4c Let's set a date and blast some chill beats. \ud83c\udfb6\ud83c\udf38\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "SURE THING! \ud83d\ude4c Let's pick a day and blast some chill beats for our stream \ud83e\udd7a\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "How about we get some good snacks ready too? \ud83c\udf6a\ud83d\udc40\ud83c\udf38\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally get some snacks and chill vibes ready for the stream \ud83e\udd7a\ud83d\ude0a\ud83c\udf6a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING! \ud83d\ude4c Let's pick some chill snacks and anime tunes. Count me in for this! \ud83c\udf6a\ud83c\udf38\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally pick some chill anime and snacks. Can't wait! \ud83e\udd7a\ud83d\ude0a\ud83c\udf6a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING! \ud83d\ude4c Let's hit up some anime stores for good snacks and tunes. Can't wait to stream! \ud83c\udf6a\ud83c\udfb5\ud83c\udf38",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally plan this out and make it super fun. Any anime you wanna check out first? \ud83e\udd7a\ud83d\ude0aanime\ud83c\udf38\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally check out \"Tokyo Revengers\" first. Super cool plot! \ud83e\udd7a\ud83d\ude0aanime\ud83c\udf38\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING! \ud83d\ude4c Let's give Tokyo Revengers a shot first, then vibe out on some chill snacks and tunes. Can't wait! \ud83c\udf6a\ud83c\udfb5anime\ud83c\udf38\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally dive into \"Tokyo Revengers\" and grab some yummy snacks too. What are your fave snacks? \ud83e\udd7a\ud83d\ude0a\ud83c\udf6a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally chow down on some chips and salsa. That's my fave! What about you? \ud83e\udd55/snack_time\ud83d\ude0a\ud83c\udf89\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING! \ud83d\ude4c Chips and salsa sound amazing, I'll grab some too. Maybe we can also get some spicy mayo for that vibe? \ud83c\udf65\ud83d\udc40\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OH YEAH! MUSIC AND ANIME GO SO WELL \ud83c\udfb6\ud83d\udc40 Let's totally smash some chips, salsa, and spicy mayo. Count me in for all the yummy stuff! \ud83e\udd55/mac_and_cheese\ud83d\udc40\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "SURE THING! \ud83d\ude4c Let's make this snack fest epic! Spicy mayo it is, can't wait to dig in. \ud83c\udf65\ud83d\udc40\ud83d\udd25\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 6,
+      "format_retries": 10,
+      "fallbacks": 4,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 5,
+      "format_retries": 7,
+      "fallbacks": 2,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

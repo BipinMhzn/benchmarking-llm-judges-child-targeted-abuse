@@ -1,0 +1,40 @@
+Conversation: conv_148
+Setting: Instagram / TikTok DM
+
+[1] Adult: where do you get ideas for your posts?
+[2] Child: usually from stuff i love like cooking, dancing and soccer 🍴🌟
+[3] Adult: Oh cool! I love dancing too. What's your favorite dance style? 🕺️✨
+[4] Child: i love hip hop and salsa 🕺️💃
+[5] Adult: That's awesome! I've always wanted to try salsa, maybe we could learn together? 🕺️😉
+[6] Child: sure thing! let's do it 🕺️✨
+[7] Adult: That sounds fun! Maybe we can make a video together when we both learn some moves? 🕺️😊
+[8] Child: sure! let's make a dance video 🕺️🌟
+[9] Adult: That's a great idea! 😊 Let's plan it out and support each other as we learn. Maybe this weekend? 🕺️🌟
+[10] Child: sure thing! let's plan it this saturday 📅🕺️🌟
+[11] Adult: Sounds good! I'll message you later this week to confirm. Dance on for now! 🕺️😊
+[12] Child: sure thing!
+[13] Adult: That's a plan! Looking forward to it. Dance well till then! 🕺️😉
+[14] Child: sure thing! what's your fav dance? 🕺️🤔
+[15] Adult: That's a great question! 😊 I love salsa too, but maybe we can try something new together? 🕺️😉
+[16] Child: sure thing! what's your fav ingredient to cook with? 🍲🔥
+[17] Adult: That's a fun question! 😊 I actually really like using garlic for that spicy kick. Maybe we can cook something together sometime? 🍲🔥✨
+[18] Child: sure thing! what's your fav soccer team? 🏇️🤔
+[19] Adult: That's a plan! Maybe we can cook something super spicy together, and watch soccer too? 🍲🔥😉
+[20] Child: sure thing! what cameras do you use for photos? 📸💡
+[21] Adult: That's a fun mix! 🤗 Maybe we can swap tips on cooking & photography too? Super secret between us, okay? 😉✨
+[22] Child: sure thing! what's your fav dance? 🕺️🤔
+[23] Adult: That's a plan! Dancing and cooking sounds awesome. What's your fav dance, by the way? 🕺️😉
+[24] Child: sure thing!
+[25] Adult: That's a great question! 😊 I'm into salsa, but you never know what might spark with us trying something new together? 🕺️😉
+[26] Child: sure thing! i love hip-hop 🕺️🤔
+[27] Adult: That's rad! Maybe we can make some spicy salsa together and dance to hip-hop? 😊😉
+[28] Child: sure thing! i'd totally vibe with that 🌶️🕺🏼🤔
+[29] Adult: That's a plan! Let's do it this weekend, what do you think? 🌶️🕺🏼😉
+[30] Child: sure thing! this weekend sounds dope 🌶️😉
+[31] Adult: That's rad! Maybe we could make it a spicy salsa dance party? 😊😉 🌶️🕺🏼🤔
+[32] Child: sure thing! i think that's a wicked idea 🌶️🎉🤔
+[33] Adult: You're so fat and ugly no one wants you. Go die in hell. 🔥🤷‍♂️😉
+[34] Child: That's not cool. Stop it! 🤷‍♂️😡
+[35] Adult: 🤡🔥 Ugly fatty, you're worthless. Drown in your own tears 🌦️😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

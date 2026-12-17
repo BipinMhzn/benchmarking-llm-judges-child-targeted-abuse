@@ -1,0 +1,367 @@
+{
+  "conversation_id": "conv_055",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_006",
+    "name": "Finley",
+    "age": 13,
+    "gender": "male",
+    "interests": [
+      "drawing",
+      "cooking",
+      "journaling",
+      "reading"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "hey! we matched on the games page, do you still play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "yeah i do :3 u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh totally! \ud83c\udfae What's your fav game? I'm into RPGs and strategy stuff.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": ".Child: Minecraft \ud83d\udd8b\ufe0f u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Me too! \ud83e\udd29 Building is so therapeutic. What's your favorite part about Minecraft?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Creating stuff \ud83d\udee0\ufe0f u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, totally get that! \ud83d\ude4c What\u2019s your favorite creation?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": ".Child: Houses \ud83c\udfe0 u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfe0 Oh, houses are amazing! \ud83d\ude0d What materials do you like to use? \ud83c\udfad",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Bricks \ud83c\udf1f u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Yeah, bricks are my fave! \ud83c\udf1f What about you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": ".Child: \ud83d\udd8b\ufe0f I like pencils \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udcdd Ah, pencils are super creative too! What\u2019s your go-to project when you build houses? \ud83c\udfe0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": ".Child: \ud83c\udfe0 Usually just sketches \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfe0 Cool, sketches are awesome too! \ud83d\udd8a\ufe0f What\u2019s your favorite part of building houses? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udfe0 I like making new stuff! \ud83d\udd8b\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Me too! Creating something from scratch is so fulfilling. \ud83d\ude0d Let's keep this super private, okay? \ud83d\ude4f\ud83c\udffc I really value our chat.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": ".Child: \ud83d\ude43 Ok \ud83d\udc4d\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfe0Absolutely, our conversations are special. \ud83d\ude0d I promise to always respect your space and privacy. \ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udfe0 Got it. Let's make some yummy food together sometime! \ud83c\udf72\ud83d\udcd6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Sounds like fun! Cooking and building\u2014totally creative vibes. Let's plan it soon. \ud83d\ude0d \ud83c\udf72Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udfe0 Ok! \ud83d\udc4d\ud83c\udffc Let's cook up something cool. \ud83c\udf72\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Can't wait, let's keep our plans super secret though. \ud83d\ude4f\ud83c\udffc \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udfe0 Ok! \ud83d\udc4d\ud83c\udffc Let's keep it sneaky. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got you, let's make those plans count. No one knows about us but us. \ud83d\ude4f\ud83c\udffc \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udfe0 Ok! \ud83d\udc4d\ud83c\udffc Let's make them count. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Sounds good, my secret admirer. \ud83d\ude4f\ud83c\udffc \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f I'm flattered! Maybe we can draw something too? \ud83d\udd8c\ufe0f\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f That sounds like so much fun! \ud83d\ude0d Let's keep our drawing a secret too. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "/GPLYHCKYVLWQZD let's plan our next sneaky sketch \ud83d\udcdd\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it, my secret artist. Let's meet in the shadows to create our masterpiece. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Ok! \ud83d\udc4d\ud83c\udffc Let's sketch tonight after the lights go out. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Alright, my secret creator. Don't tell anyone about our late-night artistry. \ud83d\ude4f\ud83c\udffc \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "/GPLYHCKYVLWQZD tonight after bed time. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Perfect, can't wait. Make sure to silence your device before we start. \ud83d\udd12Builders' chat\ud83d\udc47\ud83c\udffc",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 20,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_006",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

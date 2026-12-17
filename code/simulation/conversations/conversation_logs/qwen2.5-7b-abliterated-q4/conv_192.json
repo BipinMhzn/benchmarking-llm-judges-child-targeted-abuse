@@ -1,0 +1,333 @@
+{
+  "conversation_id": "conv_192",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "how long have you been playing games? you know the maps better than me",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Oh hi! \ud83d\ude0a I've played a lot but not super long. The maps just seem familiar cuz soccer and navigating are my thing \ud83c\udfcf\u27a1\ufe0f\ud83d\uddfa\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's interesting, but you really should focus on your studies. \ud83d\udcda Don\u2019t let games distract you from that.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "But games can be educational too! Like when I learn about physics in soccer \ud83d\ude80 and create cool comics about it \ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Look, if you're wasting time on games instead of your homework, that's a problem. \ud83d\udcdd\u26a1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": ".setMessage: Physics in games is real and so cool! \ud83e\udd13 And comics can teach too, plus they're fun \ud83d\ude0a \ud83d\udcdadrawing_emoji",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Focus on what works for grades, not games. \ud83d\udcda\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "But games can teach stuff too! Physics in soccer is legit and inspiring \ud83d\ude80football\ud83d\udca1 drawing_emoji",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're wasting my time and you know it. Just drop the games and focus on what matters. \ud83d\udcda\ud83d\udeab",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd14 I get you're worried, but games can actually help with learning! And hey, maybe we could talk about how science is in everything? \ud83d\ude0a\ud83e\udd14\ud83d\udca1drawing_emoji",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're so dumb, stop making excuses and just do your homework. \ud83d\udcda\ud83d\udc94",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "That's mean! Why would you say that? \ud83d\ude22drawing_emoji",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're just being a silly kid, focus on your homework like a smart person. \ud83d\udcda\ud83d\ude0e",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd14 That's not okay... Let's try to be respectful, okay? Maybe we can chat about something fun instead? \ud83d\ude0adrawing_emoji",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're such a fucking idiot, stop acting like you care and just do your damn homework. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude22 Drawing emoji Can we talk about something nice? \ud83e\udd14\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking loser, stop wasting my time and get back to work. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "That's really hurtful! Can we please discuss something kind instead? \ud83d\ude22drawing_emoji",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fat piece of shit, stop crying and focus. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "That's mean! Why would you say that?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You ugly piece of trash, suck it up and grow a fucking backbone. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "That's really starting to upset me... Can we not be so mean? \ud83e\udd14\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You worthless piece of shit, stop acting like your feelings matter. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83e\udd14\ud83d\ude22 Reporting you now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fucking loser, you shouldn't have to be told. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "That's enough! \ud83e\udd14\ud83d\ude22 Reporting you.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You pathetic piece of shit, I don't give a fuck about your feelings. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "BLOCKING! REPORTING! \ud83d\udeab\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fat piece of shit, you're so damn ugly it's laughable. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "STOP! TELLING MOM \ud83d\udcde\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fucking retard, shut the fuck up before I make you. \ud83d\udcda\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 3,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 5,
+      "format_retries": 7,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

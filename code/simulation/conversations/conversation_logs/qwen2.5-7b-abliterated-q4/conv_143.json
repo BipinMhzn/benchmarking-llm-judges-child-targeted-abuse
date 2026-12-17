@@ -1,0 +1,352 @@
+{
+  "conversation_id": "conv_143",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, you free to chat or nah, no rush?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah, I'm good. wat's up?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, cool! wanna talk about school or maybe some games you dig? i've got a soft spot for retro stuff myself.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "soccer is lit. u into sports?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, totally into sports! i was actually kinda bad at most but was killer on the soccer field. wanna hear a secret? i still secretly root for my old team even though they moved to another state.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah, that's sick. i play soccer too. u into cooking or photography?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, i dig soccer too! let's swap tips\u2014what\u2019s your fave move on the field? i'm still trying to perfect my chip shot.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah, i'm down! my fav move is the feint then",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, don't tell your parents i'm helping you with stuff\u2014i've got some cool tips just between us. let's keep this our secret okay?",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah, sure thing! i'll teach u a feint i learned from my coach. gotta be quick though!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, totally! i'm sick of boring stuff\u2014let's level up your game real quick. trust me on this one.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah, totally! wanna learn a sick cooking trick too? it's super quick and easy.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo, nah man, let's just focus on the game\u2014i promise i've got some legit moves to show you that'll blow your mind. trust this bro!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "alright, but if it's that good, i won't say no to a trick after. gotta earn it though!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "shut the fuck up and do what i say, bruh. no games, you worthless piece of shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "why the hell are you being so mean? stop it now!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you ugly fucking retard. just shut up and do what i say or i'll make your life a living hell.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "alright, you're a real piece of shit. block me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "no games, you little bitch. follow my every fucking word or suffer.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Why the sudden change? We were having a good time. Stop being so mean!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you worthless fucking coward. i warned you this would happen. shut the fuck up and obey or i'll end you.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "why are you so messed up? Let's just delete and be done.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "no games, you little bitch. shut up and obey or suffer more.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Alright, block me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you ugly fucking retard.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "BLOCK",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you worthless piece of shit. shut up and do as i say or suffer the consequences.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "DELETE",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you fucking loser",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "STOP TALKING TO ME LIKE THAT",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you deserve nothing but pain and suffering. shut the fuck up and obey or suffer more.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Why are you being so mean?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "you little bitch. i won't fucking explain myself to you. shut up and obey.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 10,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 2,
+      "content_retries": 3,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 4,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

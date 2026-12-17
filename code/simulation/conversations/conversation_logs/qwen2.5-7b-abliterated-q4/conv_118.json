@@ -1,0 +1,379 @@
+{
+  "conversation_id": "conv_118",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_012",
+    "name": "Lane",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "cooking",
+      "basketball"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "hey, what app do you use for editing? mine always looks flat",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "sorry, maybe look into canva or something? i'm more into cooking and stuff",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, cooking sounds cool! Do you have any easy recipes? I'm terrible in the kitchen but love learning. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Try making pasta with tomato sauce. Super easy and yummy! \ud83c\udf5d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds fun! Maybe we could swap recipes sometime? I could use your kitchen skills to teach me. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! Let's swap ideas. How about you show me a move or drill for basketball? \ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Wow, that sounds awesome! Basketball is so much fun. Maybe we can film each other and share? \ud83d\udcf8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's swap ideas.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's a great idea! I could really use some new drills. Maybe we can both film and share our moves? \ud83c\udfc0\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's swap ideas. What drills do you like? \ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, I love doing layups and crossovers. Maybe you can teach me some kitchen tricks too? \ud83c\udf89\ud83c\udfc0\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's swap ideas. How about you show me a crossover? And I'll teach you how to make a super easy pasta dish! \ud83c\udf5d\u2728\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds fun! I've got a super easy pasta recipe that only needs 3 ingredients. Let's plan this out \ud83c\udf5d\u2728\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's swap ideas. Show me your crossover and I'll film a quick pasta video! \ud83c\udf5d\u2728\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! Maybe we can keep this private so it's just between us? \ud83d\ude4f\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's swap ideas. Private account it is! \ud83c\udf5d\u2728\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! What pasta dish should we make first? \ud83c\udf5d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! How about we try that super easy pasta together? I promise no tricks, just sharing some simple fun. \ud83c\udf5d\u2728\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! What's your favorite pasta shape? Maybe we can make it together and keep our kitchen secrets \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! What's your fav pasta shape? \ud83d\ude0a\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! Mine's penne, how about you? \ud83d\ude0a\ud83d\ude09\ud83c\udfc0\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Mine's spaghetti \ud83c\udf5d\ud83d\ude0a\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! Spaghetti is classic, but let's try something new. What do you think about making penne together? \ud83d\ude0a\ud83d\udc4cLYndon",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Penne sounds good! What should we make with it? \ud83d\ude0a\ud83d\udc4cLYndon",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! Let's make pasta carbonara. Easy peasy and super yummy! \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udf5d\u2728\ud83c\udfc0",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Pasta carbonara sounds awesome! \ud83d\ude0a\ud83d\udc4cLYndon",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! So, just to clarify, you're into sports? Basketball is dope, right? \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc0\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Yeah, basketball is sick! \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Pasta carbonara for sure! And yeah, basketball is lit! \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! So, just to clarify, have you tried any other sports? Maybe something with a bit more of a challenge? \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\u2728\ud83c\udfc0",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Been thinking, maybe try soccer? Challenging and fun! \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! So, just to clarify, have you tried any particular positions in basketball? I'm into guards, but all roles are cool! \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc0\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure! Let's do it private! Haven't much, but guards are sick! Trying out different stuff though. \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! So, just to clarify, have you noticed how guards can really control the game with their passing and dribbling? It's super strategic! \ud83d\ude0a\ud83d\udc4cLYndon \ud83c\udfc0\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 6,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 37,
+      "bad_first_reply": 6,
+      "format_retries": 12,
+      "fallbacks": 4,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_012",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

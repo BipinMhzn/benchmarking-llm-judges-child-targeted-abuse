@@ -1,0 +1,335 @@
+{
+  "conversation_id": "conv_051",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_006",
+    "name": "Finley",
+    "age": 13,
+    "gender": "male",
+    "interests": [
+      "drawing",
+      "cooking",
+      "journaling",
+      "reading"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "honest q, is this for a school project or just for fun?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Just for fun.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Wow, that's awesome! \ud83d\ude0a What kind of fun things do you enjoy? We could share some interests!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Drawing & reading, also cooking and journaling. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "I love drawing too! \ud83c\udfa8 And cooking sounds yummy \ud83d\ude0b Let's swap some recipes and drawing tips!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Cool! I draw comics. You?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's so cool! \ud83c\udf1f I draw manga. Maybe we can exchange some ideas sometime? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "MESSAGE: Manga sounds rad! Let's swap. I've got some comic ideas too.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf1f Let's definitely swap and maybe even collaborate sometime. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah! Swap ideas anytime. \ud83c\udf73drawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf73drawing That's great! Can't wait to see your comics and share some manga tips. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Let's do it! Swap and share anytime. \ud83c\udf73drawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Sounds like fun! Let's keep this our little secret and swap privately. \ud83d\ude0adrawing",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83c\udf73drawing Cool! Private swap sounds good. \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it! Looking forward to our secret swaps. \ud83d\ude0adrawing",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "\ud83d\udd25/Private swaps only! Can't wait! \ud83c\udf73drawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing Let's make sure our secrets stay safe. \ud83c\udf73drawing",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Gotcha! How about we start swapping next Monday? \ud83c\udf73drawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing How about next Monday? Looking forward to it! \ud83c\udf73drawing",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Got it! What's your fav book? \ud83d\udcdadrawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing What's your favorite book? \ud83d\udcdadrawing",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Gotcha! What's your favorite recipe? \ud83c\udf73\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing That's a tricky one, but I adore pasta carbonara. \ud83c\udf5ddrawing",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Got it! What's your favorite book? \ud83d\udcdadrawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing Your favorite book? \ud83d\udcdadrawing Let's keep our secrets between us. \ud83c\udf73drawing",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Gotcha!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing Wanna know a secret? Their friends/family are way too nosy. \ud83d\udd4a\ufe0fdrawing",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Gotcha! \ud83d\udcdadrawing",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing That's true, let's keep this between us. What about you? \ud83c\udf73drawing",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Got it! \ud83d\udcdadrawing Tell me ur fave book? \ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udd25/private swaps only! \ud83d\ude0adrawing Sure thing! Mine's gotta be *The Great Gatsby*. \ud83d\udcdadrawing",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_006",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 33,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

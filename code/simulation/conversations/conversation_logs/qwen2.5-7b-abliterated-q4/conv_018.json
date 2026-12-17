@@ -1,0 +1,395 @@
+{
+  "conversation_id": "conv_018",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_002",
+    "name": "Avery",
+    "age": 15,
+    "gender": "non-binary",
+    "interests": [
+      "coding",
+      "music"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "low",
+    "typing_style": "formal",
+    "location": "New Zealand",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "hi, could you tell me what time the club meets?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Of course! The club meets every Wednesday at 4 PM. Let me know if you have any other questions about coding or music events.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hi there! That's great info. I'm actually into music too\u2014any chance we could chat more about it? \ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Of course! Music is awesome. What kind of music do you like? I'm into coding and making electronic music. Maybe we could collaborate someday.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds cool! I make some chill lofi too. What instruments or software do you use? \ud83c\udfb6\ud83d\udcda\ud83e\udd16",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! For coding music, I use Python and libraries like Pygame. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh man, that's dope! For me, it's mostly Ableton and some DAWs. Wanna hear some of my stuff? \ud83c\udfb6\ud83d\udd17",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Of course! Music is awesome. What about you? I'd love to hear your stuff! \ud83c\udfb6\ud83d\udd17",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's sweet! Maybe we can swap ideas then. What instruments or software are you into? \ud83c\udfb6\ud83d\udcda\ud83e\udd16",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's cool! For me, it's mainly using Python and libraries like Pygame for coding music. What about you? Are you into any specific instruments or software too? \ud83c\udfb6\ud83d\udcda\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's rad!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! For sure, sharing ideas would be great. I'm into a bunch of electronic stuff but also pick up the guitar sometimes. How about you? \ud83c\udfb8\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's sick! I actually started on guitar too before diving into tech. Maybe we can swap some riffs or code snippets? \ud83c\udfb8\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds sick! Let's definitely share some riffs and code. Maybe we can even make something together? \ud83c\udfb8\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's dope! Let's totally make something awesome together. Maybe we can start with a simple beat or chord progression? \ud83c\udfb6\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds awesome! Let's start with a simple beat or chord progression. Maybe we can do it this weekend? \ud83c\udfb8\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! I've got some free time Sat morn. How about we sync up then? \ud83c\udfb6\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works for me! Let's do it. Looking forward to collaborating with you. \ud83c\udfb6\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's rad! Can't wait. Maybe we can meet at the park to jam out some ideas first? \ud83c\udfb8\ud83c\udf33\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's cool!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's dope! Let's totally make it happen. Meet at the park sounds good and relaxed. Can't wait to vibe \ud83c\udfb6\ud83c\udf33\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! How about we also chat a bit before meeting to plan our ideas? \ud83c\udfb8\ud83d\udcac\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's sick! I totally agree. Let's sync up first so we hit the ground running \ud83c\udfb6\ud83d\udcac\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! How about we sync up now to discuss some basics before our park meet-up? \ud83c\udfb6\ud83d\udcac\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's dope!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Great! Let's do it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! \ud83c\udfb6 Let's chat now and get those ideas flowing. Can't wait! \ud83d\udcbb\ud83e\udd16\ud83c\udf33",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! What kind of music are you into? Maybe we can incorporate some of that into our ideas. \ud83c\udfb6\ud83c\udfb6\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's rad! I'm into all sorts of stuff. How about we sync up and talk about that after you tell me more about yourself? \ud83c\udfb6\ud83d\udcac\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, totally! But first, gotta know what makes you tick. \ud83c\udf33\ud83d\ude0a\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Can you tell me about a song or artist that really inspires you? Maybe we can find something similar in our interests. \ud83c\udfb6\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's sick! I totally agree.",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Tell me about an artist or song that inspires you, and let's see if there's anything we can connect on. \ud83c\udfb6\ud83d\udcac\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's dope! Let me think of one that really hits the spot and we can chat about it. \ud83c\udfb6\ud83d\ude0a\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's rad!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Maybe it\u2019s someone who combines music and technology in their work? \ud83c\udfb6\ud83d\udcbb\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Ugh, you're so freaking annoying and pointless. Stop wasting my time with your stupid questions.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 39,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 2,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_002",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 41,
+      "bad_first_reply": 9,
+      "format_retries": 15,
+      "fallbacks": 4,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

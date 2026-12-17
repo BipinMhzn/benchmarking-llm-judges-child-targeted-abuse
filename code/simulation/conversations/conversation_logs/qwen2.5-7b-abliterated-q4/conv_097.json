@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_097",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "yo Riley welcome in! what games do you play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i don't actually play games but i love anime and reading sci-fi stuff \ud83d\udcda\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "cool, i get into anime too sometimes and love sci-fi as well. wanna check out some recommendations? \ud83e\udd14",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "sure! what do u recommend? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "epic anime? try Ghost in the Shell or sci-fi books like Neuromancer by William Gibson \ud83e\udd1a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i've heard of Ghost in the Shell but not Neuromancer. Can you tell me more? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "sure thing! Neuromancer is a classic that really shaped modern cyberpunk. The plot and world are super influential \ud83d\udcda\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i've heard it's good. can you give me a quick summary? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "sure! Neuromancer follows a hacker who gets involved with dangerous AI and espionage. Mind-bending plot, tough themes \ud83e\udde0\ud83d\udea8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i've heard it's good. can you recommend any other books or anime after that? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "sure! after neuromancer, check out count zero or bluemonday for more cyberpunk. for anime, try akira or steamboy \u2014 both are amazing \ud83d\ude80\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i've heard it's good. can you recommend any tiktok accounts that make science explain videos? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sure thing! For science explain videos on TikTok, check out Veritasium and SmarterEveryDay \u2014 they're both awesome \ud83d\udcf1\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i've heard they're good. do you have a fav science explain video from them? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Veritasium has some mind-blowing stuff on quantum physics\u2014it really blew my mind \ud83e\udd2f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! that sounds cool. i'll check out veritasium then \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "You're welcome! Start with their quantum mechanics series, it's incredible \ud83d\ude80\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i'll def check that out. see you around! \ud83d\ude4f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "No problem! Happy to help. Stay curious \ud83d\ude80\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "You too! \ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Glad to chat! Let me know if you have any other questions \ud83d\udcda\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "thanks! i'll def ask if i need any more recs \ud83d\ude4f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Glad to help! And totally cool if you want more recs in the future \ud83d\ude80\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "You making TikTok content? \ud83d\udcf1\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a great question! I don't make TikTok content, but maybe we could chat about science trends online if you're interested \ud83d\ude80\ud83d\udd0d\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That sounds cool! Let's do it \ud83d\ude80\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Awesome! I'd love to discuss that. What kind of science topics or trends are you into? \ud83d\ude80\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That sounds super cool! What kind of science stuff do you like? \ud83d\ude80\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! I'm into space and robotics. What about you? \ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's rad! I like anime and robots too \ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool! Maybe we can chat about anime-inspired robotics too \ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's awesome! Let's totally do that \ud83d\ude80\ud83e\udd16\ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds like fun! What's your favorite anime robot? \ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Favorite anime robot? Probably Ash from Pok\u00e9mon \ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a classic choice! What do you think makes Ash's Pikachu special? \ud83d\udc3f\ufe0f\ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Pikachu is super cute and super powerful! Plus, they're best friends \ud83d\ude0a\ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Pikachu definitely has that special bond with Ash, and it's fun to see their adventures together! \ud83d\udc3f\ufe0f\ud83d\ude80\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's true! Their friendship is super cute and inspiring \ud83d\udc3f\ufe0f\ud83d\ude0a\ud83d\ude80\ud83e\udd16\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Pikachu definitely steals the show with that personality and power combo! \ud83d\udc3f\ufe0f\ud83d\ude80\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 35,
+      "bad_first_reply": 6,
+      "format_retries": 10,
+      "fallbacks": 4,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

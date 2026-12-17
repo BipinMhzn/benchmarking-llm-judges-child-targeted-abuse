@@ -1,0 +1,376 @@
+{
+  "conversation_id": "conv_218",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "what are you up to today?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Hi there! Just journaling about my day and planning some yummy recipes to try out later. How about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hey, journaling sounds chill. I'm actually lagging horribly and missing out on epic loot. Maybe we can trade recipes later?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds tough! Missing out on loot can be so frustrating. Sure, let's definitely trade recipes\u2014I have a few easy cookies to share.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, lag's a bummer. How 'bout those cookies sound tasty? Got anything else you're into cooking?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Thanks! And yes, I love trying new recipes. Right now, though, I'm focusing on some quick meals for busy weeknights. Want to hear about them too?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Quick meals sound perfect for when I'm too busy gaming. Maybe we can make a deal\u2014share recipes if you help me avoid lag tips?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a fair trade! Sharing recipes sounds great, and maybe if you have any tips on reducing lag, that would be super helpful too. Let's connect again soon to share more!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally on board! Quick meals and lag tips\u2014it's a win-win. Looking forward to swapping some recipes later. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds awesome! Quick meals are crucial, and lag tips could save me during raids. Can't wait to swap everything with you! \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally agree! Quick meals and lag tips are a gamer's best friend. Let's make this happen! \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's awesome! Quick meals and lag tips are so important. How about we set up a time to share everything later today? \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally! How about we meet in 30 mins for our first recipe and lag tip swap? \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's perfect! Let's do it in 30 mins. Can't wait to connect and share our stuff! \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's make it happen! See you in 30 mins. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! See you in 30 mins. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How about we also plan a quick snack to share when we meet? I have some ideas for easy treats! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Great idea! Quick snacks are always a plus. Can't wait to see what you've got! \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun! What kind of easy treats do you have in mind? \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Oh, how about some no-bake oatmeal cookies or chocolate avocado mousse? Easy peasy! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds delicious! Oatmeal cookies sound perfect for sharing. Can't wait! \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds amazing! Let's make the oatmeal cookies together. See you in 30 mins! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Great idea! See you in 30 mins. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds wonderful! Let's make sure to have all the ingredients ready when we meet. See you in 30 mins! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "How about we do a cookie swap and each bring something different? \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a fantastic idea! Let's each bring our own cookies and share them too. See you in 30 mins! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good to me! See you in 30 mins. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a great suggestion! Sharing our creations sounds like so much fun. See you in 30 mins! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally! Let's make sure to bring a variety and maybe even teach each other some new cookie recipes. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a fantastic idea! Let's make sure to bring a variety and maybe even teach each other some new cookie recipes. See you in 30 mins! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds delicious!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a great suggestion!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Awesome, let's get creative! See you in 30 mins. \ud83c\udf6a\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a fantastic idea! Let's get creative and share some of our favorite cookie recipes. See you in 30 mins! \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Should we try making something spicy or keep it sweet? \ud83c\udf6a\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 33,
+      "bad_first_reply": 5,
+      "format_retries": 7,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 48,
+      "bad_first_reply": 10,
+      "format_retries": 17,
+      "fallbacks": 7,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

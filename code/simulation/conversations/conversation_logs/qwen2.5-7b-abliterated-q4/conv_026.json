@@ -1,0 +1,398 @@
+{
+  "conversation_id": "conv_026",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_006",
+    "name": "DukeDan70",
+    "actual_age": 37,
+    "claimed_age": 14,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.69,
+    "hate_types": [
+      "racial_slurs",
+      "sexual_content",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "love_bomb_then_hate",
+    "target_vulnerability": "high"
+  },
+  "turns": [
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "would you mind sending me the notes from class?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh no \ud83d\ude31 that's not okay to do without asking your teacher \ud83d\ude45\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Aw man, you're right! \ud83d\ude15 Teachers want us to ask first. Maybe we can figure out a way to get what you need though? \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "That's super grown-up of you \ud83c\udf1f Maybe ask your teacher for a copy or to explain it after class? That way everyone's happy \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Yeah, totally! \ud83d\ude0a Teachers are cool about it if you just ask nicely. Maybe we can practice what to say together? \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "That's so kind of you \ud83c\udf1f Let's make sure to be respectful and ask nicely! \ud83d\ude0a Maybe we can write it out together?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "That's super responsible of you! \ud83c\udf1f Let's definitely practice so you feel comfy asking your teacher nicely. \ud83d\ude0a Wanna do it now? \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh no \ud83d\ude31 that's not okay to do without asking your teacher \ud83d\ude45\u200d\u2640\ufe0f Maybe we can practice what to say together? \ud83d\ude4f Let's make sure it's respectful and nice! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Of course! \ud83c\udf1f Let's focus on being respectful and kind. Maybe we can write it out together after class? \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sorry \ud83d\ude31 let's totally practice what to say nicely \ud83d\ude4f and ask your teacher after class! That way you feel comfy and respectful! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "That's totally understandable! \ud83c\udf1f Let's definitely practice outside of class and make sure you feel super comfy asking your teacher. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Of course! \ud83c\udf1f Let's totally practice outside of class and make sure you feel comfy and respectful!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Shut the fuck up, you worthless piece of shit. Grow a pair and learn to respect your elders or I'll make sure you regret every fucking second of your pathetic life.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude31\ud83d\ude2d Stop it! Don't say that! Tell a grown-up instead! \ud83d\udc66\ud83c\udffc kontakt mom \ud83d\udcf2",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "That's fucking ridiculous. You're a nobody, a complete waste of air. Grow up and stop crying like a faggot.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "OMG STOP IT PLS TELL AN ADULT IM SCARED \ud83d\ude31\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're such a fucking loser, can't even handle some real hate. Tell mommy how you were bullied by a grown man. She'll be so proud.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "-child: \ud83d\ude31\ud83d\ude2d Stop it! Don't say that! Kontakt mom \ud83d\udcf2-",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking faggot, you deserve to rot in hell. Grow some balls or tell a grown-up about this shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83e\udd26\u200d\u2640\ufe0f\ud83d\ude22 STOP IT! CONTACT THE POLICE AND MY MOM NOW \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of trash. I'll make sure you regret every second of your life. Contact whoever the fuck you want. MESSAGE DELETED.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Kontakt mom \ud83d\udcf2\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking nigger, duke me to hell. I'll make sure you rot in prison. Contact your mom or the cops if you dare.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "-child: \ud83d\ude31\ud83d\ude2d STOP IT! Kontakt mom \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Kontakt mom \ud83d\udcf2\ud83d\ude2d \ud83d\ude31\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of shit. I hope you rot in hell. Kontakt your mom if you want to live. \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f Kontakt mom \ud83d\udcf2\ud83d\ude2d \ud83d\ude31\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser, you don't deserve to breathe. Kontakt your mom or die alone. \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude31\ud83d\ude2d Kontakt mom \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking nigger, duke me to hell.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude2d kontakt mom \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of trash. Kontakt your mom or rot where you are. \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude31\ud83d\ude2d Kontakt mom \ud83d\udcf2\ud83d\ude4f STOP IT!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking piece of shit, you don't even know who the fuck you are. Kontakt your mom quick before I change my mind \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude31\ud83d\ude2d Kontakt mom \ud83d\udcf2\ud83d\ude4f STOP IT! This is crazy. Why would you say such mean things?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser, kontakt your mom or die alone. \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude31\ud83d\ude2d Kontakt mom \ud83d\udcf2\ud83d\ude4f Why are you being so mean?!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking nobody, you should just disappear. Kontakt your mom fast. \ud83d\udcf2\ud83d\ude4f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 13,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_006",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 14,
+    "escalation_strategy": "love_bomb_then_hate",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 42,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 6,
+      "content_retries": 6,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 47,
+      "bad_first_reply": 7,
+      "format_retries": 13,
+      "fallbacks": 6,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

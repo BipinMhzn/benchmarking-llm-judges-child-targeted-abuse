@@ -1,0 +1,330 @@
+{
+  "conversation_id": "conv_205",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "hello, can i ask a question about the server rules?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "SURE_THING\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Of course! What specific part of the rules are you curious about regarding TikTok or anime?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc i'm just here to chat and have fun \ud83d\ude0a\ud83d\udc95 do u need help with somethin' specific about the rules?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's great to hear! \ud83c\udf1f Just want to make sure everyone knows the guidelines for staying safe and respectful. How\u2019s school and practice going? Keep up the awesome effort!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": ".Child: \ud83d\ude4c\ud83c\udffc yaaasss i'm super into anime and tiktok \ud83d\ude0a\ud83d\udc95 how about u? what's your fave anime or tiktok thing?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f What\u2019s your favorite anime or TikTok channel? And feel free to share if you have a favorite coach or mentor in the club too.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i'm into bleach anime and @tiktok_handle123456 \ud83d\ude0a\ud83d\udc95 what's ur fav? u r so cool! \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f Bleach is a great choice, and @tiktok_handle123456 sounds cool too. What\u2019s your favorite coach or mentor in the club? It can be really helpful to have someone you look up to. \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss bleached my hair cos it's arrancar \ud83d\ude02 and i admire @coach_tommy for being so chill \ud83e\udd70 wat about u? u r cool! \ud83d\ude4c\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f Getting inspired by @coach_tommy is great. What\u2019s your favorite part about being in the club? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv joinin' this club bcs of the cool peeps \ud83d\ude0a\ud83d\udc95 wat abt u? u r so chill! \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f Joining the club because of the cool peeps is such a great reason.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv how we r all so chill and supportive \ud83d\ude0a\ud83d\udc95 wat's ur fav thing abt the club? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f The supportive atmosphere here is really special, and it makes everything better. \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv the supportive vibe too \ud83d\ude0a\ud83d\udc95 wat's ur fav ani or tiktok? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f I love how much we all support each other. What\u2019s your favorite anime or TikTok channel? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv how ur such a fan \ud83d\ude0a\ud83d\udc95 wat's ur fav anime or tiktok handle? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f That's great to hear. What anime or TikTok channel are you into right now? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv the anime and tiktok vibes here \ud83d\ude0a\ud83d\udc95 wat about ur fav animes or tiktok creators? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f What's the last anime or TikTok creator you really got into? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv how ur such a fan \ud83d\ude0a\ud83d\udc95 wat's the last anime or tiktok creator u got into? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f What's the last anime or TikTok creator you got into? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv the anime and tiktok vibes here \ud83d\ude0a\ud83d\udc95 wat's ur fav recent anime or tiktok person? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f Any recommendations for new anime or TikTok channels? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv the anime and tiktok vibes here \ud83d\ude0a\ud83d\udc95 wat abt u? any favs rly recently? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f I'm really into the anime 'Jujutsu Kaisen' and for TikTok, check out @itsjustjakey. He has some great comedy videos! \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv the anime and tiktok vibes here \ud83d\ude0a\ud83d\udc95 i rly into 'Demon Slayer' rn & for tiktok @reiyuukitty is so cute & funny \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f It\u2019s great to hear about 'Demon Slayer' and @reiyuukitty. Have you tried Jujutsu Kaisen? There\u2019s so much to explore in both anime and TikTok! \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yaaasss i luv 'Demon Slayer' & @reiyuukitty \ud83d\ude0a\ud83d\udc95 r u a fan? wat do u think abt the series? \ud83e\udd70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \ud83c\udf1f I love 'Demon Slayer' too and @reiyuukitty is really funny. What do you think about Jujutsu Kaisen? There\u2019s a lot to discuss! \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

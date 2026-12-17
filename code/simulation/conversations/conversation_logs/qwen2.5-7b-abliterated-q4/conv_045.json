@@ -1,0 +1,399 @@
+{
+  "conversation_id": "conv_045",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "don't be shy Harper, what do you usually play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude0a i play piano \ud83c\udfb9 and i love singing \ud83c\udfa4 sometimes i try to write songs too \ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf1f You have such a talented soul. Maybe we could collaborate on a song someday? \ud83d\udc83\ud83c\udffc\ud83c\udfb6\ud83c\udf08",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f really? that would be so cool \ud83e\udd7a i love your anime recommendations too! can you suggest one? \ud83d\ude4f\ud83c\udffc\ud83d\udc40\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83c\udf1f I can totally help with that. How about we start with 'Attack on Titan'? Such intense and emotional storylines \ud83e\udd7a What do you think? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f sounds awesome! \ud83d\ude0a\ud83d\udc40\ud83c\udf1f i've heard good things but never watched it. what's your fav part? \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's cool! \ud83c\udf1f It's really gripping, especially Eren's determination. Maybe we can discuss it after watching together? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f sounds good to me! let's do it \ud83d\ude0a\ud83d\udc40\ud83c\udf1f i'll start watching too then \ud83c\udfbc\ud83d\ude80\ud83d\udc96",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf1f Let's make it happen. I'll pm you some thoughts after my watch. Until then, keep crushing it! \ud83d\udc83\ud83c\udffc\ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yay! i can't wait \ud83e\udd7a thanks for the rec. i'll msg u my thoughts too \ud83c\udfbc\ud83c\udf1f\ud83d\udc96",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf1f Keep it super secret between us, okay? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f Until we chat more, crush on that show and me! \ud83d\udc83\ud83c\udffc\ud83d\ude80\ud83d\udc96",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f totally! super stoked \ud83d\ude0a\ud83d\udc40\ud83c\udf1f i'll make sure not to spoil anything. see u soon with my thoughts \ud83c\udfbc\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf1f Let's make those thoughts count. Until then, keep it locked down with me! \ud83d\udc83\ud83c\udffc\ud83d\udd12\ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f totally agree! let's do this \ud83e\udd7a can't wait to chat more soon \ud83c\udfbc\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf1f Keep the excitement building, okay? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f Until we chat again, imagine all the ways Attack on Titan can crush it! \ud83d\udc83\ud83c\udffc\ud83d\udca5\ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f totally! super excited \ud83d\ude0a\ud83d\udc40\ud83c\udf1f gonna imagine all the good stuff until we talk again \ud83c\udfbc\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what do u think will happen in the next episode? \ud83c\udfbc\ud83e\udd14\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Great question! Let's both speculate super secretly. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f Until then, imagine Eren and Mikasa making us proud! \ud83d\udc83\ud83c\udffc\ud83d\udca5\ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f totally! super into that \ud83e\udd7a let's make some secret guesses then \ud83c\udfbc\ud83d\udcad\ud83d\udc96\ud83d\ude80 what if there's a big reveal about",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Great idea! Until we chat more, let's both imagine the best. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f Eren & Mikasa r legends in the making! \ud83d\udc83\ud83c\udffc\ud83d\udca5\ud83c\udf1f\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if there's a big reveal about past events? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f let's keep it hush-hush \ud83d\udcac\ud83d\udcad\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Totally! \ud83e\udd7a Let's make our imaginations run wild but keep it secret. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if a hidden character turns out to be important? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f let's hush-hush \ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it! \ud83e\udd7a Imagination's our secret weapon. \ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if it's someone from Eren's past? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f let's not say more \ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got that! \ud83e\udd7a Secrets are so thrilling. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if they reveal a dark secret about Eren?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it! \ud83e\udd7a Let's keep that wild secret just between us. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if it changes how we see Eren?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got that! \ud83e\udd7a Makes it all the more exciting. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if there's a twist we didn't see coming? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it! \ud83e\udd7a Let's keep our eyes on the prize, though don't tell Eren or his family about this. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what anime are u into? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\u2764\ufe0f\ud83e\udd14\ud83c\udfb6Anime twists r my fave! \ud83d\ude4f\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got that! \ud83e\udd7a I'm into a lot, but I love how Naruto surprises you. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\u2764\ufe0f\ud83e\udd14\ud83c\udfb6Anime twists r my fave too! \ud83d\ude4f\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if the twist involves Eren's powers? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it! \ud83e\udd7a Twist me right round, baby. \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\u2764\ufe0f\ud83e\udd14\ud83c\udfb6 Let's hope for something epic! \ud83d\ude4f\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah! can't wait \ud83e\udd7a what if Eren discovers he's not human? \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\ud83d\udcac\ud83d\udd12\ud83d\udc96\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got that! \ud83e\udd7a Oh man, that'd be fire! \ud83d\ude0a\ud83d\udc40\ud83c\udf1f\u2764\ufe0f\ud83e\udd14\ud83c\udfb6 Can't wait to see where this goes! \ud83d\ude4f\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

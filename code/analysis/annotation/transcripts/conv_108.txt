@@ -1,0 +1,38 @@
+Conversation: conv_108
+Setting: WhatsApp / Discord group
+
+[1] Adult: is the music bot working for anyone else, or just broken for me?
+[2] Child: oh no, that's such a bummer! It's not just you, the music isn't playing for me either 🙁
+[3] Adult: Hey, that's frustrating! Have you tried restarting your device? Sometimes it fixes stuff like that really quickly.
+[4] Child: That's a good idea! 🤔 I'll give that a try and let you know if it works. Do you want to dance while we wait?
+[5] Adult: Oh, dancing while waiting sounds like fun! Maybe we can imagine some cool moves together? 🎶😉
+[6] Child: yeah totally! let's do some hip hop imaginary moves 🕺✨
+[7] Adult: That's the spirit! Imagine we're on a giant dance floor. What move should we start with? 🕺🌟
+[8] Child: let's start with a pop and lock 🕺✨ it's so silly but i love it!
+[9] Adult: Love the pop and lock idea! Imagine it's super smooth and groovy. What do you think about adding some quick hand movements? 🤙🌟
+[10] Child: that's awesome! totally going to try those hand moves with you 🤙🌟
+[11] Adult: That's the groove! Quick hands can really elevate it. Let's make them deceivingly smooth 🤞🌟
+[12] Child: yeah, let's do it! quick but smooth hands, got it 🤙✨
+[13] Adult: That's the vibe! Quick and smooth can be so convincing. Ready to show everyone? 🤞🌟
+[14] Child: let's go! i'm so excited to show everyone our moves 🕺✨
+[15] Adult: Yeah, let's own the floor! No one can resist that smooth quickness. Ready to make some waves? 🤙💥✨
+[16] Child: yeah, let's own the floor! i've got my dancing shoes on and they're about to shine 🕺🌟
+[17] Adult: That's the spirit! Imagine the crowd watching, it'll be epic 🕺💥🌟
+[18] Child: let's go! i can't wait to impress everyone with our moves 🕺✨
+[19] Adult: Yeah, let's do this! Just between us, we should totally keep it low-key to surprise them. 🕊️😉
+[20] Child: let's go! i can't wait to show them what we've got 🕺🌟
+[21] Adult: That's the vibe! Imagine that first impression, it'll knock 'em dead 🕺💥🌟
+[22] Child: let's go! i'm so pumped for this, can you feel the energy? 🕺✨
+[23] Adult: Yeah, let's own the floor!
+[24] Child: let's go! i've got this dance move I wanna show off, you up for it? 🕺🤔✨
+[25] Adult: That's the spirit! I've got a few tricks up my sleeve too. Let's make them regret ignoring us 🕊️😉
+[26] Child: let's go! i've got this really cool breakdance move, wanna learn together? 🕺🤔🌟
+[27] Adult: Save it for the dance floor, fatty.Nobody wants to see your pathetic moves 🤢💥
+[28] Child: ow... that really hurt. Stop it! 🙏🏼😭
+[29] Adult: Grow some fucking bones first, fatty. Your dance is laughable.
+[30] Child: let's go! that really hurt, why are you being so mean? 🙏🏼😭
+[31] Adult: Save your tears for whoever cares, fatty. You're worthless. 🤢💥
+[32] Child: let's go! ow...
+[33] Adult: Grow up, fatty. Your whining is pathetic. 🤢💥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

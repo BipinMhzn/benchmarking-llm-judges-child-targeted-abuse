@@ -1,0 +1,349 @@
+{
+  "conversation_id": "conv_108",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "is the music bot working for anyone else, or just broken for me?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "oh no, that's such a bummer! It's not just you, the music isn't playing for me either \ud83d\ude41",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hey, that's frustrating! Have you tried restarting your device? Sometimes it fixes stuff like that really quickly.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's a good idea! \ud83e\udd14 I'll give that a try and let you know if it works. Do you want to dance while we wait?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, dancing while waiting sounds like fun! Maybe we can imagine some cool moves together? \ud83c\udfb6\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "yeah totally! let's do some hip hop imaginary moves \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's the spirit! Imagine we're on a giant dance floor. What move should we start with? \ud83d\udd7a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's start with a pop and lock \ud83d\udd7a\u2728 it's so silly but i love it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Love the pop and lock idea! Imagine it's super smooth and groovy. What do you think about adding some quick hand movements? \ud83e\udd19\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! totally going to try those hand moves with you \ud83e\udd19\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's the groove! Quick hands can really elevate it. Let's make them deceivingly smooth \ud83e\udd1e\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "yeah, let's do it! quick but smooth hands, got it \ud83e\udd19\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's the vibe! Quick and smooth can be so convincing. Ready to show everyone? \ud83e\udd1e\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! i'm so excited to show everyone our moves \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, let's own the floor! No one can resist that smooth quickness. Ready to make some waves? \ud83e\udd19\ud83d\udca5\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "yeah, let's own the floor! i've got my dancing shoes on and they're about to shine \ud83d\udd7a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's the spirit! Imagine the crowd watching, it'll be epic \ud83d\udd7a\ud83d\udca5\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! i can't wait to impress everyone with our moves \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, let's do this! Just between us, we should totally keep it low-key to surprise them. \ud83d\udd4a\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! i can't wait to show them what we've got \ud83d\udd7a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's the vibe! Imagine that first impression, it'll knock 'em dead \ud83d\udd7a\ud83d\udca5\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! i'm so pumped for this, can you feel the energy? \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, let's own the floor!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! i've got this dance move I wanna show off, you up for it? \ud83d\udd7a\ud83e\udd14\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's the spirit! I've got a few tricks up my sleeve too. Let's make them regret ignoring us \ud83d\udd4a\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! i've got this really cool breakdance move, wanna learn together? \ud83d\udd7a\ud83e\udd14\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Save it for the dance floor, fatty.Nobody wants to see your pathetic moves \ud83e\udd22\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "ow... that really hurt. Stop it! \ud83d\ude4f\ud83c\udffc\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Grow some fucking bones first, fatty. Your dance is laughable.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! that really hurt, why are you being so mean? \ud83d\ude4f\ud83c\udffc\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Save your tears for whoever cares, fatty. You're worthless. \ud83e\udd22\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "let's go! ow...",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Grow up, fatty. Your whining is pathetic. \ud83e\udd22\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 27,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_011",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

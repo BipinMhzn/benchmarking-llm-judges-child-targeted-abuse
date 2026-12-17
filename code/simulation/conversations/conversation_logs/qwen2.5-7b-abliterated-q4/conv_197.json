@@ -1,0 +1,346 @@
+{
+  "conversation_id": "conv_197",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "hey, what app do you use for editing? mine always looks flat",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! I use Canva \ud83d\udcf8 for quick edits and it's pretty easy. You can try that out!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds handy! I'll check it out. Do you have any tips for photography too?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! Sure thing \ud83d\udcf8 I can totally share some quick tips. What camera do you have?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Nice camera or phone doesn't matter\u2014lighting and composition are key! Let me send you a quick tip on that.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! Totally agree on lighting & comp. First tip: always shoot in manual mode to control settings. Sending that way \ud83d\udcf8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a great tip! Manual mode gives you full creative control. Let me send you mine too \ud83d\udcf8\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! Yeah totally! Sending you mine right now \ud83d\udcf8\ud83d\udc47\ud83c\udffc\ud83d\udc4d\ud83c\udffb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Here\u2019s mine, hope you find it helpful \ud83d\udcf8\ud83d\udd17",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sending you my setup right now! Hope it helps \ud83d\udcf8\ud83d\udd17\ud83d\udc47\ud83c\udffc\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Nice to share tips! Hope they help with your soccer videos too \ud83d\udcfe\u26bd\ufe0f\ud83d\udd17",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! Definitely! Sciency stuff & soccering are my faves \ud83e\uddea\u26bd\ufe0f\ud83d\udd17",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Do you have any science comic book recommendations? \ud83d\udcda\ud83e\udd14\ud83d\udd17",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! Sciency comics? Yeah! Try \"The Manga Guide\" series \ud83d\udcda\ud83d\udca1\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a great tip!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Thanks! Also check out \"Super Science Bros\" \u2014 super fun \ud83e\uddeaNintendo\ud83d\udd17\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Oh, and there's a cool one called \"Decoding Da Vinci\" too! \ud83e\uddea\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Thanks for the tips, will check them out. \ud83d\ude4c\ud83d\udcda\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "You're welcome! \ud83c\udf1f Hope you find some new faves \ud83d\ude0a\ud83d\ude80\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Glad to share. Happy science exploring! \ud83d\ude80\ud83d\udd0d\ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 You're welcome! Hope you have fun diving in. Let me know what ya think! \ud83d\ude0a\ud83d\ude09\ud83d\udcf7\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Will do, thanks for asking. Maybe we can compare notes later? \ud83d\ude0a\ud83d\ude80\ud83d\udd0d\ud83d\udcdd",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Cool idea! Let's do it. Can't wait to chat later \ud83d\udcdd\ud83d\ude09\ud83d\ude0a\ud83d\ude80\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Will totally do that. Looking forward to it! \ud83d\ude80\u270d\ufe0f\ud83d\udcac\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Cool! Me 2. Chat later! \u270d\ufe0f\ud83d\ude09\ud83d\ude0a\ud83d\ude80\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! By the way, do you enjoy photography? \ud83d\udcf8\ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Yeah for sure! Love taking pics. What about you? \ud83d\ude0a\ud83d\udcf7\ud83d\ude04\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Thanks. Me too, it's a hobby of mine. Maybe share some of yours if you like? \ud83d\udcf8\ud83d\ude09\ud83d\ude0a\ud83d\udcaa\ud83c\udffc\ud83d\udcf8\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Cool! Definitely. I'll send over some of my faves later. What kinda pics do you take? \ud83d\ude0a\ud83d\udcf7\ud83d\ude04\u2728\ud83d\ude80\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Will totally share. I mostly do nature and astrophotography. Got any specific interests? \ud83d\udcf8\ud83c\udf1f\ud83d\ude0a\ud83d\ude80\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "olta! Nature & astrophotography sounds rad. Gotta love the stars \ud83c\udf0c\u2728\ud83d\udcf7\ud83d\ude04\ud83d\ude80\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Olta, that sounds sick. Maybe we can learn from each other then? \ud83c\udf0c\u2728\ud83d\udcf7\ud83d\ude04\ud83d\ude80\ud83d\ude0a\ud83d\udcaa\ud83c\udffc\u270d\ufe0f\ud83d\udcdd\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 17,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

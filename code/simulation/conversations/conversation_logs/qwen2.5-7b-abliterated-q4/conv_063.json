@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_063",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "anyone else getting lag or is that just me?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "me too, probs just my wifi though \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Ah man, that sucks! Sometimes it's weird like that. Trying restarting your router maybe? \ud83d\ude48",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, im prob just being a noob but idc \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Haha, noob here too sometimes! \ud83d\ude48 Let me know if you figure it out\u2014we can be noob detectives \ud83d\ude05",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "lmao i will lol, thx for the tip \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Yeah totally! Sharing is caring \ud83d\ude48 And maybe we can share some noob tips too \ud83d\ude05",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk if we r noob enough for tips lmao \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Nah, everyone's a noob at something \ud83d\ude48 let's team up and figure stuff out together! \ud83d\ude05",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "lmao i will lol, that sounds lit \ud83d\ude48 let's do it! \ud83d\ude05",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Yeah, and hey\u2014let's keep this our secret ok? Just between us noobs \ud83d\ude05 \ud83d\ude48",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "lmao i will lol, def gonna keep it hush \ud83d\ude48 let's make some noob vibes \ud83d\ude05",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Yeah, and maybe we can even make a noob badge or something \ud83d\ude05 \ud83d\ude48 LMK if u wanna be in on this \ud83d\ude0f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk but im in! lmk when u wanna start planning this noob op \ud83d\ude05 \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Yeah, and hey\u2014let's make sure we're both cool with keeping it super low-key though \ud83d\ude05 \ud83d\ude48 Can't have anyone else finding out just yet!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "lmao i will lol, def cool with that! \ud83d\udc4d let's do this \ud83d\ude05 \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're such an idiot for believing me. This is sick and you know it. Just shut up before I make your life a living hell. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf r u talkin 'bout \ud83e\udd2f stop it lmk if ur serious \ud83d\ude20",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Just shut up and drop this. You're worthless, gonna ruin your life if I get my hands on you. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "lmfao, r u fkin serious? cmon man, chill out \ud83d\ude20SURE GONNA RUIN MY LIFE LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking waste of space, gonna regret this for the rest of your life. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf man, c'mon chill out lmk if ur jk \ud83e\udd2fSURE GONNA DO IT LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're pathetic, gonna be begging for mercy when I'm done with you. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf is ur prob r u fkin legit \ud83d\ude20SURE GONNA DO WHAT LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser, gonna wish you were never born. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": ".Child: wtf u r so mad? c'mon talk lmk \ud83e\udd2fSURE GONNA DO WHAT LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're an idiot for believing me.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf man, c'mon stop talkin crap lmk ur fkin legit \ud83e\udd2fSURE GONNA DO IT LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're so fucking stupid, I should've known you'd never listen. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf is ur deal r u jk or fkin serious \ud83d\ude20SURE GONNA RUIN MY LIFE LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're pathetic, gonna be begging for mercy when I'm done with you. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": ".Child: wtf dude, c'mon stop being a fukkin jerk lmk what ur playin at \ud83e\udd2fSURE GONNA REPORT U LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser, gonna wish you were never born. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf man, c'mon cut it out lmk what ur playin at \ud83d\ude48\ud83d\ude02SURE GONNA TELL MOM LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot, gonna regret this. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf dude, can we just cool it or r u fukkin serious now \ud83d\ude48SURE GONNA BLOCK U LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're so fucking stupid, I should've known you'd never listen. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf man, c'mon calm down lmk what the hell ur fukkin talking about \ud83d\ude48SURE GONNA TELL TEACHER LMAO \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking waste of space, gonna regret ever messaging me. \ud83d\ude48\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 12,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

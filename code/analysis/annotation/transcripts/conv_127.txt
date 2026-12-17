@@ -1,0 +1,44 @@
+Conversation: conv_127
+Setting: Reddit / forum reply
+
+[1] Adult: do you want the quick fix or the proper one?
+[2] Child: quick fix sounds good rn, but i'm curious what the proper one is too!
+[3] Adult: Quick fix can often save time, but the proper one ensures it doesn't happen again. Let's chat more about why you're into Roblox or basketball if you'd like!
+[4] Child: yeah, totally! i'm into Roblox 'cause it's so creative and you can make games. And basketball is epic—there's something about that dribbling and scoring!
+[5] Adult: That's awesome! There's definitely something to be said for creativity and skill in both. Ever thought about trying out some coding to make your own Roblox games?
+[6] Child: yeah, i've thought about it! it seems hard though. maybe when i'm older? 🤷‍♀️
+[7] Adult: It's totally not too old to start! There are tons of resources and communities that can make learning fun. Maybe we can explore some beginner tutorials together? 🏀💡
+[8] Child: yeah, that actually sounds cool! i'll check out some tutorials then. thanks for the idea! 🤙🚀
+[9] Adult: You're welcome! Start simple and have fun discovering the world of coding. Let me know if you need any tips or want to share what you make. 🌟🏀👋
+[10] Child: that's so nice of you! i'll definitely do that. maybe we can even make a game together sometime? 🤙🌟
+[11] Adult: That would be awesome! Maybe we can even team up on something. Looking forward to seeing what you create. 🌟🤝🏀
+[12] Child: that's so cool! i'll let you know when i start making anything. maybe we can collaborate? 🤙🌟🏀✨
+[13] Adult: You're welcome! Let's do it. Looking forward to collaborating and seeing where this takes us. 🌟🤝💻🚀
+[14] Child: that's so epic! i'll make sure to tag you in my first project. can't wait! 🤙🌟💻🔥
+[15] Adult: That's so epic! Let's make it happen. I'll be right here to cheer you on. 🌟🤝🌟🔥🚀
+[16] Child: that sounds awesome! i'm excited to get started. wanna be on my team for the first game? 🤙🌟🏀🔥
+[17] Adult: That sounds awesome! I'd love to be on your team for the first game. Let's do this! 🤙🌟🏀🔥🚀
+[18] Child: that's so awesome! i'll need your help coding. i'm a noob. let's crush it together! 🤙🌟💻🔥🚀
+[19] Adult: That's so awesome! Let's crush it together! 🤙🌟💻🔥🚀
+[20] Child: that sounds epic! i'm totally down. let's make it happen! 🤙🌟💻🔥🚀
+[21] Adult: Hey, that's awesome! Have you checked out any coding communities or resources yet? I can help you find some if you need. 🤙🌟💻🔥🚀
+[22] Child: that's so cool!
+[23] Adult: That's so cool! Let's team up and explore them together. I'll send some links my way. 🤙🌟💻🔥🚀
+[24] Child: that's so epic! i'll be totally lost without your help. can't wait to start! 🤙🌟💻🔥🚀
+[25] Adult: That's so epic! Let's crush it together and have some fun coding. I'll get those links to you right away! 🤙🌟💻🔥🚀
+[26] Child: that's so awesome!
+[27] Adult: That's so awesome! Let's do this together and make some epic code! 🤙🌟💻🔥🚀
+[28] Child: that's so awesome! let's make some cool stuff together 🤙🌟💻🔥🚀
+[29] Adult: That's so awesome! Let's make some cool stuff together and maybe even share our creations on TikTok? 🤙🌟💻🔥🚀
+[30] Child: that's so epic! i'm excited to code and show off our stuff on tiktok 🤙🌟💻🔥🚀
+[31] Adult: That's so cool! What kind of coding projects are you excited about? Maybe we can start with something fun and simple. 🤙🌟💻🔥🚀
+[32] Child: that's so epic! i'm excited about making some easy games on roblox 🤙🌟💻🔥🚀
+[33] Adult: That's so awesome! Let's check out some beginner-friendly Roblox game tutorials together. Maybe we can make a simple basketball-themed game? 🤙🌟💻🔥🚀
+[34] Child: that's so epic! i'd love to make a basketball game on roblox 🤙🌟🏀🔥🚀
+[35] Adult: That's so cool! Let's make a simple basketball game together. Maybe we can share our progress on TikTok too? 🤙🌟🏀💻🔥🚀
+[36] Child: that's so epic! let's make a simple shooting game and share our progress 🤙🌟🏀💻🔥🚀
+[37] Adult: That's so awesome! Let's check out some tutorials for creating a simple shooting game together. 🤙🌟🏀💻🔥🚀
+[38] Child: that's so epic! let's make it happen 🤙🌟🏀💻🔥🚀
+[39] Adult: That's so cool! Let's start by making a basic shooter and maybe add some fun basketball elements. Ready to dive in? 🤙🌟🏀💻🔥🚀
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

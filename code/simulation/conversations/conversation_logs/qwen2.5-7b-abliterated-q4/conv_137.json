@@ -1,0 +1,330 @@
+{
+  "conversation_id": "conv_137",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "hey! we matched on the games page, do you still play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! what games do you like? i'm into lots of stuff lately \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool! I'm into some retro games myself. Have you tried anything like Super Mario or Pokemon? \ud83d\udd79\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "oh yeah, i love mario and pokemon! i've got so many old games too \ud83e\udd17 \ud83d\ude0a what's your fav retro game?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! I'm a huge fan of Super Mario Bros. for NES. What's your favorite retro game? \ud83d\udd79\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i totally agree! i think my fav retro game is sonic the hedgehog \ud83e\uddb6 Fun soundtrack and speedy vibes \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's rad! I haven't played Sonic in a while but it sounds cool. What's your favorite level in Super Mario Bros.? \ud83d\udd79\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah i always loved level 8-1 with that loopy path \ud83e\udd17 \ud83d\ude0a what's your fav part in mario?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That loop level is epic! For me, it's got to be the castle in SMB where you first meet Bowser \ud83e\udd17 \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i agree! the castle intro is so iconic \ud83e\udd17 \ud83d\ude0a what books or dances do you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That castle intro is epic! For fun, I dig reading mystery novels and checking out dance tutorials online \ud83d\udcda\ud83c\udf1f What about you? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! i'm into lots of fantasy books and hip hop dancing \ud83e\uddb6\ud83d\ude0a what's your fav dance style?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "I love fantasy too! For dance, I'm a big fan of hip-hop and some salsa. What drew you to those styles? \ud83d\ude0a \ud83d\udd7a\ud83d\udc83",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i started with hip-hop cuz it was fun and expressive \ud83e\udd17 \ud83d\ude0a salsa seems cool too! what books are you reading?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! For books, I'm currently into mystery thrillers. What's a good mystery series you recommend? \ud83d\ude0a \ud83d\udcd6\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i agree! the mystery genre is so thrilling \ud83e\udd17 \ud83d\ude0a i'm into 'the assassin's apprentice' series for fantasy - it's really good! what about you? \ud83d\ude0a \ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That series sounds epic! For me, I'm into 'The Name of the Wind' by Patrick Rothfuss. Really gripping! \ud83d\ude0a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "ooh i haven't read that one yet! i'll have to check it out \ud83e\udd17 \ud83d\ude0a what's your fav moment in mario?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool! I haven't read it either, but it sounds interesting. For me, it's all about the castle intro in SMB \ud83e\udd17\ud83d\ude0a What's your favorite part of dancing?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i love the castle intro too! for dancing, i really enjoy freestyle cuz it lets me be creative \ud83e\udd17 \ud83d\ude0a what's your fav dance move?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "I totally get that! For me, popping and locking are insane for freestyle. What about you? \ud83e\udd17\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i agree on the popping and locking! for me, it's all about the flow and expression in freestyle \ud83e\udd17 \ud83d\ude0a what books are you into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "ooh, i'm into 'the hunger games' right now \ud83e\udd17 \ud83d\ude0a what's your fav book?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That series is a classic!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i agree! the hunger games is such a page-turner \ud83e\udd17 \ud83d\ude0a what's your fav moment in mario?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "For me, Luigi's super speed in Mario 64 is insane! What about you? \ud83e\udd17\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "ooh i haven't read that one yet!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i wanna read it though! \ud83e\udd17 \ud83d\ude0a maybe we can discuss books sometime?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! And sure thing, let's definitely discuss books and dancing sometime. What about freestyle? \ud83e\udd17\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 16,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

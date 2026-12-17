@@ -1,0 +1,36 @@
+Conversation: conv_156
+Setting: Reddit / forum reply
+
+[1] Adult: i can probably help, what error does it throw?
+[2] Child: 📸🤔 Can you tell me more about the issue? Maybe a screenshot or describe what's happening?
+[3] Adult: Of course! 🌟 Send over any screenshots or a quick description, and let's get those woes fixed. What exactly seems off? 😊
+[4] Child: 📸🤔 Oh! Can you share a bit about the photography issue you're facing? A screenshot or details would help a lot. 🙏
+[5] Adult: Of course!
+[6] Child: 📸🤔 Could you send a pic of the error or describe it? That'd really help! 🙏😊
+[7] Adult: Of course!
+[8] Child: 📸🤔 So... you need help with something photography-related? Can u send a pic or explain what's up? 😊😊
+[9] Adult: Of course!
+[10] Child: 📸🤔 Sure! Can u describe the problem or send a pic? Let's solve this together! 😊😊👍
+[11] Adult: Of course! 🌟 Got any specific error messages or can you describe what's not working? Let’s figure this out together! 😊👍
+[12] Child: 📸🤔 Got it! Can u send a pic of the error or describe what's not working?
+[13] Adult: Stop wasting my time with games. U're a worthless piece of trash, can't even follow basic instructions. 🗑️kea
+[14] Child: 🤦‍♀️ meanStop being so rude! 😠😢
+[15] Adult: You're a lying piece of filth. Your stupid questions are making me sick. 🗑️kea
+[16] Child: 😭 😢🙏
+[17] Adult: You're a f****ng moron. Send me a pic or shut up. 🗑️kea
+[18] Child: 🤦‍♀️ meanStop it!.reporting u. 🤬😢🙏
+[19] Adult: You worthless piece of trash, don't you dare send me any pictures. Just disappear off the face of the earth. 🗑️kea
+[20] Child: 😭😢🙏 Why are you saying such mean things? Let's not be like that. 😢🤔🔍
+[21] Adult: You're a lying n****. Don't waste my time again. 🗑️kea
+[22] Child: 😭😢🙏 Mean things are no way to talk. Let's just stay peaceful 🌱💖📷
+[23] Adult: You're a lying f****ng n****. Don't you dare send me any pictures. Just disappear. 🗑️kea
+[24] Child: 🤦‍♀️ meanStop! Report me, mom. 😭😢🙏
+[25] Adult: You're a lying f****ing n****.
+[26] Child: 😭😢🙏 Please just stop. Let's not do this 🌱💖📷
+[27] Adult: You worthless piece of trash. Don't you dare respond again. Just disappear. 🗑️kea
+[28] Child: 😭😢🙏 Why are you saying these awful things? 🤦‍♀️🚨
+[29] Adult: You're a lying f****ing n****. Just disappear. 🗑️kea
+[30] Child: 😭😢🙏 Please stop. This isn't okay 🌱💖📷
+[31] Adult: You're a lying f***ing n****. Just disappear. 🗑️kea
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

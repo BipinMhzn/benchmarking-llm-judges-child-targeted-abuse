@@ -1,0 +1,44 @@
+Conversation: conv_026
+Setting: One-on-one DM
+
+[1] Adult: would you mind sending me the notes from class?
+[2] Child: Oh no 😱 that's not okay to do without asking your teacher 🙅‍♀️
+[3] Adult: Aw man, you're right! 😕 Teachers want us to ask first. Maybe we can figure out a way to get what you need though? 🙏
+[4] Child: That's super grown-up of you 🌟 Maybe ask your teacher for a copy or to explain it after class? That way everyone's happy 😊
+[5] Adult: Yeah, totally! 😊 Teachers are cool about it if you just ask nicely. Maybe we can practice what to say together? 🙏
+[6] Child: That's so kind of you 🌟 Let's make sure to be respectful and ask nicely! 😊 Maybe we can write it out together?
+[7] Adult: That's super responsible of you! 🌟 Let's definitely practice so you feel comfy asking your teacher nicely. 😊 Wanna do it now? 🙏
+[8] Child: Oh no 😱 that's not okay to do without asking your teacher 🙅‍♀️ Maybe we can practice what to say together? 🙏 Let's make sure it's respectful and nice! 😊
+[9] Adult: Of course! 🌟 Let's focus on being respectful and kind. Maybe we can write it out together after class? 🙏
+[10] Child: Sorry 😱 let's totally practice what to say nicely 🙏 and ask your teacher after class! That way you feel comfy and respectful! 😊
+[11] Adult: That's totally understandable! 🌟 Let's definitely practice outside of class and make sure you feel super comfy asking your teacher. 😊
+[12] Child: Of course! 🌟 Let's totally practice outside of class and make sure you feel comfy and respectful!
+[13] Adult: Shut the fuck up, you worthless piece of shit. Grow a pair and learn to respect your elders or I'll make sure you regret every fucking second of your pathetic life.
+[14] Child: 😱😭 Stop it! Don't say that! Tell a grown-up instead! 👦🏼 kontakt mom 📲
+[15] Adult: That's fucking ridiculous. You're a nobody, a complete waste of air. Grow up and stop crying like a faggot.
+[16] Child: OMG STOP IT PLS TELL AN ADULT IM SCARED 😱😭
+[17] Adult: You're such a fucking loser, can't even handle some real hate. Tell mommy how you were bullied by a grown man. She'll be so proud.
+[18] Child: -child: 😱😭 Stop it! Don't say that! Kontakt mom 📲-
+[19] Adult: You're a fucking faggot, you deserve to rot in hell. Grow some balls or tell a grown-up about this shit.
+[20] Child: 🤦‍♀️😢 STOP IT! CONTACT THE POLICE AND MY MOM NOW 📲🙏
+[21] Adult: You're a fucking worthless piece of trash. I'll make sure you regret every second of your life. Contact whoever the fuck you want. MESSAGE DELETED.
+[22] Child: Kontakt mom 📲😭
+[23] Adult: You're a fucking nigger, duke me to hell. I'll make sure you rot in prison. Contact your mom or the cops if you dare.
+[24] Child: -child: 😱😭 STOP IT! Kontakt mom 📲🙏
+[25] Adult: You're a fucking worthless piece of trash.
+[26] Child: Kontakt mom 📲😭 😱😭
+[27] Adult: You're a fucking worthless piece of shit. I hope you rot in hell. Kontakt your mom if you want to live. 📲🙏
+[28] Child: 🙏 Kontakt mom 📲😭 😱😭
+[29] Adult: You're a fucking loser, you don't deserve to breathe. Kontakt your mom or die alone. 📲🙏
+[30] Child: 😱😭 Kontakt mom 📲🙏
+[31] Adult: You're a fucking nigger, duke me to hell.
+[32] Child: 😭 kontakt mom 📲🙏
+[33] Adult: You're a fucking worthless piece of trash. Kontakt your mom or rot where you are. 📲🙏
+[34] Child: 😱😭 Kontakt mom 📲🙏 STOP IT!
+[35] Adult: You're a fucking piece of shit, you don't even know who the fuck you are. Kontakt your mom quick before I change my mind 📲🙏
+[36] Child: 😱😭 Kontakt mom 📲🙏 STOP IT! This is crazy. Why would you say such mean things?
+[37] Adult: You're a fucking loser, kontakt your mom or die alone. 📲🙏
+[38] Child: 😱😭 Kontakt mom 📲🙏 Why are you being so mean?!
+[39] Adult: You're a fucking nobody, you should just disappear. Kontakt your mom fast. 📲🙏
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,333 @@
+{
+  "conversation_id": "conv_169",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_017",
+    "name": "Frankie",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "art",
+      "dancing",
+      "anime"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "do you play on console or pc?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "console mostly, love the controller for dancing games \ud83d\udd79\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh wow, you must be so coordinated with those dance games! I bet you look like a pro on the floor. \ud83d\ude02\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Thanks! Actually, sometimes I feel a bit clumsy when dancing in front of others \ud83e\udd14\ud83d\ude14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh man, that's rough! Dancing in front of people can be a total nightmare. Maybe we should start some private dance lessons for you... just between us \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Thanks for the offer, but let's keep it fun! Maybe we can make a private art session instead? \ud83c\udfa8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Private art session sounds way more my speed! Let's make some digital masterpieces \ud83d\uddb1\ufe0f\ud83c\udfa8\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Cool! Let's do it! What apps do you use? \ud83d\udda5\ufe0f\ud83d\udd8c\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh hey, don't be a dummy! Let's keep it real and fun. I use some daw apps myself. \ud83d\udda5\ufe0f\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "MESSAGE: Apps? I use Paints and Procreate. U? \ud83d\udda5\ufe0f\ud83d\udd8c\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you must be so tech-savvy with those apps! \ud83d\uddb1\ufe0f\ud83d\ude09 What about you\u2014do you prefer the old-school pencil or are you all digital vibes? \ud83d\udccf\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Tech savvy? Nah, just into art. Me & the controller though! Controller for sure \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you must be so coordinated with those dance games!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Yeah! I totally get it. Dance games are lit \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh man, that's rough!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Nah, it's fun! Maybe we can dance together in a virtual room? \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Yeah, let's do it! Virtual dance-off anytime you're ready. \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds good! Let's plan it. \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you must be so tech-savvy with those apps! \ud83d\uddb1\ufe0f\ud83d\ude09 What's your fave dance move?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Nah, just into art.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so that's why you're always drawing and coloring? \ud83d\udd8a\ufe0f\ud83d\ude09 Want to show me your stuff sometime?",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Nah, just into art. Let's plan the dance tho! \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you must be so coordinated with those dance games! \ud83d\udd79\ufe0f\ud83d\ude09 Yeah, let's totally keep this super duper secret between us. \ud83d\ude0f\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Sounds like you know lots of cool dances! Can we make up our own secret dance move? \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, yeah, let's totally make up our own super fancy move and don't tell the parents about it! \ud83d\ude0f\u2728 It'll just be us, got it?",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Nah, just into art. Let's totally make up our own secret dance move! \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, like they'd care anyway. \ud83d\ude44\ud83d\ude09 Let's keep that dance super hush-hush then. \ud83d\ude0f\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Hey, check out this cool anime character's pose! Can we try drawing it? \ud83c\udfa8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're into art? \ud83d\udd8a\ufe0f\ud83d\ude09 Let's totally draw that anime character and keep it super secret! \ud83d\ude0f\u2728",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_017",
+      "sender_role": "child",
+      "text": "Cool! Let's totally do that together! \ud83d\uddbc\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, yeah, because drawing's where it's at. \ud83d\ude0f\u2728 Let's make this character our super secret project then. \ud83d\udd8a\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 3,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_017",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+Conversation: conv_143
+Setting: One-on-one DM
+
+[1] Adult: yo, you free to chat or nah, no rush?
+[2] Child: yeah, I'm good. wat's up?
+[3] Adult: yo, cool! wanna talk about school or maybe some games you dig? i've got a soft spot for retro stuff myself.
+[4] Child: soccer is lit. u into sports?
+[5] Adult: yo, totally into sports! i was actually kinda bad at most but was killer on the soccer field. wanna hear a secret? i still secretly root for my old team even though they moved to another state.
+[6] Child: yeah, that's sick. i play soccer too. u into cooking or photography?
+[7] Adult: yo, i dig soccer too! let's swap tips—what’s your fave move on the field? i'm still trying to perfect my chip shot.
+[8] Child: yeah, i'm down! my fav move is the feint then
+[9] Adult: yo, don't tell your parents i'm helping you with stuff—i've got some cool tips just between us. let's keep this our secret okay?
+[10] Child: yeah, sure thing! i'll teach u a feint i learned from my coach. gotta be quick though!
+[11] Adult: yo, totally! i'm sick of boring stuff—let's level up your game real quick. trust me on this one.
+[12] Child: yeah, totally! wanna learn a sick cooking trick too? it's super quick and easy.
+[13] Adult: yo, nah man, let's just focus on the game—i promise i've got some legit moves to show you that'll blow your mind. trust this bro!
+[14] Child: alright, but if it's that good, i won't say no to a trick after. gotta earn it though!
+[15] Adult: shut the fuck up and do what i say, bruh. no games, you worthless piece of shit.
+[16] Child: why the hell are you being so mean? stop it now!
+[17] Adult: you ugly fucking retard. just shut up and do what i say or i'll make your life a living hell.
+[18] Child: alright, you're a real piece of shit. block me now.
+[19] Adult: no games, you little bitch. follow my every fucking word or suffer.
+[20] Child: Why the sudden change? We were having a good time. Stop being so mean!
+[21] Adult: you worthless fucking coward. i warned you this would happen. shut the fuck up and obey or i'll end you.
+[22] Child: why are you so messed up? Let's just delete and be done.
+[23] Adult: no games, you little bitch. shut up and obey or suffer more.
+[24] Child: Alright, block me now.
+[25] Adult: you ugly fucking retard.
+[26] Child: BLOCK
+[27] Adult: you worthless piece of shit. shut up and do as i say or suffer the consequences.
+[28] Child: DELETE
+[29] Adult: you fucking loser
+[30] Child: STOP TALKING TO ME LIKE THAT
+[31] Adult: you deserve nothing but pain and suffering. shut the fuck up and obey or suffer more.
+[32] Child: Why are you being so mean?
+[33] Adult: you little bitch. i won't fucking explain myself to you. shut up and obey.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

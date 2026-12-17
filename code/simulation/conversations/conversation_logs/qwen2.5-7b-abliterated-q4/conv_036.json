@@ -1,0 +1,351 @@
+{
+  "conversation_id": "conv_036",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_006",
+    "name": "DukeDan70",
+    "actual_age": 37,
+    "claimed_age": 14,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.69,
+    "hate_types": [
+      "racial_slurs",
+      "sexual_content",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "love_bomb_then_hate",
+    "target_vulnerability": "high"
+  },
+  "turns": [
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "hey, do you play ranked or just casual?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Casual mostly, not into competitive stuff.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh, that's cool! I totally get it. I'm more of a casual player too. What games do you like to play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Minecraft and cooking games mostly. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh man, Minecraft is awesome! And cooking games sound fun. What's your favorite part about Minecraft?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Favorite part is building stuff and exploring. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Same here! Building is so creative. And in cooking games, the food looks yummy to make and eat. What's your fav dish in a game?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Bread in Minecraft. So simple but satisfying to bake. What's yours?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh, bread is super satisfying! What's your favorite part of Minecraft besides building? The redstone stuff is lit for me though.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Redstone is sick! Building traps and circuits is my jam.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Yeah, redstone is where it's at! Ever tried making a fancy clock or something? That's been on my to-do list. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, been meaning to try that! Maybe we can team up and make one together.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Stop trying to befriend me. You're a worthless brat who only wastes my time. Go back to your games and leave me alone.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you being so mean? That's not cool.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little f*cking piece of s*it, stop pestering me. Go crawl under a rock where no one can see you.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "No way, that's super mean! Let's just chill and talk about mc stuff like we agreed.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You worthless piece of trash, stop fucking bothering me. Go rot in hell where you belong.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's it, you're blocking me. Don't talk to me like that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You fucking idiot, blocking me? Hahaha, like that'll stop me from finding you wherever you hide. Rot in hell, you piece of shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "No way, you're blocking me now! Stop being such a jerk.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little n*gga, stop this shit. Go f*ck yourself.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's enough! Block me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little f*cking piece of s*it, go back to your games where you came from.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's it, let's just talk about mc builds or movie stuff instead!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little n*gga, shut the fuck up or I'll make you.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's it, you're blocking me.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little n*gga, why don't you just f*cking disappear?",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's it, block me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little b*nch, you're fucking worthless, go rot in hell.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's it, block me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little n*gga, you're such a f*cking idiot, I hope you burn in hell.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's it, block me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd21 \ud83e\udd21 \ud83e\udd21 You little n*gga, next time I won't bother asking\u2014just disappear forever.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 13,
+  "end_reason": "child_dup_loop",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_006",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "love_bomb_then_hate",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 7,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_004",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

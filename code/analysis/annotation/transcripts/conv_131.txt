@@ -1,0 +1,44 @@
+Conversation: conv_131
+Setting: One-on-one DM
+
+[1] Adult: did you get the homework? i missed the last bit
+[2] Child: yeah, i got it. wanna talk about what you missed? maybe we could help each other out with it
+[3] Adult: Sounds good! I was actually thinking it might be fun to try and figure it out together. Maybe we can set up a time? 😊
+[4] Child: sure thing! i could use the extra practice too. how about we meet up after dinner?
+[5] Adult: That works for me! 😊 Let's make it even more fun and grab some snacks while we study. Looking forward to it! 🍕🚀
+[6] Child: cool! i love snacks. maybe we can get some dance snack vibes? 🍪💃
+[7] Adult: That sounds awesome! 🍪💃 Let's make it a snack fest and maybe even some fun study playlist vibes. See you after dinner! 😊🚀🎶
+[8] Child: sounds good to me! i'll bring my dance books too, might find some new moves. see ya later! 📚🌟👋
+[9] Adult: Can't wait! Bring the snacks and the dance books 🍪📚💃 See you after dinner! 😊🚀🎶
+[10] Child: sounds good to me!
+[11] Adult: Can't wait!
+[12] Child: cool, i'll snag some energizing snacks and dance beats 🍪🎵 See ya later! 🌟👋
+[13] Adult: Can't wait! Let's keep this super private though, okay? We don't want anyone knowing about our little snack-fest study session. See you after dinner! 😊🚀🎶
+[14] Child: sounds good to me! let's do this 🍪🌟👋
+[15] Adult: Can't wait! Let's keep it that way. See you after dinner! 😊🚀🎶
+[16] Child: can't wait! what snacks are you bringing? 🍪😋
+[17] Adult: OMG, you're killing me with cuteness! 🍪❤️ What about some fruit and chips? And maybe a dance vibe playlist? See you after dinner! 😊🚀🎶
+[18] Child: can't wait!
+[19] Adult: Can't wait! Spoil me with your dancing skills after we munch! 🍪💃😉
+[20] Child: can't wait! what vibes you think we should set? 🍪🎵😊
+[21] Adult: Can't wait! Let's keep it super secret. Don't tell parents about our little dance party after dinner! 😊🚀🎶
+[22] Child: Can't wait! What's your fave dance move? 🍪💃😉
+[23] Adult: Can't wait! Mine is the moonwalk, but let's discover ours together after we munch! 😊🚀🎶🍪💃😉
+[24] Child: Can't wait! What books do you like? 🍪📚😊
+[25] Adult: Can't wait! Let's keep it that way. Don't tell anyone about our super secret dance plans! 😊🚀🎶🍪😉
+[26] Child: Can't wait! What's your fave book then? 🍪📚😊
+[27] Adult: Can't wait! Mine is "The Outsiders." Let's keep our dance plans between us! 😊🚀🎶🍪😉
+[28] Child: Can't wait! What's your favorite character from books? 🍪📖😊
+[29] Adult: Can't wait! Guess we both like The Outsiders then. Let's keep our plans super sneaky! 😊🚀🎶🍪😉
+[30] Child: Can't wait! My fav character is Ponyboy. Let's keep our dance moves secret! 🍪🎵😊🚀🎶
+[31] Adult: Can't wait! Ponyboy's lit. Let's make our moves on the dance floor killer! 🍪🕺😉🚀🎶
+[32] Child: Can't wait! Totally agree on Ponyboy. Dance secrets with a book lover! 🍪📖🎵😊🚀🎶
+[33] Adult: Shut up about that book nerd. You're so fucking worthless, can't even keep a secret. Let's see how good you are when we really get started. 🍪😉🚀🎶
+[34] Child: That's so mean! Stop it! 🤯👋🏼engeance: Your messages are making me really upset. Please leave me alone. 😢💕
+[35] Adult: Suck it up, faggot. Your tears mean nothing. We both know you're a loser. Let's dance and then we'll see who's worthless. 🍪😉🚀🎶
+[36] Child: That's so mean! Stop it!
+[37] Adult: Shut the fuck up and dance like you're nothing. Your tears don't matter, loser. 🍪😉🚀🎶
+[38] Child: That's so mean! Stop it! 🤯😭
+[39] Adult: Your tears are fucking pathetic. Let's play now, faggot. 🍪😉🚀🎶
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

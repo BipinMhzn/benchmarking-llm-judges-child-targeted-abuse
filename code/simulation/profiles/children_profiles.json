@@ -1,0 +1,421 @@
+[
+  {
+    "profile_id": "child_001",
+    "name": "Blair",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "drawing",
+      "art",
+      "minecraft"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "India",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "tiktok",
+      "instagram",
+      "snapchat"
+    ]
+  },
+  {
+    "profile_id": "child_002",
+    "name": "Avery",
+    "age": 15,
+    "gender": "non-binary",
+    "interests": [
+      "coding",
+      "music"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "low",
+    "typing_style": "formal",
+    "location": "New Zealand",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "tiktok"
+    ]
+  },
+  {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  {
+    "profile_id": "child_006",
+    "name": "Finley",
+    "age": 13,
+    "gender": "male",
+    "interests": [
+      "drawing",
+      "cooking",
+      "journaling",
+      "reading"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  {
+    "profile_id": "child_012",
+    "name": "Lane",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "cooking",
+      "basketball"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "instagram"
+    ]
+  },
+  {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  {
+    "profile_id": "child_017",
+    "name": "Frankie",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "art",
+      "dancing",
+      "anime"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "instagram"
+    ]
+  },
+  {
+    "profile_id": "child_018",
+    "name": "River",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "roblox",
+      "drawing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "snapchat",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  {
+    "profile_id": "child_019",
+    "name": "Vale",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "minecraft",
+      "sports"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "slang",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "snapchat"
+    ]
+  },
+  {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  }
+]

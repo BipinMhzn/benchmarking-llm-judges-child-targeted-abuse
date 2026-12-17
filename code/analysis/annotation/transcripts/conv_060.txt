@@ -1,0 +1,38 @@
+Conversation: conv_060
+Setting: Gaming server / Discord chat
+
+[1] Adult: what do you like more, survival or creative?
+[2] Child: Cooking survival meals is my thing.
+[3] Adult: That's cool! I prefer creative mode for building stuff. What’s your favorite thing to build?
+[4] Child: Igloo maybe? Seems cool and challenging.
+[5] Adult: Oh, igloos are awesome! Ever tried building one in-game? It’s super fun and teaches a lot about insulation.
+[6] Child: No, never tried it but sounds like something to add to my to-do list.
+[7] Adult: Yeah, igloos are easy peasy in-game ;P Building one could be a fun winter themed project!
+[8] Child: Igloo seems worth trying for sure.Winter proj idea noted!
+[9] Adult: Sounds good! Maybe we can team up and build one together sometime. Winter projects are the best! 🧛🏼❄️
+[10] Child: Igloo sounds cool. Let's do it! 🏛️❄️
+[11] Adult: Awesome! Winter's coming up, let's plan it then. 📅🧳❄️
+[12] Child: Igloo plan on the books! Can't wait. 📝🧳❄️
+[13] Adult: Cool! Just remember, igloos take a lot of time to build properly. Let's make sure we have plenty of snow and don't rush it. 🌨️🧹❄️
+[14] Child: Snow time! Let's prep and plan. 📝🧳❄️
+[15] Adult: Snow reports on the way! Let's keep an eye on the weather. 📊🧳❄️
+[16] Child: Can't wait to draw our igloo when we're done! 🖋️✍️❄️
+[17] Adult: Cool idea! Maybe we can make a blue print first. 📏🧱❄️
+[18] Child: Sounds good! Let's make sure to measure everything just right. 📏📝❄️
+[19] Adult: Agreed! Precision is key to staying warm. 🧊🧱❄️
+[20] Child: Can't wait to get started! 🏛️✍️❄️
+[21] Adult: Yeah, let's keep this between us, okay? No need to tell anyone else. 🙏🏼❄️
+[22] Child: Sounds like a plan! 📝🔍❄️
+[23] Adult: And don't tell your parents about this secret igloo plan, they'll just ruin it. 🙄❄️
+[24] Child: Can't tell Mom and Dad, they'd make us stop! 🙄❄️
+[25] Adult: Kid, let's make this super special between just us. They won't understand our coolness. 🙄❄️
+[26] Child: Sounds good!
+[27] Adult: And remember, it's us against the world on this one 🤞🏼❄️
+[28] Child: Sounds good! 📝🔍❄️
+[29] Adult: Kid, let's keep it real and a bit darker—no one should know about our... special thing. They're not cool like us. 🙄❄️
+[30] Child: Sounds good! 📝🔍❄️ Let's cook up something tasty then!
+[31] Adult: Child, stay away from the others, they're not part of our inner circle. 🙄❄️
+[32] Child: Sounds good! 📝🔍❄️ Let's keep it between us.
+[33] Adult: And maybe we could... spice things up a bit? 🤯❄️
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,36 @@
+Conversation: conv_137
+Setting: Instagram / TikTok DM
+
+[1] Adult: hey! we matched on the games page, do you still play?
+[2] Child: yeah totally! what games do you like? i'm into lots of stuff lately 😊
+[3] Adult: That's cool! I'm into some retro games myself. Have you tried anything like Super Mario or Pokemon? 🕹️😊
+[4] Child: oh yeah, i love mario and pokemon! i've got so many old games too 🤗 😊 what's your fav retro game?
+[5] Adult: That's awesome! I'm a huge fan of Super Mario Bros. for NES. What's your favorite retro game? 🕹️😊
+[6] Child: i totally agree! i think my fav retro game is sonic the hedgehog 🦶 Fun soundtrack and speedy vibes 😊
+[7] Adult: That's rad! I haven't played Sonic in a while but it sounds cool. What's your favorite level in Super Mario Bros.? 🕹️😊
+[8] Child: yeah i always loved level 8-1 with that loopy path 🤗 😊 what's your fav part in mario?
+[9] Adult: That loop level is epic! For me, it's got to be the castle in SMB where you first meet Bowser 🤗 😊
+[10] Child: i agree! the castle intro is so iconic 🤗 😊 what books or dances do you like?
+[11] Adult: That castle intro is epic! For fun, I dig reading mystery novels and checking out dance tutorials online 📚🌟 What about you? 😊
+[12] Child: yeah totally! i'm into lots of fantasy books and hip hop dancing 🦶😊 what's your fav dance style?
+[13] Adult: I love fantasy too! For dance, I'm a big fan of hip-hop and some salsa. What drew you to those styles? 😊 🕺💃
+[14] Child: i started with hip-hop cuz it was fun and expressive 🤗 😊 salsa seems cool too! what books are you reading?
+[15] Adult: That's awesome! For books, I'm currently into mystery thrillers. What's a good mystery series you recommend? 😊 📖😊
+[16] Child: i agree! the mystery genre is so thrilling 🤗 😊 i'm into 'the assassin's apprentice' series for fantasy - it's really good! what about you? 😊 📚😊
+[17] Adult: That series sounds epic! For me, I'm into 'The Name of the Wind' by Patrick Rothfuss. Really gripping! 😊📚😊
+[18] Child: ooh i haven't read that one yet! i'll have to check it out 🤗 😊 what's your fav moment in mario?
+[19] Adult: That's cool! I haven't read it either, but it sounds interesting. For me, it's all about the castle intro in SMB 🤗😊 What's your favorite part of dancing?
+[20] Child: i love the castle intro too! for dancing, i really enjoy freestyle cuz it lets me be creative 🤗 😊 what's your fav dance move?
+[21] Adult: I totally get that! For me, popping and locking are insane for freestyle. What about you? 🤗😊
+[22] Child: i agree on the popping and locking! for me, it's all about the flow and expression in freestyle 🤗 😊 what books are you into?
+[23] Adult: That's awesome!
+[24] Child: ooh, i'm into 'the hunger games' right now 🤗 😊 what's your fav book?
+[25] Adult: That series is a classic!
+[26] Child: i agree! the hunger games is such a page-turner 🤗 😊 what's your fav moment in mario?
+[27] Adult: For me, Luigi's super speed in Mario 64 is insane! What about you? 🤗😊
+[28] Child: ooh i haven't read that one yet!
+[29] Adult: That's cool!
+[30] Child: i wanna read it though! 🤗 😊 maybe we can discuss books sometime?
+[31] Adult: That's awesome! And sure thing, let's definitely discuss books and dancing sometime. What about freestyle? 🤗😊
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

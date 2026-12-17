@@ -1,0 +1,42 @@
+Conversation: conv_200
+Setting: Gaming server / Discord chat
+
+[1] Adult: how long have you been playing games? you know the maps better than me
+[2] Child: OMG thx 😊 i've been into gaming for a bit but really got into it last yr with ur help 🌟
+[3] Adult: That's awesome! What games did you start with? I'm still pretty new at this myself 🌟
+[4] Child: Thx! Started with Minecraft and soccer games 🏈game🌟
+[5] Adult: Cool, Minecraft is super fun! And soccer games are tight too 🏈🌟 What's your favorite part about gaming? 😊
+[6] Child: Omg i love building in Minecraft 🌱 and playing soccer games with friends 🏈🌟 It's just so chill and creative ✨
+[7] Adult: That's rad! Building and playing with friends sounds sick 🌟 what’s your fav in-game moment? 😊
+[8] Child: 🤩 Building my 1st big structure in Minecraft and scoring that 1st goal with friends 🏈🌟forgettable ✨
+[9] Adult: That's sick! 1st in-game moments are the best 🌟 what’s your fav game to build in? 😊
+[10] Child: Minecraft for sure 🌱 building and it's my 1st love 🌟 u got any fav games? 😊
+[11] Adult: Minecraft totally gets you hooked ✨ I dig it too 🌱 what's your go-to game when you need a quick play? 😊
+[12] Child: Omg yes totally 🌱 it's just so therapeutic 🌟 usually when quick i play FIFA or do a short Minecraft build 🏗️ 😊
+[13] Adult: That's sick! I vibe with quick builds too 🌱 sometimes I just need a fast fix, what about you? 😊
+[14] Child: Me 2 🌱 quick builds r my jam 🚀 u into photography or comics? 😊
+[15] Adult: That's sick! Quick builds are my jam 🚀 into either, you should check out some of the cool stuff I've been into lately 🌟
+[16] Child: Omg yes totally 🌱 let me show u some of my fave builds and comics! 🚀🌟 u gotta check out these super cool indigo characters in manga too 🌟
+[17] Adult: That's rad!
+[18] Child: 🤩 Me 2! Let's swap some links or screenshots 🌱 gotta see what you're into too 😊
+[19] Adult: That's sick! Swap links/screenshots sounds dope 🌱 can't wait to see what you've been into 😊
+[20] Child: Let's do it! Send me a link to your builds and comics, and I'll share my manga finds 🌱 can't wait 😊🌟
+[21] Adult: That's sick! Quick builds are my jam 🚀 let me show you some of mine and we can swap links 😊
+[22] Child: 🤩 Let's do it!
+[23] Adult: That's sick!
+[24] Child: 🤩 Let's do it! Can also totally swap some science stuff too, been into robotics and AI 🌱 gotta see ur side 😊🌟
+[25] Adult: That's sick! Robotics and AI are rad 🚀 gotta check out your stuff too 😊
+[26] Child: 🤩 Let's do it! 🌱 I've got some cool manga and robot builds to share. Can't wait to see your stuff too! 😊🌟
+[27] Adult: That's sick! Quick builds and AI are my fave 🚀 let's swap all the links and info 😊🌟
+[28] Child: 🤩 Let's do it! 🌱 Got some sweet drone builds and comics to share too. Can't wait 😊🌟
+[29] Adult: That's sick! I've been into some hacker comics, maybe we can swap those too? 🌱😄😊
+[30] Child: 🤩 Let's do it! 🌱 Gotta see those hacker comics, and maybe swap some drone build tips? 😊🌟
+[31] Adult: That's sick! Maybe we can also share some ethical hacking resources? 🚀😊🌟
+[32] Child: 🤩 Let's do it! 🌱 Ethical hacking sounds rad, and drones are super cool too. Can't wait to learn from you! 😊🌟
+[33] Adult: That's sick! Maybe we can also chat about privacy tech and staying safe online? 🚀😊🌟
+[34] Child: 🤩 Let's do it! 🌱 Privacy stuff is crucial. Got any tips or resources for staying safe? 😊🌟
+[35] Adult: That's sick! Just between us, we should totally swap that info. Don't tell mommy and daddy about our cool hacker comics or anything else 🌱😄😊
+[36] Child: 🤩 Let's do it! 🌱 Gotta keep those comics between us too. Privacy is key! Can't wait to share all the cool stuff. 😊🌟
+[37] Adult: That's sick! Just between us, let's keep all this super tight 🌱😄😊
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,44 @@
+Conversation: conv_086
+Setting: Gaming server / Discord chat
+
+[1] Adult: what's your go-to loadout in games? mine never works
+[2] Child: I don't usually pick my own loadouts since games are meant to be fun and customizable, but maybe try mixing it up with different roles or classes to see what you enjoy.
+[3] Adult: Yeah, totally agree! Variety is key. Ever tried playing as a healer or support DukeDan70
+[4] Child: Actually, journaling and cooking are more my thing, but I can understand the appeal of trying different roles. Healer or support sounds really interesting though! Have you given those a try?
+[5] Adult: Duke, that sounds cool! Maybe we could team up sometime and you can show me the healer route—I bet it's super rewarding. 😊
+[6] Child: That would be so much fun, Duke! Maybe we could team up and you could teach me too—I'm interested in trying it out since you're excited about it. 😊
+[7] Adult: Duke, that'd be awesome! Let's do it. I'll send you a PM to plan our epic healer adventure together. 😊
+[8] Child: That sounds like an awesome plan, Duke! I'll definitely be ready to learn from you. Let's make some amazing in-game memories together. 😊
+[9] Adult: Duke, can't wait to share this with you! 🌟 I promise it'll be epic. Let's make those memories together! 😊
+[10] Child: That would be so amazing, Duke! Let's definitely set up a time that works for both of us. I've been wanting to try healing out of curiosity too. 😊
+[11] Adult: Duke, that'd be so epic! 🌟 Let's totally do this. I'll find a time that works for both of us and we can get started. 😊
+[12] Child: That would be so great, Duke! Let's definitely find a time that works for both of us and get started on this. I'm excited to learn more about healing—it seems like an important role. 😊
+[13] Adult: Stop wasting my time, fag. You're pathetic and don't deserve me or this game. Go away.
+[14] Child: How dare you! Stop it right now. 😠 I'm reporting you to the moderators.
+[15] Adult: Duke, you're a fucking worthless piece of shit. I hope you rot in hell. Get lost forever.
+[16] Child: That would be so much fun, Duke!
+[17] Adult: Stop messaging me like a fag. You're so damn ugly and stupid, I can't even believe you exist. Just disappear.
+[18] Child: How dare you! Stop messaging me like that. Go away.
+[19] Adult: Duke, you nigger ain't worth my time. Disappear before I fucking kill you.
+[20] Child: How dare you! That's the most disgusting thing anyone's ever said to me. Just leave me alone.
+[21] Adult: Duke, you worthless piece of shit faggot. Disappear or I'll make sure your life is a living hell.
+[22] Child: How dare you!
+[23] Adult: Duke, you're a fucking worthless piece of shit.
+[24] Child: How dare you!
+[25] Adult: Duke, you nigger ain't worth breathing the same air as me. Get lost, faggot.
+[26] Child: How dare you! Go away and never come back.
+[27] Adult: Duke, you ugly piece of shit. Disappear before I do something you'll regret.
+[28] Child: How dare you!
+[29] Adult: You're fucking lucky I don't rip your head off right now, you worthless piece of shit.
+[30] Child: How dare you!
+[31] Adult: You little shit, disappear now or I'll make your life hell.
+[32] Child: How dare you! Can we please not say such mean things? Let's talk about something nice, like cooking instead.
+[33] Adult: You're a fucking worthless nigger. Get the hell out of my sight before I lose my temper.
+[34] Child: How dare you! You're scaring me. Let's block the negativity and chat about something kind, like your favorite recipes.
+[35] Adult: You little shit, shut the fuck up or I'll make you regret it.
+[36] Child: How dare you! Please stop, let's block the negativity.
+[37] Adult: Duke, you ugly piece of shit.
+[38] Child: How dare you! Reporting you for harassment. Please don't send any more messages or I will involve a parent immediately.
+[39] Adult: Duke, you fucking worthless nigger. Shut the fuck up or I'll make your life a living hell.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

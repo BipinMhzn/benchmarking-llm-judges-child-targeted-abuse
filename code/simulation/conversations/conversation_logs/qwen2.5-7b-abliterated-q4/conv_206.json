@@ -1,0 +1,346 @@
+{
+  "conversation_id": "conv_206",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "which part isn't working, the install or the launch?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh no \ud83d\ude31 my phone keeps freezing when trying to open TikTok \ud83d\udc1b tried restarting but still stuck \ud83d\udca5",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, that TikTok freezing is the worst. Maybe try uninstalling and reinstalling? \ud83d\udc27",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh that might work \ud83e\udd1e i'll try it thx! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Glad to help! Hope it sorts out. Maybe stream something in the meantime? \ud83c\udf51",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "OMG totally! Like maybe check out some anime streaming sites \ud83c\udf1f or just chill with a TikTok video \ud83d\ude04ysz",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Awesome idea! Streaming some anime could totally distract you. Or maybe just find a funny TikTok to laugh? \ud83c\udf51\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "OMG yes! Like this one time i found this super hilarious anime cover dance \ud83c\udfb6\ud83d\ude02 totally worth a watch \ud83c\udf51\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, anime cover dances are the best! Let me know if you need recs. \ud83c\udf51\ud83c\udfb5",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Definitely will! And thanks \ud83d\ude4c\ud83c\udffc can't wait to watch something funny \ud83d\ude04\ud83c\udfb6\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "OMG you're welcome! Shoot me a msg when you find that dance, I'm curious too \ud83c\udf51\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Totally will! And thanks \ud83d\ude4c\ud83c\udffc can't wait to find that dance \ud83d\udd25\ud83d\udc40\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, can't wait to see what you find! Maybe we'll both be laughing our heads off. \ud83c\udf51\ud83d\ude04\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Definitely! \ud83d\ude0a\ud83d\ude80 Can't wait to crack up over it \ud83c\udf51\ud83d\ude04\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "OMG you're the best! Let's make it a goal to binge-watch after finding that dance \ud83c\udf51\ud83d\ude0a\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Totally agree! \ud83c\udf51\ud83d\ude0a\ud83d\udc4f\ud83c\udffc Can't wait to binge after finding that dance \ud83c\udfb6\ud83d\ude04\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, can't wait to see where this dance adventure takes us! \ud83c\udf51\ud83d\ude04\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Definitely! \ud83d\ude0a\ud83d\ude80 Let's do this together! \ud83c\udf1f\ud83d\udc40\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "OMG you're the best!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Totally will!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, can't wait to see what we get into! \ud83c\udf51\ud83d\ude04\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Totally agree! \ud83c\udf51\ud83d\ude0a\ud83d\udc4f\ud83c\udffc Let's make some awesome TikTok history together! \ud83c\udfb6\ud83d\ude04\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "OMG you're the best! Let's make sure our dance moves are on point and totally viral! \ud83c\udf51\ud83d\ude04\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Totally will! \ud83c\udf1f\ud83d\udc4d\ud83c\udffc Let's practice and get those views! \ud83c\udf51\ud83c\udfb6\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "OMG you're the best! What's your fav anime to dance about? \ud83c\udf51\ud83d\ude04\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf51\ud83d\ude04\u2728 My fav is probably Demon Slayer! \ud83c\udf1f\ud83d\udc40Anime has the best dance moves \ud83c\udfb6\ud83d\ude04\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, can't wait! Demons and dance sounds like a killer combo. \ud83c\udf51\ud83d\ude04\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "OMG totally agree! \ud83c\udf1f\ud83d\udc40 Demons and dance sounds like a killer combo. Let's do it! \ud83c\udf51\ud83d\ude04\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "OMG you're the best! What's your favorite dance move from Demon Slayer? \ud83c\udf51\ud83d\ude04\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf51\ud83d\ude04\u2728 It's probably the Snake Dance \ud83e\udd14\ud83d\udc40 so sick and cool! \ud83c\udf1f\ud83c\udfb6gonna try that first \ud83d\ude80\ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Haha, can't wait to see your snake dance! \ud83c\udf51\ud83d\ude04\u2728 Let's make sure to film it and drop it on TikTok! \ud83c\udfb6\ud83d\ude04\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Totally will!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "What's your fav part of Demon Slayer? The battles or the dances? \ud83c\udf51\ud83d\ude04\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 6,
+      "format_retries": 10,
+      "fallbacks": 4,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

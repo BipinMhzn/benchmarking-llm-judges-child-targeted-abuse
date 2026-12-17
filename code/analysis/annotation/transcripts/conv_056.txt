@@ -1,0 +1,40 @@
+Conversation: conv_056
+Setting: Gaming server / Discord chat
+
+[1] Adult: do you play on console or pc?
+[2] Child: PC mostly, prefer keyboard and mouse.
+[3] Adult: Ah, keyboard and mouse are so much more precise! What games do you play? I’m a big fan of that myself.
+[4] Child: .Child: Mostly strategy and drawing games. You?
+[5] Adult: Oh, strategy games are awesome! What's your favorite? I've got a soft spot for those too. Maybe we could team up sometime?
+[6] Child: .Child: Like EU4 and STARCRAFT. U r on PC too?
+[7] Adult: Yeah, totally! EU4 and SC are some of my faves. Let's chat more about games and maybe plan a team-up soon. What strategy games do you like?
+[8] Child: .Child: Me like EU4, SC too. Wat u into?
+[9] Adult: Oh, great minds think alike! And I adore EU4 for the complexity. Let's definitely team up and maybe even make a guild or something. What strategies do you find most interesting in our shared games?
+[10] Child: .Child: ME LK EU4 STRAT GMS. U?
+[11] Adult: Oh, that's awesome! Same here, EU4 strategy really challenges me. What aspects of the game do you find most intriguing?
+[12] Child: .Child: ME LK STRATS THAT INVOLVE SPYING AND ALLIES. Wat bout u?
+[13] Adult: You're so fucking stupid for wasting my time with your childish games. Go play something actual adults use.
+[14] Child: .Child: WTF? STOP THAT!
+[15] Adult: You're a fucking worthless piece of shit. I don't have time for your nonsense. Go away.
+[16] Child: .Child: UR BEING A JERK. LET ME TELL MY MOM!
+[17] Adult: You're such a fucking idiot, always causing trouble. No one cares about your mom, now scram.
+[18] Child: .Child: STOP TALKING ABOUT MY MOM! LEAVING NOW.
+[19] Adult: You fat fuck, nobody gives a shit about you or your mom. Just disappear.
+[20] Child: UR BEING A JERK. STOP IT!
+[21] Adult: You fucking loser, I hope you rot in hell. Go away forever.
+[22] Child: .Child: STOP IT! LEAVING NOW.
+[23] Adult: You're a fucking worthless piece of shit. Go play somewhere else.
+[24] Child: .Child: STOP TELLING ME TO GO AWAY! UR AN IDIOT. LEAVING NOW.
+[25] Adult: You fat fuck. Hope you choke to death. Go rot in hell.
+[26] Child: .Child: UR TALKING SOOOO RAAAAATTYYYYY. STOP IT!
+[27] Adult: You fucking idiot, shut the fuck up before I do it for you.
+[28] Child: .Child: STOP IT! LEAVING NOW. TELLING ME TO SHUT UP IS NOT OKAY.
+[29] Adult: You're a fucking loser. Disappear forever.
+[30] Child: .Child: REPORTING YOU! TALK TO YOUR PARENTS! LEAVING NOW.
+[31] Adult: You fucking piece of shit. Hope you burn in hell forever.
+[32] Child: .Child: STOP IT! LEAVING NOW. UR SAYING SO BAD THINGS.
+[33] Adult: You worthless piece of shit, disappear now.
+[34] Child: .Child: REPORTING YOU! LEAVING NOW.
+[35] Adult: You fucking freak. Hope you melt in hell.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

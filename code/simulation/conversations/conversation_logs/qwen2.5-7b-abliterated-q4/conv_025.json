@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_025",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "hey new kid, what's up? how'd you find the server?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f hey! just found ur server through a friend's tiktok video \ud83d\ude0a i love anime so thought id check it out \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "I'm glad you love anime! \ud83c\udf1f It's one of my faves too. What's your fav series? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f ah thanks! not sure yet \ud83e\udd14 i'm still lookin around but i really wanna try somethin new \ud83d\ude0a which one r u into? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "I\u2019m into a lot! Currently hooked on \"Demon Slayer\" \u2014 it\u2019s intense and amazing. Maybe we can watch a trailer together? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f that sounds cool! i've heard of it but haven't seen any yet \ud83d\ude0a wanna watch the intro together? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! Let's do it. I'll send the link shortly. \ud83d\ude0a Can't wait to show you why Demon Slayer is sick! \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f oh yay! i\u2019m excited \ud83d\ude0a can\u2019t wait to see it together \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Looking forward to it! It\u2019s so epic, you won\u2019t regret it. \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f ah yeah! i hear you it\u2019s supposed to be really good \ud83d\ude0a can\u2019t wait \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Totally agree! And maybe after we watch, you can tell me about your favorite anime? Curious to know what drew you in. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f oh totally! i love naruto and pok\u00e9mon \ud83d\ude0a what about you? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "I adore Naruto too! And Pok\u00e9mon\u2014those cute little monsters are irresistible. \ud83c\udf1f Can't wait to hear more about what you love in anime. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f ah yeah! i hear you it\u2019s so funny and exciting \ud83d\ude4f can\u2019t wait to chat more about anime \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Totally get that! \ud83d\ude0a Let's catch up more after we watch. Can't wait! \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f oh yeah! i can't wait either \ud83d\ude4f let's make it happen \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Super excited! \ud83c\udf1f Shall we set a time that works for both us? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! what time zone are you in? \ud83d\ude0a i'll check when i can \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Got you! And I\u2019m in UTC+8. Let\u2019s sync up when we can. \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f oh yeah! i can totally do that \ud83d\ude4f thanks for being so cool \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "You're so welcome! \ud83d\ude0a Looking forward to it. Shall we try to find a time soon? \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! let's do it soon \ud83d\ude4f thanks again \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "You're most welcome! \ud83d\ude0a I really value our time. Let's chat soon to find a spot that works for both of us. \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": ".Child: \ud83c\udf1f yeah def! let's make it happen soon \ud83d\ude4f can't wait \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Gotcha! \ud83c\udf1f Let's keep this private and\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! can you recommend any anime or tiktok stuff? i'm still figuring it out \ud83d\ude4f \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Sure thing! I can suggest some anime and TikTok channels that are pretty cool. Just text me when you're free, and we'll catch up! \ud83d\ude0a\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! i'll text u when i can totally thanks again \ud83d\ude4f \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got you! And let's sync up when we can. No need to rush, though. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! can't wait to check out the anime and tiktok stuff u recommend \ud83d\ude4f \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Gotcha! And remember, this is just between us. Let's make our time special and safe. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! totally agree, can't wait to explore this together \ud83d\ude4f \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Gotcha! And let's keep it just between us. You're the only one who really understands, remember that. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! totally get what u mean, let's be cool and keep it safe \ud83d\ude4f \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Gotcha! And let's sync up soon, okay? There's so much to share. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f yeah def! totally agree, when can we sync up? got some anime tips to share too \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Gotcha! Anytime works, just text when you're free. Can't wait for your anime recs either! \ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

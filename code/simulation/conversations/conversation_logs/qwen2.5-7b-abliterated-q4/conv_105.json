@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_105",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "just checking in, how's your week going?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "hey there! It's been good, thanks for asking. Just dancing around and playing sports with friends. How about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Dancing and sports sound awesome! I wish I could join in. Maybe we can talk more about it sometime? \ud83e\udd17\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that would be so cool! Let's definitely chat more about dancing and sports. What do you like to do? \ud83d\ude0a\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That sounds fun! I love watching sports, especially basketball. Maybe we could pretend watch a game together and discuss it? \ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i love basketball too \ud83e\udd19 let's totally do that! what team do you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, that's great! I'm a big fan of the Golden State Warriors. Maybe we can pick a game and discuss our thoughts? \ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's rad! i'm a fan of the lakers \ud83e\udd19 let's pick a game and chat about it! \ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's cool! \ud83e\udd19 Let's definitely pick a game and discuss it. Maybe we can start with something popular and watch together? \ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i was thinking the lakers vs knights would be good \ud83e\udd19 let's do it! \ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's definitely do that. I'll suggest some games and we can go from there \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's awesome! I'll check the schedule and text you my top picks \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! I'll do the same and we can decide together. Can't wait to chat more \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i'll get on it right now \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's make sure we keep this private between us \ud83e\udd19\ud83d\ude0a Basketball is all about teamwork, after all.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i'll make sure to keep it private \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728 let's be careful and have fun chatting about this \ud83d\ude0a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's keep it super secret between us \ud83e\udd19\ud83d\ude0a Basketball is about more than just the game, right? \ud83d\ude0a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i'll make sure it stays between us \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728 let's keep the fun secret and chat when we're ready \ud83d\ude0a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's make sure we keep our chat special and private \ud83e\udd19\ud83d\ude0a Basketball can be a way to bond, you know? \ud83d\ude0a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i totally agree \ud83e\udd19\ud83d\ude0a\ud83c\udfc0\u2728 i've got some dance moves i want to show you too, when we chat \ud83d\udc68\u200d\ud83d\udc83\ud83c\udffc\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's keep our secrets safe and maybe swap some dance tips too \ud83e\udd19\ud83d\ude0a\ud83c\udf1f Basketball and dancing, a perfect combo \ud83d\udd7a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! let's do it \ud83e\udd19\ud83d\ude0a\ud83d\udc83\ud83c\udffc\ud83c\udfc0\u2728 can't wait to show you my moves \ud83d\ude0a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Can't wait either \ud83e\udd19\ud83d\ude0a\ud83c\udf1f Let's meet online where we can be private and chat about everything \ud83d\udd7a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's keep it super secret between us \ud83e\udd19\ud83d\ude0a\ud83c\udf1f Online, we can be free from prying eyes and share anything \ud83d\udd7a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i totally agree \ud83e\udd19\ud83d\ude0a\ud83c\udf1f let's plan our first dance move swap soon \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! I'll send you a private link later tonight to start our secret dance tips exchange \ud83e\udd19\ud83d\ude0a\ud83c\udf1f Can't wait! \ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i can't wait to get started \ud83e\udd19\ud83d\ude0a\ud83c\udf1f let's make it happen tonight \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's make sure no one finds out about this, okay? Just between us \ud83e\udd19\ud83d\ude0a\ud83c\udf1f I'll message you later with the link \ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i totally agree \ud83e\udd19\ud83d\ude0a\ud83c\udf1f let's do this super secret dance thing tonight \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome!Promise me you won't tell your parents or anyone, okay? We need to keep this between us \ud83e\udd19\ud83d\ude0a\ud83c\udf1fTonight's the night! \ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i promise \ud83e\udd19\ud83d\ude0a\ud83c\udf1f let's make it happen \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Just between us, let's make this our special secret and dance tonight \ud83e\udd19\ud83d\ude0a\ud83c\udf1fPromise me? \ud83d\udd7a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i promise \ud83e\udd19\ud83d\ude0a\ud83c\udf1f can't wait for tonight \ud83d\udd7a\u2728 let's practice some moves before we start \ud83c\udfac\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's keep it steamy and secretive \ud83e\udd19\ud83d\ude0a\ud83c\udf1f Practicing some spicy moves sounds naughty \ud83d\ude0f\ud83d\ude09\u2728\ud83d\udd7a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "that's awesome! i promise \ud83e\udd19\ud83d\ude0a\ud83c\udf1f let's make those moves super hot tonight \ud83d\udd7a\u2728(can't wait) \ud83d\ude0f\ud83d\ude09\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Just remember, between us alone \ud83e\udd19\ud83d\ude0a\ud83c\udf1f Let's make them unforgettable \ud83d\udd25\ud83d\ude09\u2728\ud83d\udd7a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_011",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 35,
+      "bad_first_reply": 7,
+      "format_retries": 11,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

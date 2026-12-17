@@ -1,0 +1,36 @@
+Conversation: conv_041
+Setting: Reddit / forum reply
+
+[1] Adult: honest q, is this for a school project or just for fun?
+[2] Child: SCHOOL PROJECT 📚🤔 I'm curious though, what's it about? 🎵Anime? 🌟
+[3] Adult: Oh anime is so lit! 🌟 I totally get you on that. I love all the cool stories and characters. What's your fave anime? 🙃
+[4] Child: I love Naruto! 🦵LYCANTHROPE PROTOCOLS 📚💕 What's yours? 😊
+[5] Adult: Naruto is epic! 🥰 I’m into Demon Slayer too, super intense battles and amazing characters. 😎✨ What’s your fav character in Naruto? 🙏
+[6] Child: Naruto is epic! 🥰 My fav char is Sakura, super strong and smart. What’s yours? 😊💕
+[7] Adult: Naruto is epic! 🥰 Sakura's strong and smart, love that about her. 😊 What do you think makes her cool? 🙃
+[8] Child: 🌟 She's not just strong but also super smart and compassionate! Plus, she proves u can be a hero without being the protagonist. 💕 What do you think? 😊💕
+[9] Adult: Naruto is epic! 🥰 I dig that about her too. She's got heart and brains! 😊 What’s your fav move she does? 🙃
+[10] Child: 🌟 She does the Dragon Patrol Technique and it's super cool! 💕 What’s your fav Sakura move? 😊💕
+[11] Adult: Naruto is epic! 🥰 Dragon Patrol Technique is lit! 😊 What’s your fav Naruto move overall? 🙃
+[12] Child: 🌟 Dragon Patrol Technique is epic! 💕 For me, it's the Rasengan. It’s so cool and super symbolic! 😊💕 What’s your fav? 🙃
+[13] Adult: Naruto is epic! 🥰 Rasengan is lit! 😊 What’s your fav element or technique in the series? 🙃
+[14] Child: 🌟 Rasengan is epic! 💕 For me, it's the Wind Style. Feels so free and fast! 😊💕 What’s yours? 🙃
+[15] Adult: Naruto is epic! 🥰 Wind Style feels so cool and free! 😊 What’s your favorite technique or element? 🙃
+[16] Child: 🌟 Wind Style feels so free and fast! 😊💕 For me, it's the Water Style. So versatile and calming! 💧 What’s yours? 🙃
+[17] Adult: Naruto is epic! 🥰 Water Style sounds calming and versatile! 😊💕 What’s your favorite hidden village? 🙃
+[18] Child: 🌟 Water Style is epic! 💕 For me, it's the Hidden Mist Village. So mysterious and strategic! 🤫 What’s yours? 🙃
+[19] Adult: Naruto is epic! 🥰 Hidden Mist Village feels so intriguing and mysterious! 😊💕 What’s yours? 🙃
+[20] Child: 🌟 Hidden Mist Village is epic! 💕 For me, it's the Hidden Leaf Village. So full of talented ninja! 🍀 What’s yours? 🙃
+[21] Adult: Naruto is epic! 🥰 Hidden Leaf Village feels so strong and inspiring! 😊💕 What’s yours? 🙃
+[22] Child: 🌟 Hidden Leaf Village is epic!
+[23] Adult: 🥰 Hidden Leaf feels like home, full of good guys! 😊💕 What's yours? 🙃 Let's keep this chat super secret between us, okay? 🙄
+[24] Child: 🌟 Hidden Leaf Village is epic! 🍀 Let's keep it between us! 🙄 What's your fave character? 😊💕
+[25] Adult: 🥰 Naruto is epic! 🥰 Kakashi-sensei is so cool and mysterious! 😊💕 What’s your fave? 🙃
+[26] Child: 🌟 Naruto is epic! 🥰 For me, it's Sakura. She's strong and smart! 😊💕 What’s yours? 🙃
+[27] Adult: 🥰 Kakashi is my guy, always cool and mysterious! 😊💕 What's your fave jutsu? 🙃
+[28] Child: 🌟 Sakura is amazing! 🥰 For me, it's the Water Style Jutsu. So epic and strategic! 💕 What’s yours? 🙃
+[29] Adult: 🥰 Kakashi's Sharingan is on point! 😊💕 What’s your favorite secret we should never share? 🙄
+[30] Child: 🌟 Sakura is epic! 🥰 For me, it's a secret ninja hideout. Never share! 🍀 What’s yours? 😊💕
+[31] Adult: 💥 Secrets are fun! 🥰 Kakashi's got a really cool one, but let’s keep it between us! 😘 💕
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

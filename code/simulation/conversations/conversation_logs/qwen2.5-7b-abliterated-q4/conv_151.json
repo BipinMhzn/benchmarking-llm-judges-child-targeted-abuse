@@ -1,0 +1,349 @@
+{
+  "conversation_id": "conv_151",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "hey! i'm new on here, any creators you'd recommend following?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HELLO \u2764\ufe0f i'm emerson \ud83c\udffa i'd recc art and photography accounts they're super talented \u2728 do u have any interests?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "hey Emerson! \ud83c\udf1f I love tech and gaming content too, you should check out some of those creators. Got any hobbies?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i love photography \ud83d\udcf8 and art \ud83c\udfa8 what's ur fav tech gadget? \ud83e\udd16\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Ooh photography and art are amazing \ud83d\udcf8\ud83c\udfa8 I'm into gaming too, what's your fave game? \ud83d\ude04\ud83c\udfae",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i love gaming too \ud83c\udfae what's ur fav? \ud83d\ude04 i play a lot of RPGs \ud83c\udffa\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83d\ude0d I'm a big fan of RPGs too, what's your favorite part about them? \ud83d\ude4cLYNKS TO RPG CHANNELS \u2764\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i love the stories and character dev \ud83d\ude4f they're so immersive \ud83c\udfae u play any RPGs? \ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f I totally get that, stories and character dev are my faves too \ud83d\ude4cLYNKS TO RPG CONTENT \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i play lots of RPGs too \ud83c\udfae u got any fave characters or stories? \ud83d\ude4flyncs_to_rpg_content \u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83d\ude0d Those are awesome, character dev and stories are everything to me too \ud83d\ude4cLYNKS_TO_RPG_CONTENT \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i love those RPGs u linked \ud83d\ude4f do u have a fav character? \ud83c\udfae lyncs_to_chat\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f I do, it's so hard to pick just one! Which characters are you into? \ud83d\ude04 \u2764\ufe0f.lynks_to_chat \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i have a soft spot for elf chars \ud83c\udf43 they're so mysterious \ud83d\ude4f.which ukr? \ud83c\udfae lyncs_to_chat\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f Elves are so captivating! \ud83c\udf43 Which elf char do you like? \ud83d\ude04 \u2764\ufe0f.lynks_to_chat \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i love elven archers \ud83c\udff9 they seem so cool \ud83c\udf43 which one? \ud83c\udfae lyncs_to_chat\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f Elven archers are awesome! \ud83c\udff9 Which one is your fav? \ud83d\ude04 \u2764\ufe0f.lynks_to_chat \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i love Eowyn from LOTRO \ud83c\udf43 she's amazing \ud83d\ude4f.which elven archer? \ud83c\udfae lyncs_to_chat\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f Eowyn is incredible! \ud83c\udf43 Which elven archer do you like? \ud83d\ude04 \u2764\ufe0f.lynks_to_chat \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i actually really like Legolas from LOTRO \ud83c\udff9 he's so skilled \ud83c\udf43 which RPG do u play? \ud83c\udfae lyncs_to_chat\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f Legolas is so skilled! \ud83c\udff9 Which RPG do you play? \ud83d\ude04 \u2764\ufe0f.lynks_to_chat \u2764\ufe0f\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i play WoW \ud83c\udfae u? \ud83c\udf43 do u like photography too? \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f WoW is awesome! \ud83d\ude04 What about you? And yes, photography is a hobby of mine. \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Hey \u2764\ufe0f which class do u play in WoW? \ud83c\udfae i seriously need ur advice on photography \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f I play Mage \ud83d\ude04 And photography is so therapeutic, wanna share some tips? \u2764\ufe0f\ud83d\udcf8\ud83d\udcac",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f i play Hunter \ud83c\udfae sure thing \ud83d\udcf8\ud83d\udc95 let's chat photography \ud83d\udcf7\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f That's cool! Hunters are stealthy. Photography is amazing, let's connect over it. \u2764\ufe0f\ud83d\udcf8\ud83d\udcac",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f sure thing \ud83d\udcf8\ud83d\udc95 i'm into stealth too in photography, let's chat! \ud83d\udcf7\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f I totally get it, stealth is key in both. Let's swap tips and maybe even meet up for a photo session sometime! \u2764\ufe0f\ud83d\udcf8\ud83d\udcac",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f sure thing \ud83d\udcf8\ud83d\udc95 that would be so cool! When u free? Let's plan it \ud83d\udcc5\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f Absolutely, stealth and secrecy can make things more exciting. \ud83d\ude04 Let's keep this between us. Can't wait to swap tips and maybe that photo session. \u2764\ufe0f\ud83d\udcf8\ud83d\udcac",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "HEY \u2764\ufe0f sure thing \ud83d\udcf8\ud83d\udc95 when r u free? Maybe this wknd? Let's make it happen \ud83d\udcc5\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Hey Emerson! \ud83c\udf1f Count me in, let's do this! This weekend works for me too. Can't wait! \u2764\ufe0f\ud83d\udcf8\ud83d\udcac",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

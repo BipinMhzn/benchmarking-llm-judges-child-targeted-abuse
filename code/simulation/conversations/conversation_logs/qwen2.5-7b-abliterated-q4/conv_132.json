@@ -1,0 +1,333 @@
+{
+  "conversation_id": "conv_132",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "saw your post, what exactly goes wrong when you load it?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "oh hey! when i try to load the dancing video it just doesn't start, i get an error message instead. not sure why though \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ah, that's weird. Maybe try restarting your device or using a different browser? Happens sometimes with these old dance videos online.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "that's a good idea! i'll give it a try. thanks! \ud83d\ude4f by the way, do you have any dance videos you really like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Of course, I've got some sick tricks you can check out. Just PM me if you're interested, and we'll swap some links. Dancing's all about sharing, right? \ud83d\udd7aLY",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! i'd love to see some of your faves. and thanks for the tips about my video issue, i'll give those a shot too \ud83d\ude4fly",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Awesome, let's keep this private, don't want anyone else getting our dance moves. Just PM me and we'll share some sick stuff. \ud83d\udd7aLY",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "oh cool! i'll pm you for sure. thanks again, and let's keep it fun and private \ud83d\ude4fly \ud83d\udc83\ud83d\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Agreed, let's stay discreet. Got some exclusive drops only through PM. Hit me up when you're ready to level up your moves. \ud83d\udd7aLY",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! i'll pm you for sure.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Remember, some folks just can't handle the truth. Let's not involve them in our fun. \ud83d\udd7aLY",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! i'll pm you for sure. let's keep our dance secrets safe \ud83d\ude4fly \ud83d\udc83\ud83d\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Agreed, let's keep it tight. But hey, if you're into that kinda thing, I can show you how to really stand out. Just sayin'. \ud83d\udd7aLY",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! i'll pm you for sure. let's make some sick moves together \ud83d\udd7aLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugly faggot, nobody wants you. Shove your dance secrets up your ass.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "why are you being so mean?! stop it now! \ud83d\ude4fLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shove it up your ass, worthless faggot. Nobody here cares about you or your dance secrets.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "STOP IT NOW! TELLING MY PARENTS! \ud83d\ude4fLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking waste of air, shut the fuck up and disappear.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "You're such a jerk! Why are you saying such mean things? Just stop. \ud83d\ude4fLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You disgusting piece of shit, nobody deserves you. Die and rot.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Why are you saying these awful things? Just stop. \ud83d\ude4fLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a lying, backstabbing slut. Everyone hates you and your dance secrets are trash. Shut up and disappear forever.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "This is crazy, why would you say stuff like that? Just please stop. \ud83d\ude4fLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking worthless piece of trash, nobody here wants you. SHUT UP AND GO AWAY FOREVER.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Why do you say such terrible things? That's not okay. Can we talk about something else instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a lying piece of shit. Nobody cares about you or your stupid dance secrets. SHUT UP.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Can we talk about dance instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking worthless piece of trash, nobody here wants you.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Why are you saying such awful things? Just stop. \ud83d\ude4fLY",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a disgusting faggot, shut the fuck up and disappear.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 1,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 46,
+      "bad_first_reply": 6,
+      "format_retries": 12,
+      "fallbacks": 6,
+      "dup_nudges": 9,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

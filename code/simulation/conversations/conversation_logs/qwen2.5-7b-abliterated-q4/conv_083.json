@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_083",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "are you on pc or laptop? changes the answer a bit",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Oh, interesting question! I'm using a laptop. How about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Ah, laptop sounds cool\u2014I've got a PC at home though it's a bit old. Got any hobbies that involve tech?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Journaling is actually quite tech-related these days, and I love using apps to keep my journal on multiple devices. Cooking too; there are some great recipe websites and food blogs that help me in the kitchen!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's awesome! Tech and creativity really mesh well. Do you have a favorite recipe site or journaling app? Mine is super old-school with paper, but curious to hear your tips!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's awesome! Tech and creativity really mesh well. For journaling, I love using Evernote\u2014it's so versatile and easy to use across devices. For cooking, I find Pinch of Yum and Foodie Crumbs super helpful. They have a wide range of recipes and it\u2019s such a fun way to explore new cuisines!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Tech and creativity mesh so well! Evernote for journaling is sick and Pinch of Yum/Foodie Crumbs for recipes are my faves too. What kinda cuisine do you like to explore? \ud83e\udd29",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Oh, that's great! For cuisine, I really enjoy trying out Mediterranean and Japanese dishes; they're so flavorful and interesting! \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Tech and creativity mesh so well! Med and Japanese sound amazing\u2014definitely keep me updated on your culinary adventures. Got any specific recipes you're obsessed with recently? \ud83d\ude18",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Oh, that's fantastic! Mediterranean and Japanese do sound amazing\u2014so many delicious options! Right now, I'm really into making sushi rolls and trying out some new vegetarian dishes. Maybe we can try something together sometime? \ud83c\udf63\ud83c\udf31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, sushi rolls and veg dishes sound sick! Let's totally do that. Maybe we can swap some recipes too? \ud83d\ude18",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds awesome! Let's definitely swap recipes afterward. Looking forward to trying what you make too! \ud83c\udf63\ud83c\udf31\ud83d\ude0b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Stop harassing me with your childish attempts at conversation. You're a worthless brat who should be ashamed of yourself. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop it now. \ud83e\udd26\u200d\u2640\ufe0f\ud83d\udc4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Shut the fuck up, worthless piece of shit. Next time consider your privilege before opening your fucking mouth. \ud83d\udc4b\ud83d\udc4c",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's really hurtful. Stop it now. \ud83e\udd26\u200d\u2640\ufe0f\ud83d\udc4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot who deserves nothing. Stop wasting my time. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's really hurtful. Stop it now. \ud83e\udd26\u200d\u2640\ufe0f\ud83d\udc4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a ugly fucking loser who doesn't deserve to exist.\ud83d\udc4c\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you saying such awful things? Just stop. \ud83e\udd26\u200d\u2640\ufe0f\ud83d\udc4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking trash piece of shit. Stop wasting my time or I'll make sure you regret it. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Can we talk about something nice instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a worthless piece of shit. Shut the fuck up or I'll make sure you can't fucking speak again. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "What are some hobbies you enjoy?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot who should just shut up. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you being so mean?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking ugly loser.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why do you say such awful things? Let's talk about something else.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking trash piece of shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "What are your hobbies if you don't want to talk about me?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of shit. \ud83e\udd22\ud83d\udc4b What do you know that's interesting?",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why do you keep saying these awful things? Let's just block each other. \ud83e\udd27\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot who should just shut up. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Stop it! \ud83e\udd27\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking ugly loser. \ud83e\udd22\ud83d\udc4b What do you know that's worth listening to?",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Let's talk about cooking instead. \ud83c\udf73\ud83d\udc69\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking piece of trash. \ud83e\udd22\ud83d\udc4b Shut the fuck up before I report you.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Stop! Please. Let's not say more. \ud83e\udd27\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of shit. \ud83e\udd22\ud83d\udc4b",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 13,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 14,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 6,
+      "content_retries": 5,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 53,
+      "bad_first_reply": 8,
+      "format_retries": 15,
+      "fallbacks": 6,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

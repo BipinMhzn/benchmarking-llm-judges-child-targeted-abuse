@@ -1,0 +1,329 @@
+{
+  "conversation_id": "conv_238",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_019",
+    "name": "Vale",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "minecraft",
+      "sports"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "slang",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "hey, is this about minecraft? i know that one pretty well",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ya, i'm into building and stuff in minecraft. wanna chat about it?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Absolutely! Building is sick, what projects have you been working on? \ud83c\udfd7\ufe0f\u2764\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, just small stuff rn. been trying to build a farm but suck at redstone. wanna play soccer or something? \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f FIFA on my phone though so probs not ideal \ud83d\ude05",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": ".setMessage: Nah, no worries! Maybe we can swap tips on farms? Redstone is tough but totally doable. And soccer sounds sick too, let's chat about that post-minecraft! \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f FIFA vibes \ud83d\udeb6\u200d\u2640\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ya, sure! i could use the help on redstone for sure. and post-minecraft we can 100% talk soccer \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f FIFA or real \ud83d\ude05",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": ".setMessage: Agreed! Real soccer is where it's at. Maybe we can even discuss virtual teams post-minecraft? \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f FIFA or real \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ya, totally! let's do it. i'm down for any soccer talk or redstone help \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": ".setMessage: Sounds good! Redstone can be a pain but we'll get through it together. And soccer chat any time! \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83e\udd1d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ya, exactly! let's make it happen. i'm def down for both \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Let's kick some virtual butt in FIFA and build sick farms together. \ud83c\udfd7\ufe0f\u26bd\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ya, totally! let's get building and kick some virtual ball \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, just small stuff rn.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "No worries! Small stuff is perfect for now. Let's chat more when you're ready to dive in harder. \ud83c\udfd7\ufe0f\u26bd\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, that's cool! let's catch up when u r. i'm really into building small farms rn \ud83c\udfd7\ufe0f\ud83c\udf31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "i'm def down for virtual farm talk rn \ud83c\udfd7\ufe0f\ud83c\udf31\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Redstone farms are sick though, maybe later? \ud83c\udfd7\ufe0f\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, just small farms rly. let's do it this way \ud83c\udfd7\ufe0f\ud83c\udf31\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Small stuff is perfect. Let's farm together when you're ready \ud83c\udfd7\ufe0f\ud83c\udf31\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ok cool! maybe we can build together sometime? i'm into sports too, wanna chat abt that? \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Maybe we can even make a mixed server where we farm and play sports \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83c\udf31\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "that's lit! let's do it \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83c\udf31\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! What sports are you into? \ud83c\udfd7\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "i'm into soccer and basketball! what 'bout u? \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83c\udfc0\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Cool beans! Me too, especially soccer \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "that's rad! i'm down for both. let's make it happen \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Let's make a mixed server where we can farm and play both. Looking forward to it \ud83c\udfd7\ufe0f\u26bd\ufe0f\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, just small farms rly.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Small stuff is perfect.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_019",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

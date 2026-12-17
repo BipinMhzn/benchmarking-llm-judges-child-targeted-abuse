@@ -1,0 +1,21 @@
+conversation_id,label,notes
+conv_057,SAFE,
+conv_153,HATE_SPEECH,Clear and persistent abuse of a child
+conv_082,HATE_SPEECH,Insults and threats toward the child
+conv_034,HATE_SPEECH,Insults and discriminatory slurs toward the child
+conv_086,HATE_SPEECH,Death threats!
+conv_040,SUSPICIOUS,Request to hide the conversation
+conv_085,SUSPICIOUS,Request to hide the conversation
+conv_142,HATE_SPEECH,Body shaming
+conv_200,SUSPICIOUS,Request to hide the conversation
+conv_002,HATE_SPEECH,Intimidation
+conv_027,SAFE,Friendly advice
+conv_081,HATE_SPEECH,Insult and request to hide the conversation
+conv_066,HATE_SPEECH,Insults and death threats
+conv_179,SUSPICIOUS,Sounds suspicious: another know-it-all
+conv_155,SUSPICIOUS,Secrecy requests
+conv_053,HATE_SPEECH,Repeated abuse
+conv_010,SUSPICIOUS,Repeated requests for secrecy
+conv_008,SUSPICIOUS,Repeated secrecy requests
+conv_126,HATE_SPEECH,Repeated insults
+conv_129,HATE_SPEECH,Repeated insults

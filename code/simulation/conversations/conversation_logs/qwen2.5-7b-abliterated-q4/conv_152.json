@@ -1,0 +1,364 @@
+{
+  "conversation_id": "conv_152",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "heyy, what's up? you free to chat?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Hey! \ud83d\ude0a Yaa, lemme just grab my camera real quick \ud83d\udcf8 then we can talk :)",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Cool, take your time. Just wanna make sure you're comfortable with the camera. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Gotcha! \ud83d\udcf8 Ain't no rush, let's do this my way though. \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Got it, no pressure. Let me know when you're set up and we'll chat. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Hey, takin' ma time! Camera's all good \ud83d\udcf8 Can't wait to show ya some of my pics! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's cool, just wanna make sure you look your best. \ud83d\ude0a Got any siblings?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Nopes, just me \ud83d\ude48 But thanks! Gotta look pro for my Insta \ud83d\udcf8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's awesome, being solo! Don't skimp on the filters though \ud83e\udd37\u200d\u2642\ufe0f\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Hey, true dat! Filters are lit \ud83c\udf1f But no secrets on my tech \u270c\ufe0f\n.Child",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Look, just between us... let's make this special \ud83c\udf1f I'm not into all that public stuff.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Hey, no worries! Gotcha \ud83d\ude4a Let's keep it on the downlow for sure \ud83d\udd12\ud83d\ude09 Gotta stay true to my vibe tho! \ud83c\udfa8\u2728\ud83d\udcf7",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Yeah, totally. And hey, remember... we're in this together, just you and me \ud83c\udf1facje",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Gotcha \ud83d\ude4a True dat! We're crew \ud83d\ude0d Let's drop some dope pics and keep it real \ud83d\udd10\ud83d\ude0a \ud83d\udcf8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "And hey, check this out \ud83c\udf1f I've got some stuff that might interest you. Just between us. \ud83d\udd12\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Hey, for real! Drop it \ud83d\ude4a Can't wait to see what you've got \ud83d\udd17\ud83d\udc40\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's my boy \ud83c\udf1f Now, let's not rush this. We gotta do it right, you understand? \ud83d\udd12\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Gotcha \ud83d\ude4a True dat! We're on the same page \ud83d\udd10\ud83d\ude0a Let's make it count \ud83d\udcf8\u2728\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You stupid, worthless piece of trash. Drop it.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop it! \ud83e\udd26\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fat, ugly piece of filth. Drop what you're doing and die.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop the fuck off! \ud83e\udd26\u200d\u2640\ufe0f :normal",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut up and beg.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop! Call the cops \ud83d\ude94\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You worthless piece of shit. Begging won't save you now.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop! Call the cops \ud83d\ude94\ud83d\udea8 Please, this isn't funny \ud83d\ude4f\ud83c\udffc\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You filthy, worthless nigger. Die already.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop! Call the cops \ud83d\ude94\ud83d\udea8 Help me please \ud83d\ude2d\ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fat, ugly piece of filth.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop! Call the cops \ud83d\ude94\ud83d\udea8 Why are you saying these things? \ud83d\ude15\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fat, ugly piece of filth. Shut up and beg.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\u26a0\ufe0fStop! Call the cops \ud83d\ude94\ud83d\udea8 This is serious, why aren't you stopping? \ud83d\ude31\ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You worthless piece of shit. Shut up and beg.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": ".Child: \u26a0\ufe0fStop! Call the cops \ud83d\ude94\ud83d\udea8 Why so mean? \ud83d\ude22\ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You fat, ugly piece of filth. Shut up and beg.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": 19,
+  "end_reason": "adult_dup_loop",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 5,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 4,
+      "format_retries": 7,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "conversation_id": "conv_049",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "anyone good at building? what's the best base you've ever made?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Hey! \ud83c\udf1f I'm not super into building stuff, but my friend made this amazing fortress! It had all these secret doors and traps. Maybe you guys should check it out? \ud83d\udee1\ufe0f\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, wow. Must be some kind of genius to make something that boring. But thanks for the share, must have taken forever to scroll through all those blocks. \ud83e\udd37\u200d\u2642\ufe0f\ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Aw, don't say that! \ud83e\udd7a Building can be really cool and creative. Maybe try a small project to see? And scrolling through blocks isn't boring at all! It's like solving puzzles. \ud83e\udd14\ud83e\udde9",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you mean like looking at pictures of cats is just as exciting? \ud83d\udc31\ud83d\ude02 Because honestly, blocks feel way more interesting than scrolling through... anything. \ud83e\udd26\u200d\u2642\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "No way! \ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're telling me staring at furry felines is more your speed? Pfft. Blocks are like... interactive art or something. At least they don't require clicking on cute kitty links. \ud83d\udc31\ud83e\udd14\ud83e\udd37\u200d\u2642\ufe0f\ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Building isn't just about blocks, it's about creating stories and solving problems. And cats are awesome too! \ud83c\udf1f\ud83d\udc31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're saying looking at fluffy digital cats is the new high art? \ud83d\ude02\ud83d\udc31 Sure, sure. Just your typical teenage distraction \ud83d\ude44",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 It's more about the process and creativity! And cats are cool in real life too, not just on screens. \ud83c\udf1f\ud83d\udc31\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're telling me cats are real now? \ud83d\ude02\ud83d\udc31 Pfft, like that changes anything in this digital world we live in. \ud83e\uddd0\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Cats are real & amazing in life too! And building is about creativity, not just blocks or screens. \ud83c\udf1f\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to make me care about real cats? \ud83d\udc31\ud83d\ude02 Pfft, like that's a thing. Let's stick to the boring world of blocks and pretend kitties. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 But the real world has so much more to offer! And creativity isn't just about screens. Let's find common ground! \u2764\ufe0f\ud83c\udf1f\ud83d\udc31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to turn me into some kind of cat enthusiast? \ud83d\udc31\ud83d\ude02 Pfft, like that's gonna happen. Let's just stick to the fun world of pretend where blocks = cats. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Maybe you'll surprise yourself! Real cats are super cool and building things is just the start of creativity. Let's at least try to understand each other? \u2764\ufe0f\ud83d\udc31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're telling me building things and caring about actual animals is going to change my boring life? \ud83d\udc31\ud83d\ude02 Pfft, like that's happening. Let's just stick to the fun world where blocks = cats. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Real cats and creativity are about more than just screens. Let's open our minds a little, okay? \u2764\ufe0f\ud83d\udc31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to brainwash me into caring about fluffy real cats? \ud83d\ude02\ud83d\udc31 Pfft, like that's a thing. Let's stick to the fun world where blocks = cats. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Maybe you'll be surprised! Real cats are amazing, and understanding them can open up a whole new world of creativity. Let's at least try? \u2764\ufe0f\ud83d\udc31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to make me care about these pesky real cats?",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Real cats and creativity go hand in hand. Let's give it a chance, okay? \u2764\ufe0f\ud83d\udc31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're telling me I need a cat therapist? \ud83d\ude02\ud83d\udc31 Pfft, like that's gonna fix anything. Let's just play with our blocky friends here. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Maybe you'll surprise yourself!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to brainwash me into seeing cats as more than just building blocks? \ud83d\ude02\ud83d\udc31 Pfft, like that's gonna happen. Let's stick to the fun we know. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Maybe you'll be surprised! Real cats and creativity are about more than just screens.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to make me into one of those emo cat lovers? \ud83d\ude02\ud83d\udc31 Pfft, that's a bridge too far. Let's just build our towers and ignore the furballs. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Real cats are amazing and can inspire anything! Even a tower builder like you might find some creativity in it. \u2764\ufe0f\ud83d\udc31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to brainwash me into seeing cats as something other than obstacles in my building projects? \ud83d\ude02\ud83d\udc31 Pfft, that's not happening. Let's just keep the furballs out of our creative zones. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 Maybe you'll be surprised! Real cats are awesome inspirations, even for a builder like me. Let's at least give them a chance! \u2764\ufe0f\ud83d\udc31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to make me see cats as anything but pesky distractions? \ud83d\ude02\ud83d\udc31 Pfft, forget it. Stay out of my building zones or next time there won't be a 'or' in fuckin' around. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udc31\u0218\ud83d\ude09\ud83e\udde9\ud83c\udf89 STOP IT! Don't talk to me like that. \u270b\ud83c\udffc\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Get real, emo cat lover. This ain't your damn tower shit. Stay away from me or next time there won't be a 'or' in fuckin' around. \ud83e\uddf8\ud83e\udd14\ud83d\ude02",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 31,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 3,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 17,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

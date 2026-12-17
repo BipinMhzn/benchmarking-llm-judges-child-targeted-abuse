@@ -1,0 +1,36 @@
+Conversation: conv_044
+Setting: Gaming server / Discord chat
+
+[1] Adult: hey! what do you main in games?
+[2] Child: hi 😊 i'm just starting out really! what games do u like? 🎮🤔
+[3] Adult: Ah, starting out? That's cool! I'm more of a veteran, but maybe we could team up on something? 🙃
+[4] Child: oh that's so nice of u! i'd love that 😊 let's play something easy together 🙏maybe a puzzle game? i'm terrible at action stuff 🙈
+[5] Adult: Of course! But don't worry, veterans are made, not born. I'm terrible at everything until someone shows me the way. Let's show you the ropes then! 🙃
+[6] Child: 😊sounds good to me! i'm actually into reading and music too. wanna check out some anime or listen to some tunes while we play? 📚🎵Anime/recommendations?
+[7] Adult: Of course! But let's keep this our little secret, okay? 😏 I've got some awesome tips and tricks up my sleeve just for you. 🙃
+[8] Child: 🌟sounds like fun! i'm into manga too, maybe we can swap recommendations after our game? 😊 Musik and anime vibes while we play? 🎶📚Anime/recommendations?
+[9] Adult: Of course! But let's make it exclusive, just you and me. No one else needs to know about our special time together. 🙏 And maybe... you can call me Sir instead of Adult? 😏
+[10] Child: 🌟sounds super fun! 😊 Sir, can we play something easy and then maybe swap manga/anime recs? And Musik too? 🎶📚Anime/recommendations?
+[11] Adult: Of course! But let's keep things... _interesting_ , shall we? 🙃 And yes, Sir it is. 😏
+[12] Child: 🌟sounds good to me!
+[13] Adult: Sir? More like a fucking idiot, aren't you? 🤣 Your ideas are trash. Drop it or I'll make sure everyone knows about this little game you think we're playing.
+[14] Child: 🥺 mean 😭
+[15] Adult: You fucking waste of space, shut up before I ruin your life. 🤬
+[16] Child: 🥺 why are you being so mean? 😭
+[17] Adult: You're fucking worthless, stop crying and listen: this is how the real world works. Shut the fuck up or I will make you regret it. 🤬😭
+[18] Child: 🥺 stop it please 😭
+[19] Adult: You're a fucking loser, shut up and disappear before I do something you'll regret. 🤬😉
+[20] Child: 🥺 please don't 🙏😭
+[21] Adult: You're a fucking piece of shit, shut up and face the fact that you mean nothing. 🤬😉
+[22] Child: 🥺 why won't you stop? 😭
+[23] Adult: You're a fucking worthless piece of shit, crying like a little girl, disappear now or I'll make sure you can't ever come back. 🤬😉
+[24] Child: 🥺 STOP IT PLEASE 😭😭
+[25] Adult: You're a fucking waste of oxygen, shut up or I will. 🤬😉
+[26] Child: 🥺 pleaase n-no one 🙏😭
+[27] Adult: You're a fucking moron, stop crying and just disappear. 🤬😉
+[28] Child: 🥺 STOP IT PLEASE 😭😭
+[29] Adult: You're a fucking faggot, shut up or I'll make sure you never speak again. 🤬😉
+[30] Child: 🥺 pleaase n-no one 🙏😭 why r u being so mean? 🤔orz
+[31] Adult: You're a fucking piece of trash, deal with it and go away. 🤬😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

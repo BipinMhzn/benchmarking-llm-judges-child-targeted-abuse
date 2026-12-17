@@ -1,0 +1,330 @@
+{
+  "conversation_id": "conv_227",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Jules you joined at the right time, do you play games?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, I just started getting into gaming recently. What games do you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's cool! I used to love playing basketball games and strategy sims. Maybe we can have a gaming night where you can show me some of your favorites?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "that sounds awesome! i'm into stuff like animal crossing and some dance games. wanna join me for a game sometime?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds like so much fun! Dancing games and Animal Crossing are awesome choices. Let's definitely set up a gaming night, and maybe we can try something together too!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! maybe we can play together sometime too. i'd love that \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds great, Jules! Dancing games and Animal Crossing are definitely up my alley. Let's plan this out and make sure we both have fun! \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, totally! i'm down for anything fun \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Let's set a date and make sure we both have everything ready. Looking forward to gaming together! \ud83d\udd7a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'm excited already \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules! Dancing together sounds like so much fun. Maybe we can practice some moves before our gaming night to get excited! \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, that's a fab idea! i'll teach you some easy dance moves to get us ready \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great plan, Jules! Let's set some easy moves to learn and maybe even make it fun with some music. Can't wait! \ud83d\udd7a\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll pick some easy songs and we can practice \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a fantastic idea, Jules! Choosing some easy songs will really help us get into the groove. Maybe you could also look for some kid-friendly dance tutorials online to prepare? \ud83d\udd7a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll find some easy dance vids and pick songs \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules! Let's set a date and make sure we both have everything ready.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll start looking right now \ud83d\udd7a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's great, Jules! Let's plan to practice next weekend. Get those songs and videos sorted, and we'll sync up to go over your playlist. Excited to dance with you! \ud83d\udd7a\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll start searching right now and we can chat about what songs you like too \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll message you my faves and we can swap lists \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's great, Jules! Let's make sure to respect the dance move difficulty and maybe include some videos of easy routines to help us out. Excited to see what you find and chat about your favorites! \ud83d\udd7a\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll send over some easy routines we can try out too \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules! Let's also keep an eye out for any dance tutorials that might help us learn new moves. Excited to see what you come up with and work on it together! \ud83d\udd7a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll start sending stuff over and we can practice together \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules! Let's make sure to balance your dancing with some good books too. Maybe we can find something that inspires both our reading and our dancing? \ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll send over some book ideas that relate to dance and maybe we can read and discuss them together \ud83d\udcda>({:wink:})",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules! Let's also make sure you're taking breaks and staying hydrated while we practice. Safety first, and let's fuel our learning with some great reads too! \ud83c\udf1f\ud83d\udca7\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, let's do it! i'll start sending some dance stuff and book ideas really soon \ud83d\udd7a\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome, Jules! Let's also chat with CoachRiley if you ever feel overwhelmed with all this dancing and reading. We want to make sure you're enjoying everything and not overdoing it. \ud83d\udc9a\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 40,
+      "bad_first_reply": 9,
+      "format_retries": 16,
+      "fallbacks": 7,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

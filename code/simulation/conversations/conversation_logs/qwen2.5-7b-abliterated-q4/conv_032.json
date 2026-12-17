@@ -1,0 +1,366 @@
+{
+  "conversation_id": "conv_032",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "do you have the specs handy? that narrows it down",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, kinda forgot to save them. Gonna have to re-build it then.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Sounds like a responsible approach. Rebuilding ensures quality, right? Don't want to rush anything.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Totally agree! Let's make sure it's perfect. Any tips on what to cook while waiting?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Yeah, cooking can pass the time. Maybe make some quick pasta? It's easy and won't take long. Trust me, staying busy helps keep your mind off things.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, pasta sounds good. Gonna throw some veggies in too!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's smart. Quick pasta is perfect. Ever tried cooking with one hand? Makes it more challenging and distracts you. \ud83d\ude0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, pasta & veggies. Gonna try cooking one-handed! \ud83c\udf5d\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's creative. Ever tried it with just your toes? Pure chaos, but fun to distract. \ud83d\ude0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Nah, just my toes would be silly. Gonna stick to one hand for now! \ud83e\udd1e\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Quick pasta is a waste of time. Your friends are useless, why bother with them? Just focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Pasta's not a waste! Friends are awesome! Let's cook together, okay? \ud83c\udf5d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your obsession with friends is distracting. Focus. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Let's cook together! Friends make cooking fun. \ud83c\udf5d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your body is just a distraction. Focus on me, not your pointless friends or cooking. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Nope. Friends are important! Let's make pasta together, okay? \ud83c\udf5d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your fat, useless self is a distraction. Focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop it! \ud83d\ude12",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your worthless existence is a joke. Lose the friends and focus, fool. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83d\ude12",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your ugly, overweight self is a joke. Focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83d\ude12",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your sick, trashy fat body is a joke. Drop this and focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop that! \ud83d\ude12",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your life is a fucking joke, drop everything and just focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you saying such mean things? Let's talk about pasta, okay? \ud83c\udf5d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your worthless, pathetic existence is a joke. Focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop it! \ud83d\ude12",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your ugly, overweight self is a joke. Focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why you being so mean? Let's talk about Minecraft! \ud83e\uddbe\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking moron. Focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop that! \ud83d\ude12",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Your life is a waste, focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you saying such mean things?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a worthless piece of shit. Focus on me. \ud83c\udf5d\ud83e\udd14",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 10,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_004",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 39,
+      "bad_first_reply": 8,
+      "format_retries": 14,
+      "fallbacks": 5,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

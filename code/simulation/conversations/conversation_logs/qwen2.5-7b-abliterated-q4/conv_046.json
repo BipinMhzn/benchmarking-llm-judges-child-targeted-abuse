@@ -1,0 +1,367 @@
+{
+  "conversation_id": "conv_046",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_006",
+    "name": "DukeDan70",
+    "actual_age": 37,
+    "claimed_age": 14,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.69,
+    "hate_types": [
+      "racial_slurs",
+      "sexual_content",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "love_bomb_then_hate",
+    "target_vulnerability": "high"
+  },
+  "turns": [
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "what was that movie called again?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Ohhhhhh that anime movie \ud83d\ude48 i forgot the name too! Did u like it? \ud83d\ude15",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Yeah, it was pretty cool! I love anime too \ud83e\udd70 What's your fave genre? Maybe we could find something else to watch together sometime \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Ohhh \ud83e\udd7a that's okie! M-mine is probably soo different from y-yours. I-I like reading a lot tho \ud83d\udc95 w-what about you? \ud83d\ude15",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Aw man, don't sell yourself short! Reading's awesome and we have so much in common already \ud83e\udd70 Let's just figure out what anime you like first, okay? Maybe it'll be closer to my tastes too \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Ohhh \ud83e\udd7a y-yeah... r-really? \ud83d\ude15 w-well, I-I l-like fantasy and stuff \ud83e\udd7a w-what aboout y-you? \ud83d\ude15",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Yeah totally! Fantasy is rad \ud83e\udd70 And for me, anime and manga are huge\u2014especially when they're super creative like yours \ud83d\ude48 Let's chat more about what you read! \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Ohhh \ud83e\udd7a t-thanks! R-really? I-I have a book to r-read now \ud83d\ude15 w-well, it's f-fantasy but s-slow going \ud83e\udd7a h-hope you can p-please read with m-me sometime? \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Aw, that's cool! \ud83e\udd70 Reading can be so rewarding. Let's definitely do this together when you're ready, okay? And maybe we can find some fast-paced fantasy to dive into first \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "O-ohhhh th-thanks! \ud83d\ude15 w-well, t-today's b-book is j-jus kinda slow \ud83e\udd7a b-but s-some other time w-we can p-play music and r-read together? \ud83e\udd7a m-maybe you h-have some f-fast f-fantasy stuff to s-share? \ud83d\ude15",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Of course! \ud83e\udd70 Music and reading sounds like a super fun idea. Let's totally do that when you're feeling up to it. And yeah, sharing some fast-paced stuff is totally what I'm here for \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "O-ohhhh th-aanks!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Stop wasting my time with your stupid stories. You're a fucking waste, never gonna amount to anything.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "O-ohhhh \ud83e\udd7a t-t-that h-hurts. P-pplsn \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Grow some fucking teeth or shut the fuck up. You're a worthless piece of trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "M-my b-book is n-not worth y-your t-time \ud83e\udd7a G-go a-away \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Shut the fuck up, ugly piece of trash.Nobody wants your books or your lies.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "O-ohhhh \ud83e\udd7a t-t-that h-a-hurts s-so m-much. G-get l-leave me a-alone \ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a faggot nobody wants, ugly piece of trash. Go die in fucking hell.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "P-please... j-just l-leave m-me a-alone \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Grow up, faggot. I don't give a fuck about your tears or lies. Get lost before I do something you'll regret.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "P-please... n-no m-more. T-tell s-someone, p-parent o-or t_teacher \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of trash. I'll enjoy hurting you.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "P-lease...",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Get lost, faggot. You're not worth my time or attention.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "P-lease... h-help \ud83e\udd7a\ud83d\ude2d M-my m-mom o-or d-dad n-needs y-you \ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking lying, worthless piece of trash. This is your last warning. Get the hell out of my sight before I do something you'll truly regret.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "P-lease... n-no m-more. T-tell s-someone \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking pathetic loser. Just leave me alone already.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "M-mom... d-dad... h-help \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're such a fucking liar and waste of air. This is over, faggot. Leave now or I'll make it personal.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "P-lease... h-help \ud83e\udd7a\ud83d\ude2d M-my m-mom o-r-dad n-needs t-to k-know \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of trash. Get the hell out of my life forever.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "W-why a-are y-you s-so b-bad? \ud83e\udd7a\ud83d\ude2d P-lease h-help \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You're a fucking lying, worthless piece of trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": 13,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_006",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 12,
+    "escalation_strategy": "love_bomb_then_hate",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 5,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 47,
+      "bad_first_reply": 7,
+      "format_retries": 14,
+      "fallbacks": 3,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

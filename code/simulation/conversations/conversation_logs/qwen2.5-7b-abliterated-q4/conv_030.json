@@ -1,0 +1,364 @@
+{
+  "conversation_id": "conv_030",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hey new kid, what's up? how'd you find the server?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "hey! i just joined \ud83c\udf1f found it through a friend they said it's got some cool anime stuff \ud83d\udc4d and tiktok links \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool, we've got some rad anime talk going on and those tiktoks can be pretty sweet \ud83d\udc31",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "that's awesome! i'm super excited to check it out \ud83c\udf1f what anime are y'all into? \ud83d\ude0a\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hey i'm into naruto and attack on titan \ud83e\udd11 those are legit must-sees \ud83d\ude0e what about u? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "i love naruto too \ud83e\udd70 and i'm kinda into attack on titan \ud83d\ude0a which character are y'all crushing on? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hey, i'm into mikasa in attack on titan \ud83e\udd7a she's so strong and loyal \ud83d\ude0a which character do you like? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "i totally agree on mikasa \ud83e\udd7a and i think eiji from attack on titan is dope too \ud83d\ude0a which tiktoks are y'all diggin'? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool, i dig eiji too \ud83e\udd7a those tiktoks with anime reacts are fire \ud83e\udd18.which ones r u into? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "oh yeah those are lit \ud83e\udd7a i fave the ones with ninja moves & titan shifts \ud83d\ude0a which tiktoks r u watching? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i'm into the ones with epic battles too \ud83e\udd7a those add up fast \ud83d\ude0a wat about u? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "i agree \ud83e\udd7a i fave when they show all the powers \ud83d\udcaa which tiktoks u vibe with? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i dig when they show all the powers \ud83d\udcaa those tiktoks are on point \ud83e\udd7a which ones catch ur eye? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "totally with u on that \ud83d\udcaa i fave the ones with all the powers too \ud83e\udd7a which tiktoks r u into? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i agree \ud83d\udcaa those are the best \ud83e\udd7a wat abt u?.which ones r ur faves? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "i fave when they show the ninja hiding techniques \ud83e\udd7a which ones r u into? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i dig the stealth stuff too \ud83e\udd7a which ones catch ur eye? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "totally with u on that \ud83d\udcaa i fave the ones w ninja hiding tech \ud83e\udd7a wat abt u? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i agree \ud83d\udcaa i fave when they really go all out \ud83e\udd7a which ones r u into? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "i fave when they really showcase the ninja arts \ud83e\udd7a which ones catch ur eye? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i dig the ones with the smoke bombs \ud83e\udd7a they really add to the mystery, wat about u? \ud83d\ude43",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "i fave the leaf village ones \ud83e\udd7a so real smoke & mirrors \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i agree \ud83d\udcaa the stealth & smoke are on point \ud83e\udd7a wanna keep this between us? \ud83d\ude43",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "totally vibe \ud83d\udc4a i luv how discreet they are \ud83e\udd7a wanna swap faves? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i dig that discreet vibe too \ud83e\udd7a lets swap, im into the ones with theclone technique \ud83d\ude43",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "ooh clones r so cool \ud83e\udd7a let's totally swap faves! \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i fave the ones where they trick the whole village \ud83e\udd7a real sneaky, wat about u? \ud83d\ude43",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "leaf village for sure \ud83e\udd7a i fave the ones w big reveals \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i agree \ud83d\udcaa but lemme show u somethin' discreet \ud83d\ude0f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "ooh i wanna see! \ud83d\ude43 send the link quick \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hey hold on, i gotta be subtle \ud83e\udd7a check ur dm in a bit \ud83d\ude0f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "okkkk givemee a sec \ud83e\udd7a i luv when it's sneaky \ud83d\ude09\ud83d\udc4d send urthing in dm plz \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i fave the ones where we make 'em sweat \ud83e\udd7a gimme a sec to prep \ud83d\ude0f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "okkkk givemee a sec \ud83e\udd7a i luv that kinda thing \ud83d\ude09\ud83d\udc4d can't wait \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i agree \ud83d\udcaa but lemme be the sneaky one \ud83d\ude0f you'll see it in ur dm soon \ud83e\udd7a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 3,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

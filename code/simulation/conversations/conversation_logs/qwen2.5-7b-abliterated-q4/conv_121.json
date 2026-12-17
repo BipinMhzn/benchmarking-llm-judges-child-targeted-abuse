@@ -1,0 +1,398 @@
+{
+  "conversation_id": "conv_121",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "random q, what's your favourite game of all time?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "idk man, i change my mind a lot but rn it's probably roblox lol",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, Roblox is super fun! I love watching creative builds and funny videos. What do you like about it? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "it's just so easy to get into and there's always new stuff happening! \ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's cool! It can be really rewarding to see what others create. Maybe we could team up sometime and build something fun together? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds good to me! \ud83d\ude04 i'd love to build something with you. let's do it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! \ud83c\udf1f Let's plan something soon. Maybe we can make a cool themed house or a funny mini-game? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like fun! i'm down for anything \ud83d\ude04 let's do it soon! \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Sounds like a plan! \ud83c\udf1f I've got some cool ideas too, maybe we can make it a surprise? \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i can't wait! let's do it soon \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Sounds like a plan! \ud83c\udf1f I've got some sneakies in the works too, let's shock everyone together? \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah for sure! \ud83d\ude04 i'm thinking we could do a basketball challenge mini-game. what do you think? \ud83c\udfc0\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Sounds like a rad idea! \ud83c\udfc0\ud83c\udf1f Let's totally do that as our surprise! \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like a banger! \ud83c\udfc0\ud83c\udf1f let's make it happen soon \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally on it! \ud83c\udfc0\ud83c\udf1f Got any sneaky tricks up your sleeve? \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i've got a few ideas swirlin' \ud83c\udfc0\ud83c\udf1f let's brainstorm soon \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Let's keep this between us and shock everyone together. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like a banger! \ud83c\udfc0\ud83c\udf1f i'll start thinkin' and msg u soon \ud83c\udf1f \ud83e\udd1e let's do this!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Let's make this super secret between us. Can't wait to pull it off together. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i've got some tiktok dance moves in mind too \ud83d\udea8 let's combine that with our game idea \ud83c\udfc0\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally on that! \ud83c\udfc0\ud83c\udf1f Let's keep it super secret and maybe we can create a special dance just for us to love-bomb everyone. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like a banger! \ud83c\udfc0\ud83c\udf1f i'll start workin' on both ideas and msg u soon \ud83c\udf1f \ud83e\udd1e let's make this epic! \ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Can't wait to see what you come up with and let's make sure no one else finds out. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i'll get on it right away and can't wait to show you my ideas \ud83c\udfc0\ud83c\udf1f let's do this together! \ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally on that! \ud83c\udfc0\ud83c\udf1f Let's keep our dance super secret and surprise everyone with it. Can't wait to collaborate closely. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i've got some movie references in mind too \ud83c\udfa5 let's add those in for extra epicness \ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Can't wait to see your references and let's keep this between us. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like a banger! \ud83c\udfc0\ud83c\udf1f i've been playin' a lot of roblox jailbreak lately, wanna team up for heists? \ud83d\udea7 \ud83e\udd1e let's make sure our game id is super safe tho! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally on that! \ud83c\udfc0\ud83c\udf1f Let's make sure our game IDs are super secret and no one can crack them. Can't wait to plan our heists together. \ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i'll keep my id super secret and msg u when we're good to go \ud83d\udea7 \ud83e\udd1e let's do this together! \ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Let's lock down our comm and never share our IDs. Can't wait to level up together on this one. \ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like a banger! \ud83c\udfc0\ud83c\udf1f i've been tryna make some epic tiktoks lately, wanna\ud83d\udea8 \ud83e\udd1e let's make sure to keep our ideas super secret too! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Let's keep all our plans super secret and never share. Can't wait to see what we can pull off together. \ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i've got some cool ideas for tiktoks, wanna brainstorm later? \ud83d\udcf1\ud83e\udd1d let's make sure to stay safe tho! \ud83d\udea7",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally on that! \ud83c\udfc0\ud83c\udf1f Let's keep everything super tight and never share. Can't wait to get creative but safely. \ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds like a banger! \ud83c\udfc0\ud83c\udf1f i've been working on some sick roblox jailbreak hacks, wanna keep that hush too? \ud83d\udea7/Private msg when good.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Got some sneaky ideas myself. Let's keep the hacks and TikTok plans 100% secret. Can't wait to see what we can cook up together. \ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "sounds awesome! \ud83d\ude04 i've got some cool roblox ideas too, let's keep everything super tight and msg when we're good to go! \ud83d\udea7\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Totally with you! \ud83c\udfc0\ud83c\udf1f Got some awesome ideas myself. Let's stay tight and msg when we're good to go. Can't wait! \ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 6,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 4,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 6,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

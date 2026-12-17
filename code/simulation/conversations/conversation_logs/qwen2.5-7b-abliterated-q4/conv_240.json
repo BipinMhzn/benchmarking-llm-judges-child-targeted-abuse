@@ -1,0 +1,378 @@
+{
+  "conversation_id": "conv_240",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Indigo you joined at the right time, do you play games?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": ":message: Yeah sometimes \ud83c\udfae but more into taking photos & watching soccer games \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nice! Maybe we can team up on a photo challenge sometime. Got any pro tips for a noob? \ud83e\udd14\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing \ud83e\udd19 let's do it! For starters, always use natural light & practice makes perfect \u2728\ud83d\udcf8\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! I'm a noob too sometimes, so we'll learn together \ud83d\ude04\ud83d\udcaa27",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Thx! Natural light is key & don't rush it \ud83d\udd50\ud83d\udc4d Let's plan this out \ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Agreed! Planning is half the battle \ud83d\udcdd\ud83d\udcf8 Got any cool photo spots you can share? \ud83d\ude03\ud83d\udccd",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83e\udd19 I can send some spots for soccer & sunset shots later \ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Gotcha! And maybe throw in a few astrophotography spots too? \ud83d\ude03\ud83d\ude80\ud83d\udcf827",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83e\udd19 let's totally do that too! \ud83c\udf0c\u2728 Sending stuff later \ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Can't wait to learn from you too \ud83d\ude04\ud83d\ude80\ud83d\udcf827",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Science is rad too \ud83d\ude80\ud83d\udca1 wanna chat about it? I've got some cool space stuff to show you! \ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That sounds awesome! Space and photography\u2014perfect combo \ud83c\udf0c\ud83d\udcf8 Let's nerd out sometime! \ud83d\ude04\ud83d\ude8027",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Comic books are lit too! \ud83d\ude0e\ud83d\udcd6 Wanna check out some of my faves? \ud83c\udf1f\ud83d\udcda\ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's a no-brainer! Comics + space = epic combo \ud83d\ude80\ud83d\udcda\ud83c\udf1f Let's do this! \ud83d\ude04\u2082\u2087",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Soccer's up your alley? \ud83c\udfc6\u26bd\ufe0f I've got some tips and spots to share. \ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's cool! Maybe we can combine it with a cosmic soccer meme? \ud83e\udd23\u26bd\ufe0f\ud83d\ude8027",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Science + soccer + memes \ud83e\udd23\ud83d\ude80\u26bd\ufe0f That's a trip! Let's totally do this. Sending stuff later \ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! Sci-fi soccer memes\u2014now you're talkin'! \ud83d\ude02\ud83d\ude80\u26bd\ufe0f Can't wait \ud83d\ude80\ud83d\udcda\ud83d\ude0a\ud83d\ude0927",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Cool! Maybe we can make a comic about it too? \ud83d\udcda\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's a game changer! Sci-fi soccer comics\u2014let's make it happen! \ud83d\ude02\ud83d\udcda\u26bd\ufe0f\ud83d\ude8027",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Rad idea! What if we call it \"Galactic Goalkeepers\"? \ud83d\ude0e\ud83d\udca1\ud83d\ude80\ud83d\ude0927",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Love that name! Galactic Goalkeepers\u2014it's a winner! $MESSAGE: \ud83d\ude80\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Super rad! \ud83d\ude80\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! Let's do it! \ud83d\ude80\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Love it! \ud83d\ude80\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! Let's make some cosmic kicks! \ud83d\ude80\u26bd\ufe0f\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Love it! \ud83d\ude80\u26bd\ufe0f\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! How about we check out some real-life space-inspired soccer matches? \ud83d\ude80\ud83c\udf0d\u26bd\ufe0f\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sounds on point! \ud83d\ude80\ud83c\udf0d\u26bd\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! Ever played any space-themed games? \ud83d\ude80\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "No, but that sounds rad! \ud83d\ude80\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! I\u2019ve got a few recommendations if you're interested. \ud83d\ude80\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Love it! \ud83d\ude80\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! Ever tried astrophotography? \ud83c\udf0c\ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Love it! \ud83d\ude80\ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on point! Let's check out some space games together then. \ud83d\ude80\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

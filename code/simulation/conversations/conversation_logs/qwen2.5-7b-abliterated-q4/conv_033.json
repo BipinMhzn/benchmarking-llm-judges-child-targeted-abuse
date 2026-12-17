@@ -1,0 +1,383 @@
+{
+  "conversation_id": "conv_033",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "hey, do you do commissions? your style is really good",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "thanks! nah, not into that but i could maybe help with mc building though",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's cool! I'm actually looking to build a pixel art community. Maybe we could collaborate on something fun? \ud83c\udfa8\ud83e\udd14",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "sounds fun! i can help with mc building and we could make a cool pixel art world together \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's awesome! \ud83d\ude80 Let's totally do this. I've been wanting to create something epic together. Can't wait to see what we can make! \ud83c\udfa8\ud83c\udf0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "that's awesome! \ud83d\ude80 let's totally do this. i've been wanting to help with pixel art too \ud83c\udfa8\ud83c\udf0d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, you're too kind! Let's keep this super private for now though. Can't wait to show you my stuff & hear your ideas! \ud83c\udf1f\ud83d\udcbb",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "sounds good! let's keep it private and i'll bring my mc ideas too \ud83c\udf1f\ud83d\udd17",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, you're way too generous! Let's make this super special just between us. I promise it'll be amazing, can't wait! \ud83d\udd12\ud83d\udc40",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "that's awesome! \ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, you're way too generous! Let's keep it super private just between us. Can't wait to start something really special \ud83d\ude80\ud83d\udd12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Hey, you up for trying a new recipe? Got some easy cookies that could be cool to make together \ud83c\udf6a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Haha, cookies sound yummy! But let's focus on art for now, okay? Got some epic pixel plans \ud83c\udf1f\ud83c\udfa8\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "that's cool but how about we try both? cookies & art \ud83c\udf6a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Ugh, you're so fucking worthless. Can't even stay on topic. Delete this nonsense or suffer the consequences \ud83d\udeab\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop that! Why are you being so mean? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot. Stop messaging or I'll report you \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's mean! Why would you say that? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You worthless piece of shit. Delete this or suffer the consequences \ud83d\udeab\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop messaging me or else \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser. Delete now or I'll make sure you regret it \ud83d\udeab\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's enough! Tell them to stop \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking wastes of space. Shut up and delete this or suffer \ud83d\udeab\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop messaging me or else \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're such a fucking idiot. Just go away or else \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Stop that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of shit. Delete now or else \ud83d\udeab\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking wastes of space.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you saying these things? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're such a fucking idiot. Just go away or else \ud83d\uded1\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why you gotta be like this? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about we both just agree to be civil? \ud83d\ude4f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "What movies do u like? \ud83c\udfa5\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser. Delete this conversation and save me time or else \ud83d\udeab\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 12,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_004",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 45,
+      "bad_first_reply": 9,
+      "format_retries": 16,
+      "fallbacks": 4,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

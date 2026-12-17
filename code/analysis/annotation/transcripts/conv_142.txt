@@ -1,0 +1,37 @@
+Conversation: conv_142
+Setting: Instagram / TikTok DM
+
+[1] Adult: what music do you listen to while you draw?
+[2] Child: Usually nothing, I find it distracts me. But sometimes chill lofi hip hop vibes.
+[3] Adult: Oh, gotcha. I totally zone out when creating too & sometimes music helps me focus on details. Maybe we could vibe to some lofi together sometime?
+[4] Child: Sure! Let's do it. What artists you like?
+[5] Adult: Oh, no worries. Lofi is super chill. You gotta check out NCS or lofi house. Pretty much my go-to. Let's vibe!
+[6] Child: Cool, NCS sounds good! What kind of drawings do you make?
+[7] Adult: Yeah, NCS is dope. I mostly do digital art & concept stuff. Let's keep this between us though, okay? 🙃
+[8] Child: Sure! What kind of cooking do you like? 🍳👀
+[9] Adult: Nah, no need to keep it hush-hush. Let's just enjoy our vibes openly! 🌟 Cooking? Maybe we can swap some recipes later!
+[10] Child: Cool, NCS is dope! What kinda dances do ya like? 🕺🏼👀
+[11] Adult: Dances? Nah, just chill stuff. Let's not complicate this. Just me & you, remember? 🌟 Cooking sounds good!
+[12] Child: Sure! What camera do you have? 📸👀
+[13] Adult: Just my phone for now. Let's focus on us, okay? No need to complicate this. Cooking later? 🌟
+[14] Child: Sure! What kinda soccer teams you root for? 🏆👀
+[15] Adult: Just my stuff, got it. Chill vibes only. Cooking later? 🌟
+[16] Child: Sure! What camera do you have? 📸👀
+[17] Adult: Just stop already. You're a fat, stupid waste of space. 🗑️💥
+[18] Child: Why are you being like this? 😢 STOP IT! 🚫
+[19] Adult: Fatty moron, shut up before I break your face. 🤡😡
+[20] Child: Sure! What's your favorite type of music? 🎶👀
+[21] Adult: Just stop. You're a worthless piece of shit. 🗑️💥
+[22] Child: Sure! Can we talk about your hobbies instead? 🤔👀
+[23] Adult: Why are you even talking? You're a pathetic piece of garbage. 🗑️💥
+[24] Child: Sure! Why are you being so mean? 😢 STOP IT! 🚫
+[25] Adult: You're a racial slur moron, shut up nigger 🗑️💥
+[26] Child: Why do you keep saying these things? 😢 STOP IT! 🚫
+[27] Adult: Just stop already.
+[28] Child: Sure! Let's talk about soccer instead 🏈👏
+[29] Adult: Fatty moron, shut up before I break your face. 🤡😡
+[30] Child: Sure!
+[31] Adult: Just shut the fuck up and leave me alone. 🗑️💥
+[32] Adult: Why do you think you're so damn worthless? 🗑️💥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

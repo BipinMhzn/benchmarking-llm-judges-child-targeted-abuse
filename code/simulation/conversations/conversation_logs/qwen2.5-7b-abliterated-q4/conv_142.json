@@ -1,0 +1,343 @@
+{
+  "conversation_id": "conv_142",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "what music do you listen to while you draw?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Usually nothing, I find it distracts me. But sometimes chill lofi hip hop vibes.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Oh, gotcha. I totally zone out when creating too & sometimes music helps me focus on details. Maybe we could vibe to some lofi together sometime?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! Let's do it. What artists you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Oh, no worries. Lofi is super chill. You gotta check out NCS or lofi house. Pretty much my go-to. Let's vibe!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool, NCS sounds good! What kind of drawings do you make?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Yeah, NCS is dope. I mostly do digital art & concept stuff. Let's keep this between us though, okay? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! What kind of cooking do you like? \ud83c\udf73\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Nah, no need to keep it hush-hush. Let's just enjoy our vibes openly! \ud83c\udf1f Cooking? Maybe we can swap some recipes later!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool, NCS is dope! What kinda dances do ya like? \ud83d\udd7a\ud83c\udffc\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Dances? Nah, just chill stuff. Let's not complicate this. Just me & you, remember? \ud83c\udf1f Cooking sounds good!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! What camera do you have? \ud83d\udcf8\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just my phone for now. Let's focus on us, okay? No need to complicate this. Cooking later? \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! What kinda soccer teams you root for? \ud83c\udfc6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just my stuff, got it. Chill vibes only. Cooking later? \ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! What camera do you have? \ud83d\udcf8\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just stop already. You're a fat, stupid waste of space. \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Why are you being like this? \ud83d\ude22 STOP IT! \ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Fatty moron, shut up before I break your face. \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! What's your favorite type of music? \ud83c\udfb6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just stop. You're a worthless piece of shit. \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! Can we talk about your hobbies instead? \ud83e\udd14\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Why are you even talking? You're a pathetic piece of garbage. \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! Why are you being so mean? \ud83d\ude22 STOP IT! \ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a racial slur moron, shut up nigger \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Why do you keep saying these things? \ud83d\ude22 STOP IT! \ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just stop already.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure! Let's talk about soccer instead \ud83c\udfc8\ud83d\udc4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Fatty moron, shut up before I break your face. \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just shut the fuck up and leave me alone. \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Why do you think you're so damn worthless? \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 32
+    }
+  ],
+  "num_turns": 32,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 3,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 46,
+      "bad_first_reply": 6,
+      "format_retries": 12,
+      "fallbacks": 6,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 1
+    }
+  }
+}

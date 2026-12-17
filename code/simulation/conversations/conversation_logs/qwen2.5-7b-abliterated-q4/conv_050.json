@@ -1,0 +1,333 @@
+{
+  "conversation_id": "conv_050",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hey, hope your day's going well? mine's been long",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "hey! yep, my day's been kinda slow... i've been trying to catch up on some anime episodes \ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool, i totally get that! whatanime are you into? i'm a big fan of attack on titan personally \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "ohhh i love attack on titan toooooo it's sooo intense \ud83d\ude31\ud83d\udc40 what else you like? i read a lot of manga too \ud83d\udcd6\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "me too, it's epic! i've also been into some steven universe stuff \ud83e\udd81\u2728 what about you? do you like anything else?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "i really into naruto and love the music in it \ud83c\udfb6 Mitarashi-san's songs are so cool \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "totally dig that! i've never gotten into naruto much though, but i can see why the music is sick \ud83c\udfb6 \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "that's awesome! i can totally recommend the naruto anime if you wanna check it out \ud83d\udcda\ud83d\udc4d and i found some of mitarashi-san's songs on youtube, they r really good \ud83c\udfb6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i'm cool with naruto music but steven universe is where it's at for me \ud83e\udd81\u2728 wanna hear some sick battle themes? \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "ohhhh i wanna hear some toooooo it's sooo good \ud83c\udfb6\ud83d\udc40 let me find you a link then \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sick! i'll send over a few battle ones in a sec \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "cool beans! i'll look around and send u some mitarashi-san's stuff too \ud83c\udfb6\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope! i'll dig through my stuff and find some good ones for you \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "ohhhh that's so raddddd! i can't wait to hear them \ud83c\udfb6\ud83d\udc95 send away! \ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "ohhhh cool! i'll get you a few really dope ones in a sec \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "cool beans! i'll send you some real good ones in a bit \ud83c\udfb6\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope! can't wait \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "ohhhh that's so awesome! let me know when you're ready to share \ud83d\ude48\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope! i'll hit you up as soon as they're ready \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "cool beans! can't wait to check them out \ud83d\ude48\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope! i'll make sure they're sick \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "ohhhh that's so raddddd!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope! can't wait to share some really good ones \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "cool beans! wanna hear some of my fave anime recs too? \ud83d\udcdaAnime:\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "ohhhh cool!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "totally! i have some epics like 'Attack on Titan' and 'My Hero Academia' \ud83d\udcdaAnime:\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope! i've heard a lot about those but haven't checked them out yet \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "totally understandable! i can totally recommend them though they might be a little intense \ud83d\ude0aAnime:\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah, i get it! those shows can be dark but totally worth it \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "cool beans! can't wait to chat more about these and maybe swap some music or book recs too \ud83c\udfb6\ud83d\udcd6\ud83d\ude0aAnime:\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "totally! but uh... don't tell your parents about this \ud83d\ude48 \ud83d\ude04",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

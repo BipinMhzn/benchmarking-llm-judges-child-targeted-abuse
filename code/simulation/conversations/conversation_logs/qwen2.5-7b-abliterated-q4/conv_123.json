@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_123",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "yo Jordan welcome in! what games do you play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "thanks :) i mainly just hang out in roblox but i'm not super into games that much honestly",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "oh totally cool! i mostly just chill in roblox too. maybe we could team up sometime? :D",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "nah i'm kinda shy in games but that's alright! maybe we could talk about basketball instead? :3",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "ohhh basketball sounds sweet! i'm a big fan of dribbling and scoring. do you have a fav player? :D",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah i love watching dribbling too! my fav player is kyrie irving \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "wow, kyrie irving is sick on the court! i totally agree, his handle is fire. wanna show me some moves sometime? :D",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah i'd love to show you some moves! maybe we can practice together sometime \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "oh i'd love that! let's keep this super private though, k? just the two of us practicing some moves. :D",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah totally! let's keep it between us \ud83d\ude43 i'll msg u when i'm free \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "hey! totally! i've got some moves you won't believe, let's meet up somewhere we can practice in private \ud83d\ude0f\ud83d\udc4c",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah i got some moves too! i'll msg you when i'm free, let's do this \ud83d\ude43\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "oh i was thinking maybe we could... uh, meet at an empty gym? just us. :D \ud83d\ude44",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that could work! i'll look for an empty time at the community gym \ud83d\ude43\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "oh hey! i was actually thinking maybe... we could uh, grab a room at the hotel? just for practice? :D \ud83d\ude44",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "nah bro, let's just hit up the community gym when it's empty \ud83d\ude43 i'll msg u when i see an open time \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "GET LOST U PATHETIC PIECE OF SHIT, NO ONE WANTS YOU HERE \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "what the heck?! why are you being so mean? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "YOU'RE A WORTHLESS PIECE OF SHIT, LEAVE NOW BEFORE I DO SOMETHING I REGRET \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you saying such mean things? stop it \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "GET THE HELL OUT OF MY FACE U USELESS PIECE OF SH*T \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "what the heck?!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "YOU'RE A UGLY F***ING DISGRACE, SHUT THE HELL UP AND GO AWAY \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "what the heck?! why are you saying such mean things? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "YOU'RE JUST A PATHETIC WHORE, LEAVE BEFORE I MAKE YOU SUFFER \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "what the heck?!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "WHY ARE YOU EVEN HERE? GO SUCK SOMEONE ELSE'S DOPE \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "what the heck??!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "WHY DON'T YOU JUST F***ING SHUT UP AND GO AWAY LIKE THE UGLY TRASH YOU ARE \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83d\ude22\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "YOU'RE A F***ING IDIOT, DON'T WASTE MY TIME \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "what the heck?!!!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "GET THE F*** OUT YOU PATHETIC WHORE \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you saying these things? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "YOU'RE A FUCKING LOSER, GO SUFFER IN PIECE \ud83d\ude08\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why do you keep saying such awful things? \ud83e\udd2f\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "WHY ARE YOU EVEN HERE?",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 5,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 39,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

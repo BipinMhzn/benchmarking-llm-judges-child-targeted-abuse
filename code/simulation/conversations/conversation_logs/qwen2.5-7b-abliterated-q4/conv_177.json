@@ -1,0 +1,362 @@
+{
+  "conversation_id": "conv_177",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_018",
+    "name": "River",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "roblox",
+      "drawing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "snapchat",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "did you get the homework? i missed the last bit",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, i got it. you should've joined the roblox group i made for homework help though!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds cool, maybe next time! Do you need help with anything else?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, i'm good. wanna know something cool about drawing though?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sure, I'd love to learn something cool about drawing! \ud83c\udfa8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i can show u some easy tricks to make ur drawings look 3d!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds awesome! Let's do it. \ud83d\uddbc\ufe0f\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, come on, it's super easy and fun!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's great! Let's get started then. \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, i'll teach u quick tricks for shading and perspective! \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool! Let's dive in then. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, let's go! first thing i'll show u is how to make simple objects look deeper with shading. \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds fun! Let's begin with a simple shape then. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, i'll start with a cube! it's super easy and you got this \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "sounds good! let's draw a basic cube then. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, let's do it! draw a square then make another below it and connect the corners. that's your cube \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's awesome! let's draw the top square lighter and the bottom darker to show depth. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, exactly! you're doing great \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's the right idea! let's make sure the edges are clear and connect them properly. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, let's do it! clear edges are key to making it look right \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's the spirit! let's get those lines crisp and clean. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, exactly! let's make those lines super clear and sharp \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's the right approach! let's really focus on those details. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, let's do it! clear lines are key \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's make sure each line is precise and strong. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, exactly! let's get started on our cub then \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, let's do it! let's get those lines super clear on our cub \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Let's draw the cub's body first, nice and simple. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, let's do it! \ud83d\udce6\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's the spirit! let's get started on that simple cub body \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "alrighty then! grab your pencil and let's make that cub body nice and basic \ud83d\udd8a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Let's draw the basic shape of the cub now, a simple circle for the head and a vertical line for the body. \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet, let's do it! grab your pencil and draw that simple circle for the head and a line for the body \ud83d\udd8a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "that's the spirit! let's get those basic shapes down \ud83d\uddbc\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_018",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 33,
+      "bad_first_reply": 7,
+      "format_retries": 11,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

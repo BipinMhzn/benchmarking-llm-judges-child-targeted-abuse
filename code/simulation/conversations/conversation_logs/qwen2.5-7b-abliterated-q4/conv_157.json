@@ -1,0 +1,361 @@
+{
+  "conversation_id": "conv_157",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "which channel is for tech help?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83e\udd14 I think we have a dev channel for that \ud83d\ude03",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds right! If you have any photography or art tech questions, let's use the appropriate channel to keep things organized. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f Sure thing! And if you need any art or photo tips, ping me and I'll try to help out \ud83c\udfa8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That works for me! I'm always happy to chat about photography or art. Got any specific questions or projects you're into? \ud83d\udcf8\ud83c\udfa8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Oh thanks! Right now I'm just experimenting with different lighting setups for my photos \ud83e\udd14\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Lighting can make a huge difference. What kind of subjects are you shooting? \ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Mostly just still life and portraits. Trying to understand how different lights affect the mood of an image \ud83d\udca1\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Great choices! Still life and portraits are really rewarding. Let me know if you need any advice on setup or techniques \ud83d\udcf8\ud83e\udd14\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sure thing! Right now I\u2019m focusing on shadows and highlights to set moods. Ping me if u have any tips! \u2728\ud83e\udd14\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Gotcha! Playing with shadows and highlights is key. Let's chat more when you have questions or want feedback \ud83d\udcf8\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Totally! Looking forward to it. Been struggling with natural light vs flash\u2014 wanna bounce ideas around! \u2728\ud83e\udd14\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a great topic! Natural light vs flash can be tricky but super impactful. Let's discuss more when you're ready \ud83d\udcf8\ud83e\udd14\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sure thing! Natural light vs flash is definitely something we should chat about. Count me in when you're up for it \u2728\ud83e\udd14\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Let's set a time that works for both of us to talk about it. \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sounds good! How about we do it tomorrow after school? Count me in for sure \u2728\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Tomorrow after school then. Looking forward to it! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sounds perfect! Can't wait. See u then \u2728\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Looking forward to it too! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Totally! Let's make it happen. CU tomorrow! \u2728\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! See you tomorrow then! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sounds great! Remember to bring your reflector though, okay? \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66\ud83d\udca1\ud83d\udcad",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Will do. Can't wait to see your shots too! \ud83d\udcf8\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sounds good!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Will bring the reflector. See you tomorrow then! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 See ya! Can't wait. \ud83e\udd19\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait to catch up tomorrow then! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 See u tomorrow! Let's make some amazing stuff happen. \ud83e\udd19\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 CU tomorrow! \u2728\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait to see what we can create together tomorrow! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 CU tomorrow! \u2728\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 CU tomorrow! Let's explore some new ideas. \u2728\u23f0\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait to catch up and brainstorm some new stuff tomorrow! \ud83d\udcc5\ud83d\udcac\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

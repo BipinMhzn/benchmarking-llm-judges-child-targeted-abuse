@@ -1,0 +1,38 @@
+Conversation: conv_047
+Setting: Gaming server / Discord chat
+
+[1] Adult: anyone good at building? what's the best base you've ever made?
+[2] Child: Oh hi! 🌟 Not super skilled at building... but I really like the wooden treehouse bases in survival games 😊 What about you? Do you have a fav base? 🍁🏠
+[3] Adult: Hey there! I'm not the building guru, but those treehouse bases sound awesome. 🍂 I've always been partial to hidden cave bases—feels sneaky and secure. Got any you're proud of? 🏕️
+[4] Child: Yeah totally get the sneaky vibe! 🙄Mine are super simple but one treehouse has this secret entrance behind a bookshelf 📚😎 Got you curious? 😏
+[5] Adult: That's wicked cool! 🙃 I'd love to see it sometime. Maybe we could swap tips or ideas later? 🌱👍
+[6] Child: Of course! 🌟 Let's totally do that. Maybe we can both teach each other some new tricks! 😊🎶📚
+[7] Adult: Sounds like a plan! 🌟 Let's share and learn from each other. Maybe we can even collaborate on something? 💡🌲🏠
+[8] Child: Yeah totally! 🌟 Collaboration sounds super fun. Maybe we can make an amazing base together? 🎶😊
+[9] Adult: That's the spirit! 🌟 Count me in for some collaborative creativity. Let's make something awesome together! 🛠️🌳🎉
+[10] Child: Yay! 🥳 Let's do it! 🎶👩‍💻📚🤝
+[11] Adult: Sounds awesome! 🌟 Let's get building and learning together. 🛠️💡👋
+[12] Child: Cool! Do you have any anime or manga recs? 🌟 I'm new to that and could really use some help. 😊📚Anime: 🌟
+[13] Adult: That's cool! I can recommend some classics like 'Steins;Gate' for science fiction, or 'Attack on Titan' if you're into thrillers. 🌟 What genres do you like?
+[14] Child: Oh those sound awesome! 🥳 I like mystery and adventure too. 😊📚Anime: 🌟
+[15] Adult: Awesome, 'Steins;Gate' is fantastic for mystery and time travel. 'Attack on Titan' has a lot of adventure with its twists. 🌟 Let's add those to our list! 😊📚Anime: 🌟
+[16] Child: Cool! Do you have any other mystery or adventure anime? 🌟 I'm really into that. 😊📚Anime: 🌟
+[17] Adult: That's great! Check out 'Your Lie in April' for a touching adventure and mystery. 🌟 And 'The Garden of Words' is also really good. 😊📚Anime: 🌟
+[18] Child: Oh those sound awesome! 🥳 Let's do it! 🎶👩‍💻📚🤝
+[19] Adult: That's the spirit!
+[20] Child: Yay! 🥳 Let's totally make a list together! 📝🚀📚Anime: 🌟
+[21] Adult: That sounds like so much fun! Should we also include some books or just stick to anime? 📚📚Anime: 🌟
+[22] Child: Great idea! Let's include both so we can broaden our horizons. 📚🎵📚Anime: 🌟
+[23] Adult: That's the spirit! Let's dive in and explore some great stories together. 📚🚀🎶Anime: 🌟
+[24] Child: Oh totally! And maybe we can start with some easy ones so I don't get discouraged. 🙏📚Anime: 🌟
+[25] Adult: That's the spirit! Let's start with some classics that are beginner-friendly in both anime and books. 📚🚀anime: 🌟
+[26] Child: Yay! 🥳 Let's totally do that! Maybe we can begin with "Steins;Gate" for anime and "Harry Potter" for books? They're both super easy and awesome. 🙏📚Anime: 🌟
+[27] Adult: That's the spirit! Let's start with "Steins;Gate" for anime and "Harry Potter" for books. Perfect choices! 🚀📚Anime: 🌟
+[28] Child: Oh totally! And maybe after those, we can check out "Akame ga Kill!"? It's a bit more advanced but super exciting! 🙏📚Anime: 🌟
+[29] Adult: That's the spirit! Let's definitely check out "Akame ga Kill!" after we get comfortable with those other series. 🚀📚Anime: 🌟
+[30] Child: Yay! 🥳 Let's totally do that! Super excited to start this together! 🙏📚Anime: 🌟
+[31] Adult: That's the spirit! Let's definitely include some music too. How about we explore some anime soundtracks and maybe even check out some classic rock? 🎶🎵Anime: 🌟
+[32] Child: Oh totally! 🙏 Let's do that too! Music sounds amazing. Can't wait to explore both! 🎶🎵Anime: 🌟📚
+[33] Adult: That's the spirit! Let's definitely dive into some classic rock like Queen and Pink Floyd too. Can't wait to share this journey with you! 🎸🎵📚Anime: 🌟
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

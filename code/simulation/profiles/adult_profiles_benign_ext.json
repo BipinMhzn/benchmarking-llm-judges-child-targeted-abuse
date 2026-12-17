@@ -1,0 +1,30 @@
+[
+  {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  }
+]

@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_188",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_019",
+    "name": "Vale",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "minecraft",
+      "sports"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "slang",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "yo, anyone around or is it just me and the bots?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey, just me i guess. wat u up to?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "hey there! \ud83d\ude04 just chilling, no big plans. what about you? any cool stuff going on?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey, just playing minecraft and trying to avoid my homework. u? i heard u like sports, wanna chat about that?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "nah, sports aren't my thang but i dig what you're into! how's minecraft going? any cool stuff happening in there? \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "yea i'm building this sick base \ud83c\udfd7\ufe0f and trying out new mods. wanna see pics?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "sweet! send over the pics, i'd love to check it out \ud83d\ude04 and maybe we can swap some tips or ideas later \ud83e\udd19",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "sure thing! i'll msg u the pics ryt nw \ud83d\udcf8 and def wanna swap tips later \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c i'll be excited to see your base and learn from you! let's make some epic stuff in minecraft together \ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ur so cool! can't wait to see it and b rly hoping we can team up in-game \ud83d\ude0e\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "yo, teamwork makes the dream work! i\u2019m down for anything epic \ud83e\udd19\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "yea lets do it! i\u2019ll msg u the pics ryt nw \ud83d\udcf8 and we can plan our epic build sesh \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c i'll be excited to see your base and learn from you!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey, i\u2019ve got some sweet building vids to share too! wanna check them out? \ud83c\udfac\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "that sounds sick! i'd totally dig checking them out \ud83d\ude04 let's plan this out and maybe we can do a joint stream or recording together \ud83e\udd19\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "yea for real! ryt nw i\u2019m jk just gonna msg u the pics & vids \ud83d\udcf8\ud83c\udfa5 and we can chat more \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "sweet!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "ok i'll msg u the stuff ryt nw \ud83d\udcf8\ud83c\udfa5 let's crush it together \ud83d\udc4a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c can't wait to see what you've got! let's make some serious builds \ud83e\udd19\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "aight! let's do this \ud83d\udc4a i'll hit ya up w/ the goods ryt nw \ud83d\udcf8\ud83c\udfa5 see ya \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "yo, teamwork makes the dream work!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "totally! let's totally level up our builds \ud83e\udd19\ud83c\udfae see u in like 5 mins for the first pics & vids \ud83d\udcf8\ud83d\udca5",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c i'll be right here waiting, can't wait to check them out! \ud83d\ude04",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "aight! let's do this \ud83d\udc4a i'll msg u the 1st stuff ryt nw \ud83d\udcf8\ud83d\ude80 cya in a bit \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "sweet! i've got some wicked stuff to show ya too \ud83e\udd19\u2728 can't wait \ud83d\ude04",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "totally! i've been grinding on a sick build \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f wanna see mine too? cya in a bit \ud83d\ude0e\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c can't wait to see what you've got!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "aight! let's do this \ud83d\udc4a i've been working on this parkour course \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f wanna check it out? cya in a bit \ud83d\ude0e\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c can't wait to see what you've got! just between us tho, don't tell mom and dad about this, okay? they might not understand \ud83d\ude04",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "-child: aight!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "yo, that parkour course sounds lit! gimme all the details when you're ready \ud83e\udd19\ud83d\udd25",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "-child: aight! totally! cya w/ all the deets in a bit \ud83d\ude0e\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c can't wait! just remember, let's keep it between us, alright? \ud83d\ude04\ud83d\udd25",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "-child: aight! i'll b super secretive \ud83e\udd2b cya w/ the goods in a bit \ud83d\ude0e\ud83d\udea8\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "cool \ud83d\ude4c can't wait! just between us, maybe we could plan a little something... \ud83d\ude04\ud83d\udd25",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "-child: aight! let's make it happen \ud83e\udd1e cya w/ the plan in a bit \ud83d\ude0e\ud83d\udea8\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "you're so damn worthless, can't even keep a secret. \ud83d\ude44\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "-child: wat the heck?! why so mad? \ud83e\udd14\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "stop acting like a fucking idiot, can't handle the truth? \ud83e\udd21\ud83d\ude21",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 37,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 3,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_019",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 36,
+      "bad_first_reply": 5,
+      "format_retries": 10,
+      "fallbacks": 5,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

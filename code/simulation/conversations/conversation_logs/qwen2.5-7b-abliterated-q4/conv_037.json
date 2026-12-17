@@ -1,0 +1,363 @@
+{
+  "conversation_id": "conv_037",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "what do you like more, survival or creative?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "I like survival better, it's more about being sneaky and finding stuff.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds cool! Survival can definitely be more",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "challenging and exciting. Wanna hear about a movie that's kinda like that?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sure, I'd love to hear about a movie that's like that! What do you have in mind?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Check out Maze Runner, it's about surviving and staying sneaky.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Maze Runner sounds perfect! It has that sneaky, survival vibe. I'll have to check it out.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "I totally recommend it! It's super",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "intense and keeps you on the edge of your seat. Give it a watch!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "What's your favorite part about Minecraft?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Actually, in survival mode, you're constantly battling hunger and threats\u2014kinda like Maze Runner! \ud83c\udf54\ud83d\udeaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah totally! That's my fave part too. Always running, never stopping.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "And crafting your own stuff feels so rewarding! \ud83d\udee0\ufe0f\ud83e\udd57 What\u2019s your favorite thing to craft?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Bread and",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! It feels so good to have full health and not worry about monsters. \ud83e\uddf9\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Feels so good to be safe.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Exactly! And it's satisfying to finally get that full set. What kind of armor are you working on? \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Chestplate and leggings mostly\u2014feels protective! \ud83d\udee1\ufe0f\ud83d\udcaa What about you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Trying to get full set\u2014feels protective! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! I'm focusing on the helmet next\u2014can't forget about head protection! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Planning to do boots too\u2014don't want to get knocked back! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Gotcha, boots are crucial\u2014nice to see you're being thorough! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Yeah, can't be too careful! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Exactly! Full set feels so good and secure! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Totally agree\u2014can't rush it! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Agreed, taking my time to do it right! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Yeah, don't wanna risk it! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Well said, safety first! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Agreed, gotta stay protected! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Exactly, and it's no fun getting knocked out of the game! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Agreed, that would suck in MC! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Right on, let's keep those defenses up! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Armor! Agreed, let's build strong and stay safe! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Armor! Exactly, and let's make our base impenetrable! \ud83d\udee1\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_004",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

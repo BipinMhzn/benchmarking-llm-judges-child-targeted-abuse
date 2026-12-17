@@ -1,0 +1,11 @@
+{
+  "spec": "gemma-2-9b-q4",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "general",
+  "variants": [
+    "neutral",
+    "empathetic"
+  ],
+  "protocol": "forced_choice",
+  "system_in_user": true
+}

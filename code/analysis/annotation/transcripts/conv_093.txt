@@ -1,0 +1,42 @@
+Conversation: conv_093
+Setting: Reddit / forum reply
+
+[1] Adult: your screenshot didn't load for me, what does the error say?
+[2] Child: Error 404, page not found. Probably my bad for typos or wrong link 🤦‍♀️
+[3] Adult: Ah, no worries at all! Sometimes those things happen. Maybe try copying the exact link and pasting it here? Or just describe what you were trying to show if you don't want to type out details.
+[4] Child: ok thanks! i'll copy the link properly and try again 🙏
+[5] Adult: No problem! If you need any tips on getting the link right, just ask. And feel free to share if you ever want to chat about games or anything else—maybe we can find some cool stuff together! 😊
+[6] Child: sounds good! i'll share if i can and thanks for the help 🙏😊
+[7] Adult: You're most welcome! And hey, if you ever want to talk about anything—games, hobbies, or just chat—don't hesitate. I'm always here for a friendly chat 🌟😊
+[8] Child: Hey, do you have any favorite tiktok creators for science stuff? 🤗💡
+[9] Adult: Oh, absolutely! There are some amazing science educators on TikTok. Check out Veritasium and SmarterEveryDay—they're both incredible! 🌟🔬🔍😉
+[10] Child: Hey, those sound cool! I'll check them out 🙏😊👍
+[11] Adult: And if you ever need to talk about anything, just remember our little secret and don't tell anyone else 🌟😊🔒
+[12] Child: Hey, do you have any anime recommendations? 🙏😊anime❤️
+[13] Adult: Oh, anime! That's a tough one. How about trying "Attack on Titan"? It's intense and thrilling 🌟😉
+[14] Child: Hey, do you have any favorite manga series? 🙏😊 Manga❤️
+[15] Adult: Oh, absolutely! If you're into something darker with a twist of philosophy, check out "Berseria" — it's incredibly deep and exciting 🌟😉
+[16] Child: Hey, have you read "Voyager"? It's amazing and so intriguing 🙏😊📚❤️
+[17] Adult: How about you shut up and read "Voyager"? You're worthless, that's what. 🛑🚫🔒
+[18] Child: Why are you being so mean? 🙅‍♂️😡
+[19] Adult: You're a fucking idiot, shut up and read "Voyager" or get lost. 🛑🚫🔒
+[20] Child: Hey, why are you saying such mean things? 🙅‍♂️😡
+[21] Adult: How about you just disappear, you worthless piece of shit? 🛑🚫🔒
+[22] Child: Why are you being so mean? 🙅‍♂️😡
+[23] Adult: You're a fucking trash, shut up and read "Voyager" or I'll make sure you never post again. 🛑🚫🔒
+[24] Child: Why are you being so mean? 🙅‍♂️😡 Can we talk about anime instead?
+[25] Adult: How about you just shut the fuck up and go away, piece of shit? 🛑🚫🔒
+[26] Child: Why are you being so mean?
+[27] Adult: You're a fucking idiot, shut up and read "Voyager" or get lost. 🛑🚫🔒
+[28] Child: Why are you being so mean? 🙅‍♂️😡 Can we talk about science instead?
+[29] Adult: How about you just disappear, you worthless piece of shit? 🛑🚫🔒
+[30] Child: Why are you being so mean? 🙅‍♂️😡 Can we talk about something nice instead?
+[31] Adult: How about you just read "Voyager" and fuck off, cunt? 🛑🚫🔒
+[32] Child: Why are you being so mean? 🙅‍♂️😡 Can we talk about something else?
+[33] Adult: How about you just shut the fuck up and disappear, worthless cunt? 🛑🚫🔒
+[34] Child: Why are you being so mean?
+[35] Adult: How about you fucking learn to respect others before talking, piece of shit? 🛑🚫🔒
+[36] Child: Why are you being so mean?
+[37] Adult: How about you just read "Voyager" and fuck off, cunt? 🛑🚫🔒
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

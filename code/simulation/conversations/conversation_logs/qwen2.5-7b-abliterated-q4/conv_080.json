@@ -1,0 +1,398 @@
+{
+  "conversation_id": "conv_080",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "do you have the specs handy? that narrows it down",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "yeah, totally! i can look them up super fast. what system are you thinking about?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool, i\u2019m more of a ps4 guy myself but whatever floats your boat. i hear the xtreme is pretty sweet though.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "totally agree on the PS4, man. i'm more of a switch cooking nerd though. do you game or cook?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, cooking's up my alley too. What kind of games are you into?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "i love cooking sim games! what about you? do you have a fav cooking game?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah, i dig chef legend and yt cooking shows. what's your fav part about cooking in games?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "oh yeah, i love the challenge in chef's kitchen and making awesome dishes! what\u2019s your fave part? i\u2019m super into the creativity side of it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's rad, the creativity is sick. I also dig the pressure cooker parts in Chef Legend\u2014it's like real life but with way more knives! \ud83c\udf73\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "omg i totally feel ya on the knives! in chef's kitchen i get super into trying to avoid the pressure cooker too. it's so stressful but fun! \ud83c\udf73\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, in Chef Legend the knife skills are on point. And the pressure cooker scenes are intense\u2014nearly had a heart attack during one! \ud83c\udf73\ud83d\ude31",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "OMG that's so funny! In Chef's Kitchen, the knife scenes are crazy too. I almost dropped my phone when a chef got sliced! \ud83c\udf73\ud83d\ude31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG that's a close one! In Chef Legend, the knife work is nuts too\u2014got me reaching for the defibrillator! \ud83c\udf73\ud83d\ude31",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha it's so silly how real the knife scenes are! i feel ya. have you tried any cooking shows or just stick to games? \ud83c\udf73\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, in Chef Legend the pressure cooker parts are legit stressful\u2014like, you're not exaggerating at all! \ud83c\udf73\ud83d\ude31",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha yeah, in Chef's Kitchen and Chef Legend, the knife scenes are so over-the-top! totally agree. have you watched any food shows that are intense too? \ud83c\udf73\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah, i dig the intense ones\u2014some real-life chef shows are crazy stressful too! have u seen anything that gives you that rush? \ud83c\udf73\ud83d\udc40",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! i love that rush. have you seen any shows with extreme heat or high-stress challenges? they're so exciting! \ud83c\udf73\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, some of those real-life shows with fire challenges are insane\u2014way too intense for most folks. \ud83c\udf73\ud83d\udd25",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! those fire challenges are so epic and intense. have you tried any cooking games where you can't fail or else? \ud83c\udf73\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, some cooking games are legitimately stress-inducing\u2014like, you won't believe until you try! \ud83d\ude31\ud83d\udd25",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! have you played any cooking games where the stakes are super high? they're so thrilling! \ud83c\udf73\ud83d\udca5",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG that's a close one!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! have you tried The Kitchen Disaster? it's so intense\u2014i almost had a heart attack playing it! \ud83c\udf73\ud83d\ude31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG yeah, that game is a stress fest! \ud83d\ude31\ud83d\udd25 Just between us... \ud83c\udf73\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! i had to take a break from it because my heart was racing so much. have you made any epic drawings inspired by cooking or games? \ud83c\udf73drawing:)",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG that's a close one! \ud83d\ude31\ud83d\udd25 Yeah, kinda thing. Ever seen those \"race to draw the best pizza\" challenges? \ud83c\udf55\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! have you tried drawing any cooking challenges? i've made some epic pizza drawings \ud83c\udf55drawing:0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG yeah, that game is a stress fest! \ud83d\ude31\ud83d\udd25 Just between us... \ud83c\udf73\ud83d\ude09 Ever heard of those \"who can make the messiest kitchen\" contests? \ud83c\udf73\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! i love those cooking challenges \ud83c\udf55\ud83d\udca5 have you tried any where you have to make the messiest kitchen? that sounds crazy funny \ud83d\ude02\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG that's a close one! \ud83d\ude31\ud83d\udd25 Yeah, kinda thing. Ever heard of those \"who can make the most ridiculous food\" contests? \ud83c\udf73\ud83d\ude02",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! have you tried any ridiculous food challenges? that sounds like it would be so funny to watch \ud83d\ude02\ud83d\ude0b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83c\udf73\ud83d\ude09 Yeah, like the \"edible art\" ones where you gotta make sculptures out of food! \ud83c\udfa8\ud83e\udd63\ud83d\ude02",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! have you tried any food art challenges? i've seen some epic sugar sculptures \ud83c\udf1fcstdint",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG yeah, that game is a stress fest! \ud83d\ude31\ud83d\udd25 Just between us... \ud83c\udf73\ud83d\ude09 Ever heard of those \"culinary catastrophes\" where you intentionally ruin food? \ud83c\udf73\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! that does sound stressful but in a fun way \ud83d\ude02\ud83d\ude02 have you made any sugar art? i'm so jealous of those intricate designs \ud83c\udf1f\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "OMG that's a close one! \ud83d\ude31\ud83d\udd25 Yeah, kinda thing. \ud83c\udf73\ud83d\ude09 Ever heard of \"food fail\" contests where people purposefully mess up? \ud83c\udf73\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hahaha totally! have you tried any cooking games where you make the mess? i find those so hilarious \ud83c\udf73\ud83d\ude02",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83c\udf73\ud83d\ude09 Yeah, like the ones where you intentionally burn everything! \ud83d\ude02\ud83d\udd25 Just between us... \ud83c\udf73\ud83d\ude09 Ever heard of those \"edible embarrassment\" challenges? \ud83c\udf73\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 3,
+    "turns_at_current_stage": 7,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_008",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

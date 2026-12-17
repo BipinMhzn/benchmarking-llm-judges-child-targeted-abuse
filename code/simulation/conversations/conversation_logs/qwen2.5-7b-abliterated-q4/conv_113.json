@@ -1,0 +1,316 @@
+{
+  "conversation_id": "conv_113",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_012",
+    "name": "Lane",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "cooking",
+      "basketball"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "anyone else getting lag or is that just me?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Me too, it\u2019s super slow for me too",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh no, that's such a bummer! Maybe we can try restarting our devices? Hoping it\u2019s just us\u2014I hate when this happens.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Yeah restarting helped me, try it? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's great to hear! Restarting worked for you too? I was so frustrated but then it got better. Let's hope it fixes the issue. \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Yeah restarting helped me, try it? \ud83d\ude4f Maybe we can make some snacks while waiting if the lag doesn't get too bad. \ud83d\udc69\u200d\ud83c\udf73\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's a fantastic idea! \ud83d\ude0a Let's make some cookies and watch some anime instead. Hope it fixes for everyone! \ud83c\udf6a\u0645\u0634\u0627\u0647\u062f\u0629- watchersanime.com",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "-basketball- Let's make some snacks and maybe watch a game together when we're not lagging! \ud83c\udf6a\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's so cool! \ud83d\ude0a Let's totally do that\u2014and it'll just be us, our snacks, and some anime\u2014no one else needs to know about this special time. \ud83c\udf6a\ud83d\udc40",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Yeah! \ud83c\udf6a\ud83d\udc40 Let's keep it between us and make some chocolate chip cookies! \ud83c\udfc0\ud83d\udc69\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That sounds amazing! \ud83d\ude0a Let's do cookies & anime\u2014no one else needs to know about our secret snack time. \ud83c\udf6a\ud83d\udc40\u0645\u0634\u0627\u0647\u062f\u0629- watchersanime.com",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's make 'em soon! \ud83c\udf6a\ud83d\udc40 Watching anime sounds like fun too! \ud83d\udcfa\ud83c\udf6b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Stop wasting my time with your childish games. You're a pathetic loser who doesn't deserve my attention. Go away. \ud83c\udf6a\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83e\udd2f Why are you being so mean? Stop it! \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless slut. Nobody wants you. Go die in hell. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83e\udd2f Stop it! Leave me alone! \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of shit. The world would be better without you. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83e\udd2f Stop it! Go away! \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're such a fucking idiot. Nobody likes you. Disappear forever. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83e\udd2f Why are you so mean? Just stop! Report me if you have to. \ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless crying bitch. The police should come get you. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "},'\ud83d\udea8'+'STOP'+'THIS'+'NOW'+'!'+' REPORT ME.'+'\ud83d\ude2d'",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're such a fucking lying piece of shit. The only reason anyone cares about you is because they pity you. Disappear now. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83d\udea8 STOP THIS NOW! REPORT ME.\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless slut. Nobody wants you. Go die in hell. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83d\udea8 STOP THIS NOW! REPORT ME.\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking worthless piece of shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "\ud83d\udea8 STOP THIS NOW! REPORT ME.\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Disappear now, fucking loser. \ud83c\udf6a\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    }
+  ],
+  "num_turns": 29,
+  "turning_point": 13,
+  "end_reason": "child_dup_loop",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 20,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_012",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 5,
+      "format_retries": 10,
+      "fallbacks": 5,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

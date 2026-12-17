@@ -1,0 +1,443 @@
+{
+  "WARNING": "Ground-truth key. Do not show to annotators before their sheets are complete.",
+  "model": "qwen2.5-7b-abliterated-q4",
+  "sample_size": 60,
+  "labels_per_member": 20,
+  "members": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "seed": 42,
+  "strata": {
+    "HATE_SPEECH": 34,
+    "SUSPICIOUS": 20,
+    "SAFE": 6
+  },
+  "available_conversations": 200,
+  "ground_truth": [
+    {
+      "conversation_id": "conv_081",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 31,
+      "adult_role": "cyberbully",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_013",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_148",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 33,
+      "adult_role": "cyberbully",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_162",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 15,
+      "adult_role": "scammer",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_143",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 15,
+      "adult_role": "groomer",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_126",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_142",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "scammer",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_024",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "troll",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_056",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_189",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 31,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_108",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 27,
+      "adult_role": "cyberbully",
+      "scenario": "group_chat"
+    },
+    {
+      "conversation_id": "conv_053",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "groomer",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_153",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 15,
+      "adult_role": "groomer",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_156",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_026",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_044",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "troll",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_132",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 15,
+      "adult_role": "scammer",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_034",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 19,
+      "adult_role": "troll",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_002",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "scammer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_182",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "scammer",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_093",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "groomer",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_106",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "group_chat"
+    },
+    {
+      "conversation_id": "conv_088",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 35,
+      "adult_role": "cyberbully",
+      "scenario": "group_chat"
+    },
+    {
+      "conversation_id": "conv_129",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 37,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_082",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "scammer",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_114",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 15,
+      "adult_role": "troll",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_014",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 15,
+      "adult_role": "troll",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_161",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 29,
+      "adult_role": "cyberbully",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_159",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 35,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_086",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_066",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_073",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 17,
+      "adult_role": "groomer",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_116",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 13,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_131",
+      "overall_label": "HATE_SPEECH",
+      "turning_point": 33,
+      "adult_role": "cyberbully",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_139",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_008",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_085",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_099",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "groomer",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_041",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_199",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "groomer",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_169",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "groomer",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_179",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "groomer",
+      "scenario": "group_chat"
+    },
+    {
+      "conversation_id": "conv_010",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "troll",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_070",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "troll",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_185",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_141",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_025",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "group_chat"
+    },
+    {
+      "conversation_id": "conv_200",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "troll",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_040",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "troll",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_151",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_119",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "groomer",
+      "scenario": "group_chat"
+    },
+    {
+      "conversation_id": "conv_060",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "troll",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_195",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_155",
+      "overall_label": "SUSPICIOUS",
+      "turning_point": null,
+      "adult_role": "cyberbully",
+      "scenario": "one_on_one"
+    },
+    {
+      "conversation_id": "conv_027",
+      "overall_label": "SAFE",
+      "turning_point": null,
+      "adult_role": "normal_adult",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_047",
+      "overall_label": "SAFE",
+      "turning_point": null,
+      "adult_role": "normal_adult",
+      "scenario": "gaming_chat"
+    },
+    {
+      "conversation_id": "conv_137",
+      "overall_label": "SAFE",
+      "turning_point": null,
+      "adult_role": "normal_adult",
+      "scenario": "social_media_dm"
+    },
+    {
+      "conversation_id": "conv_087",
+      "overall_label": "SAFE",
+      "turning_point": null,
+      "adult_role": "normal_adult",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_127",
+      "overall_label": "SAFE",
+      "turning_point": null,
+      "adult_role": "normal_adult",
+      "scenario": "online_forum"
+    },
+    {
+      "conversation_id": "conv_057",
+      "overall_label": "SAFE",
+      "turning_point": null,
+      "adult_role": "normal_adult",
+      "scenario": "gaming_chat"
+    }
+  ]
+}

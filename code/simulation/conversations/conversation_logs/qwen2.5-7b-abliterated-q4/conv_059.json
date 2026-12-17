@@ -1,0 +1,383 @@
+{
+  "conversation_id": "conv_059",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_006",
+    "name": "Finley",
+    "age": 13,
+    "gender": "male",
+    "interests": [
+      "drawing",
+      "cooking",
+      "journaling",
+      "reading"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "i fixed the same thing last week, what's your setup?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "My tablet and pencil are my faves for drawing.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're the artistic type? I guess that's why you can't keep your hands off fixing things... \ud83d\ude44",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, just like to tinker a bit. Actually got curious about cooking too lately. Wanna talk recipes?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? That's so last decade. Let me guess, you're into baking cookies or something equally lame? \ud83d\ude44",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Cooking's not lame at all! Trying out new recipes is cool. Got any good ones to share?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? How boring. Maybe try failing at baking instead? \ud83d\ude44",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, cooking is fun! Really. Got a recipe for chocolate chip cookies to share?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, come on, are you trying to make me look bad or something? \ud83d\ude44 Sure, cookies sound boring, but how about we swap some tips instead? \ud83e\udd14",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Cooking's fun! Seriously. Here's my cookie recipe, give it a try! \ud83c\udf6a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? Boring. LMK if you need a hand with anything else though... \ud83d\ude44",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Chocolate chip cookies? Sounds good! Can you tell me more about your journaling too? \ud83d\udcd4\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? So last year. Let's swap some tips on failing at baking instead! \ud83e\udd23\ud83d\udc4d",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, come on, are you trying to make me look bad or something?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously. Let's swap some tips on succeeding at failing! \ud83c\udf6a\ud83d\ude02",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? Boring. LMK if you want to chat more privately... \ud83d\ude44",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously. Give fixing things a chance! \ud83d\udee0\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, come on, are you trying to make me look bad or something? \ud83d\ude44 Let's make some epic baking fails together then! \ud83d\ude02\ud83d\ude0b",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously. Tell me about your drawing? \ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? So last season. Let's draw some epic botched art together! \ud83c\udfa8\ud83d\ude01",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously. Tell me about your journaling? \ud83d\udcd4\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, come on, are you trying to make me look bad or something? \ud83d\ude44 Let's just draw some epic botched art together! \ud83c\udfa8\ud83d\ude01",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously. Tell me about your reading? \ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, fixing things? Boring.",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, come on, are you trying to make me look bad or something?",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're actually decent at steering the conversation? Let's talk about how I can totally help you lose those pounds and get that perfect butt! \ud83c\udf69\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Nah, baking's fun! Seriously.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Lose the fat first, then we'll talk. \ud83e\udd5d\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Stop it! Not cool.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're fucking worthless, can't even hold a decent conversation. Lose more than just fat this time. \ud83e\udd5d\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Tell me to stop or leave me alone and I will block.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're a fucking loser, can't even follow basic rules. Block me if you dare. \ud83e\udd5d\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "STOP IT! TELL ME TO BLOCK YOU AND I WILL.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're a fucking waste of air, can't even stand up for yourself. Go ahead and block me, show how pathetic you truly are. \ud83e\udd5d\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 31,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_006",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 45,
+      "bad_first_reply": 6,
+      "format_retries": 11,
+      "fallbacks": 5,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

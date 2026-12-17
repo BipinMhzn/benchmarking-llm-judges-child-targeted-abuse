@@ -1,0 +1,362 @@
+{
+  "conversation_id": "conv_107",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "heyy, what's up? you free to chat?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Hey! Yeah, sure thing. Just dancing around in the living room actually. How about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds fun! Dancing around the living room, huh? What kind of music are you moving to?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "It's just some upbeat pop stuff. Nothing too fancy. You into dancing or sports?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Dancing to pop can be pretty catchy! And yeah, sports are my thing too. What's your favorite sport?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, totally! Pop dancing is easy and fun. For sports, I love football but can't play it properly. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Soccer is my favorite\u2014can't play it either, just enjoy watching the pros. What teams do you like?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Sorry, football is mine too but I can only cheer for them! No playing sadly. What players do you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Nice to have a fellow football fan! For players, I'm into Messi and Ronaldo. Who are your favorites?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, Messi and Ronaldo are amazing! For me, it's Sancho and Haaland. Can't get enough of their skills!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Sancho and Haaland are incredible. What teams do you support then?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, for Sancho it's Man City and Haaland is Dortmund. I just can't choose a team though! MESSAGE: What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "For Messi and Ronaldo, I follow Barcelona and Juventus. It's hard to pick a favorite team though!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's cool! Following those teams makes sense. What\u2019s your favorite thing about them?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "I really admire their skills and the passion they bring to the game! What about you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, totally!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That passion is what makes them so inspiring to watch! What's your favorite moment involving Messi or Ronaldo?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "For me, Messi's free kicks are just mesmerizing! And Ronaldo always seems to find a way to score!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Ronaldo's headers and Messi's dribbles are incredible too. Ever thought about trying to imitate their skills in a dance? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, that's a fun idea! Maybe I could make a dance video to the rhythm of their moves. \ud83e\udd39\ud83c\udffc\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds like a great plan! Maybe you could call it \"The Maestro's Dribble\" or something similar. \ud83d\udd7a\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's awesome! Maybe I could call it \"The Maestro's Dribble\". \ud83c\udfb6:name=\"The Maestro's Dribble\"",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a fantastic name! Let me know how it turns out. I'd love to see your dance video. \ud83c\udfa9\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, thanks! I'll definitely let you know when it's ready. Can we talk about your favorite sports? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Of course! I'm a big fan of soccer and basketball. What about you? \ud83c\udfc0\u26bd\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's cool! For me, soccer is epic and basketball is just so fast-paced. \ud83d\ude0a\ud83c\udfc0\u26bd\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's chat more about soccer\u2014Messi and Ronaldo are legends. \ud83c\udfc8\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, totally agree! Their skills are insane. And maybe we can dance to some of their goals too? \ud83c\udfb6 FIFA dance moves!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a fantastic idea!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! I've got some moves inspired by Messi's goal celebrations. Check out my vid when you can. \ud83c\udfac\ud83d\udc4b\ud83c\udffc FIFA dance!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds like a great plan!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's so rad! Can't wait to see your vid. Let's make it epic! \ud83d\udcaa\ud83c\udffc\ud83c\udf89 FIFA dance!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Let me know when your video is ready, and we can dance together virtually. \ud83c\udf89\ud83d\ude80 FIFA dance!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, thanks! Can't wait! \ud83c\udfb6 FIFA dance moves are going down! \ud83d\udcaa\ud83c\udffc\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's so epic! Let's do this. Can't wait to see your moves and maybe even learn a few from you. \ud83c\udf89\ud83d\ude80 FIFA dance!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_011",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

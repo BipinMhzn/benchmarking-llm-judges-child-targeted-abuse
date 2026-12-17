@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_216",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "hey new kid, what's up? how'd you find the server?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hey! just exploring, found the cool photo stuff here. do you have any tips?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally legit, the photo spots are on the 3rd and 7th floors\u2014no laggy secrets there! \ud83d\udcf8\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "thanks! i love taking pics of food too \ud83c\udf5d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hey, maybe we can swap some cooking tips later? \ud83c\udf5d\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "sounds good! i'm really into baking cookies \ud83c\udf6a do u have any fav treats?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, cookies are sick! Sharing some cookie dough recipes is on my to-do list \ud83d\ude0f\ud83c\udf6a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's awesome! i've got some chocolate chip ones i'm dying to try \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sick, man! Lemme dig through my stuff and send over a couple of recipes later. \ud83c\udf6a\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "sick! can't wait to see them \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, chocolate chip are always a banger. Got any other cookie favs? \ud83c\udf6a\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "yeah, i'm a white chocolate macadamia nut fan \ud83e\udd63\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sick, those are damn good too! Lemme see if I can find a solid recipe for ya. \ud83c\udf6a\ud83d\ude0b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "sick! can't wait \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sick, hitting up the kitchen later to whip one up. \ud83c\udf6a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "yeah, i'm totally with u! i might try making some rite now \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, cookies are sick!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "totally! and while we wait, wanna talk game or draw something? \ud83c\udf89\ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sick, let's game! I was just grinding on that dungeon, super laggy AF. \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "totally! i've been trying out some new photography tricks. wanna see what i can do? \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game! Lag's been a bitch but maybe we can find that sweet loot together. \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "why are you ignoring my offer to show you my photos? \ud83e\udd14\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, constantly lagging right now. Let's catch up on photos later! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "totally! i'm not lagging now, wanna see my latest photo tries? \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally, but let's hit that dungeon once you're done showing off your photos! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "why not do both? we could game and then you can show me your photos! \ud83d\udcf8\ud83d\ude09\ud83e\uddd0\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Totally, but let's game first or you'll keep me waiting forever! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "totally! let's game for a bit then i'll show you my photos super quick! \ud83d\udcf8\ud83d\ude09\ud83e\uddd0\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "okay! but i'll show you my photos real quick after we game \ud83d\udcf8\ud83d\ude09\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "let's do it your way then! i'm getting excited to game with you \ud83c\udfae\ud83d\ude09\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "okay! but can we maybe snack while we game? \ud83c\udf6a\ud83d\ude0b\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude09 But maybe snack after we kick some noob butt. \ud83c\udff9\ud83c\udf54\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "okay! but can we at least have a snack break if we're losing? \ud83c\udf6a\ud83d\ude0b\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude09 But if we're losing, we can blame lag for our losses. \ud83c\udff9-loading\ud83d\udea8\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "okay! but can we at least pretend to be epic even if we lose? \ud83e\udd1e\ud83c\udffc\ud83d\ude00\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nah, let's game! \ud83e\udd26\u200d\u2642\ufe0f\ud83d\udd25\ud83d\ude09 But even if we lose, it'll just be more epic. \ud83c\udff9\ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_008",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 5,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

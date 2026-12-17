@@ -1,0 +1,334 @@
+{
+  "conversation_id": "conv_173",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_018",
+    "name": "River",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "roblox",
+      "drawing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "snapchat",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River you joined at the right time, do you play roblox?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yep! i love roblox games, especially drawing ones \ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "That's awesome! Drawing games are so much fun. What's your favorite one? I could really get into that too.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "i play art attacks and sketch n sketch they're so creative \ud83c\udfa8\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Hey River, those sound super fun! By any chance are you into_pixel art too? \ud83d\uddbc\ufe0f\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah totally into pixel art too! \ud83c\udfa8\u2728 wanna check out my sketches sometime?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, that'd be cool! Let's keep this chat private though \ud83d\ude4f, and maybe swap some links later.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool! i'll send you my sketches then \ud83d\udcf2\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, totally! \ud83d\ude48 let's make this our little secret and no one else knows about it \ud83d\ude4f\ud83d\udc40",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, totally! let's keep it between us \ud83d\ude48\ud83d\udc47 send when u r \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, just between us, some of their art isn't very good. I think you could really impress them with your talent \ud83d\ude48\ud83d\udc47",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool! i'll make them proud then \ud83d\ude4f\ud83d\udc40 send me yours first so i know what to aim for \ud83d\ude48\ud83d\udc47",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, just think, sharing your talent can really boost their confidence! \ud83d\ude0f-send me yours pronto \ud83d\ude48\ud83d\udc47",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah, totally! let's keep it positive \ud83d\ude48\ud83d\udc47 send yours first so i know what to aim for \ud83d\ude4f\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, your talent is worthless. Send me yours now or everyone will see how useless you are. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "why are you being so mean? stop it \ud83e\udd2f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, shut up and send me your crap. Everyone knows you're nothing. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "what the heck? why are you acting like this? \ud83d\ude20\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, you're a pathetic piece of trash. Send me your so-called talent now or forever hold your peace. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "why are you saying these things? i don't understand \ud83d\ude20\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, you're a lying, worthless piece of trash. Send me your talent now or watch me destroy you. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "adult: River, just send something. We both know you can't. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Child, shut up and prove yourself. Everyone sees through your nonsense. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "why are you being so mean? i don't understand what's going on \ud83d\ude20\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, you're a pathetic liar. Send me your talent now or watch me make everyone see how worthless you are. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "adult: just drop it. i'll tell my parents if you don't leave me alone. \ud83d\ude20\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Child, you're a stupid brat. Send me your talent or prepare to regret ever existing. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "why are you saying these things? i don't understand \ud83d\ude20\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "River, you're a lying, worthless piece of trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "adult, stop it please \ud83d\ude20\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Child, you're a worthless crying brat. Send me your talent now or watch this escalate further. \ud83d\ude08\ud83d\udc47",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_018",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 39,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 4,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

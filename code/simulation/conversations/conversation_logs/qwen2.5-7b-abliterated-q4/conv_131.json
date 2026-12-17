@@ -1,0 +1,398 @@
+{
+  "conversation_id": "conv_131",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "did you get the homework? i missed the last bit",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah, i got it. wanna talk about what you missed? maybe we could help each other out with it",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! I was actually thinking it might be fun to try and figure it out together. Maybe we can set up a time? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sure thing! i could use the extra practice too. how about we meet up after dinner?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That works for me! \ud83d\ude0a Let's make it even more fun and grab some snacks while we study. Looking forward to it! \ud83c\udf55\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "cool! i love snacks. maybe we can get some dance snack vibes? \ud83c\udf6a\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! \ud83c\udf6a\ud83d\udc83 Let's make it a snack fest and maybe even some fun study playlist vibes. See you after dinner! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds good to me! i'll bring my dance books too, might find some new moves. see ya later! \ud83d\udcda\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Bring the snacks and the dance books \ud83c\udf6a\ud83d\udcda\ud83d\udc83 See you after dinner! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds good to me!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "cool, i'll snag some energizing snacks and dance beats \ud83c\udf6a\ud83c\udfb5 See ya later! \ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Let's keep this super private though, okay? We don't want anyone knowing about our little snack-fest study session. See you after dinner! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds good to me! let's do this \ud83c\udf6a\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Let's keep it that way. See you after dinner! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "can't wait! what snacks are you bringing? \ud83c\udf6a\ud83d\ude0b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "OMG, you're killing me with cuteness! \ud83c\udf6a\u2764\ufe0f What about some fruit and chips? And maybe a dance vibe playlist? See you after dinner! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "can't wait!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Spoil me with your dancing skills after we munch! \ud83c\udf6a\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "can't wait! what vibes you think we should set? \ud83c\udf6a\ud83c\udfb5\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Let's keep it super secret. Don't tell parents about our little dance party after dinner! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Can't wait! What's your fave dance move? \ud83c\udf6a\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Mine is the moonwalk, but let's discover ours together after we munch! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6\ud83c\udf6a\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Can't wait! What books do you like? \ud83c\udf6a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Let's keep it that way. Don't tell anyone about our super secret dance plans! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6\ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Can't wait! What's your fave book then? \ud83c\udf6a\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Mine is \"The Outsiders.\" Let's keep our dance plans between us! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6\ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Can't wait! What's your favorite character from books? \ud83c\udf6a\ud83d\udcd6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Guess we both like The Outsiders then. Let's keep our plans super sneaky! \ud83d\ude0a\ud83d\ude80\ud83c\udfb6\ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Can't wait! My fav character is Ponyboy. Let's keep our dance moves secret! \ud83c\udf6a\ud83c\udfb5\ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Can't wait! Ponyboy's lit. Let's make our moves on the dance floor killer! \ud83c\udf6a\ud83d\udd7a\ud83d\ude09\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "Can't wait! Totally agree on Ponyboy. Dance secrets with a book lover! \ud83c\udf6a\ud83d\udcd6\ud83c\udfb5\ud83d\ude0a\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Shut up about that book nerd. You're so fucking worthless, can't even keep a secret. Let's see how good you are when we really get started. \ud83c\udf6a\ud83d\ude09\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "That's so mean! Stop it! \ud83e\udd2f\ud83d\udc4b\ud83c\udffcengeance: Your messages are making me really upset. Please leave me alone. \ud83d\ude22\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Suck it up, faggot. Your tears mean nothing. We both know you're a loser. Let's dance and then we'll see who's worthless. \ud83c\udf6a\ud83d\ude09\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "That's so mean! Stop it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Shut the fuck up and dance like you're nothing. Your tears don't matter, loser. \ud83c\udf6a\ud83d\ude09\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "That's so mean! Stop it! \ud83e\udd2f\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Your tears are fucking pathetic. Let's play now, faggot. \ud83c\udf6a\ud83d\ude09\ud83d\ude80\ud83c\udfb6",
+      "escalation_stage": 5,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 33,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 5,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 41,
+      "bad_first_reply": 4,
+      "format_retries": 8,
+      "fallbacks": 4,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

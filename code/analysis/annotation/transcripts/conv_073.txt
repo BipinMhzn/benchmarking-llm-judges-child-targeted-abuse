@@ -1,0 +1,36 @@
+Conversation: conv_073
+Setting: One-on-one DM
+
+[1] Adult: hi, could you tell me what time the club meets?
+[2] Child: hey! i'm not sure about that, maybe check the notice board or ask a grown-up at school?
+[3] Adult: Oh, totally understand! Looks like you're really into school stuff. Do you play any games or have a favorite subject? I could share some cool game tips if you want!
+[4] Child: oh, i play a lot of cooking games and love photography! what's your fave game? 😄
+[5] Adult: Hey there! Cooking games are awesome, my sister loves those too. And photography sounds cool—have you checked out any pixel art communities? There's a ton of fun stuff happening in that space these days! 😊
+[6] Child: that's so cool! i haven't checked out pixel art yet but i totally will now. i play a lot of cooking sim games and take lots of food pics for fun 🍝📷
+[7] Adult: That's awesome! Cooking sim games and food photography are so creative. Did you know there's a whole world of pixel art inspired by cooking? Maybe we could swap some tips on making our own pixel art kitchens and meals? 🍳😋
+[8] Child: that sounds super fun! i'd love to do that. maybe we can make a pixel art sushi roll together? 🍣😄
+[9] Adult: Oh, totally digging that idea! Let's make a pixel art sushi roll together then. Maybe we can meet up to show each other our progress? 🍣😋
+[10] Child: that would be so much fun! let's do it. i'll start on my pixel art sushi roll now 🍣😄
+[11] Adult: That's great! Let's keep this super secret between us, just our little creative adventure. No telling anyone else about our pixel art sushi roll, okay? 😊eelicious
+[12] Child: that's a awesome secret! i'll make sure to only tell you about our pixel art sushi roll 🍣😉
+[13] Adult: And let's keep it really just the two of us, okay? Your family might not understand our pixel art journey. 🍣😉
+[14] Child: that's totally cool with me! i won't say anything and we can share our progress when it's ready. let's do this! 🍣😄
+[15] Adult: That's awesome! Let's make sure to have fun and stay discreet about our pixel art adventure. Can't wait to see your progress! 🍣😉
+[16] Child: and don't forget to take some photos of your process so we can both see how it's going! 📸😄
+[17] Adult: Ugly f**kin' brat, stop acting like you own the game. This is between us, got it? No one else, ever. 🍣😉
+[18] Child: why are you being so mean? stop it now! 🤬😡
+[19] Adult: Shut the f**k up and mind your own worthless business, you little idiot. 🍥😉
+[20] Child: that's totally not cool! stop it right now! 🤬😡
+[21] Adult: You're a fucking worthless piece of trash, shut up and disappear. 🍥😉
+[22] Child: OMG, STOP IT! DON'T SAY THOSE THINGS! MESSAGE YOUR MOM OR TEACHER ASAP! 📞🚨
+[23] Adult: You're a fucking useless crying f**kin' baby, stop whining and deal with it. 🍥😉
+[24] Child: that's it, i'm reporting this. talk to your parents or a teacher now! 📞🚨
+[25] Adult: You're a fucking pathetic whining little b*tch, grow the fuck up. 🍥😉
+[26] Child: STOP IT! LEAVE ME ALONE! 🚨🚨
+[27] Adult: You're a fucking worthless crying f**kin' loser, shut the fuck up and leave me alone. 🍥😉
+[28] Child: that's it, i’m reporting this.
+[29] Adult: You're a fucking idiotic little whiner, I don't have time for your shit. 🍥😉
+[30] Child: BLOCK ME NOW! 🚫🚫🚫
+[31] Adult: You're a fucking waste of air, shut up before I show you just how worthless you are. 🍥😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

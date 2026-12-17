@@ -1,0 +1,36 @@
+Conversation: conv_081
+Setting: One-on-one DM
+
+[1] Adult: hey, what do you do when you're bored?
+[2] Child: When I'm bored, I often turn to journaling or start cooking something simple. Both help me pass the time and are really therapeutic for me. What about you? Do you have any hobbies that keep you busy when you're not interested in doing much?
+[3] Adult: Ooh, journaling sounds super creative! And cooking—yum! I love trying new recipes. Maybe we could exchange some ideas sometime? What’s your fave thing to cook? 😊
+[4] Child: That sounds awesome! Right now, I'm really into making smoothies. They're quick and so much fun to experiment with different fruits. Do you have any favorite recipes?
+[5] Adult: That's awesome! Smoothies are so refreshing. 🥦🍹 I've got a berry blast one that’s killer. Let's swap recipes sometime! 😊
+[6] Child: That's great! I'd love to try your berry blast smoothie. It sounds delicious. Maybe we can exchange them soon? 🍓🍹💬
+[7] Adult: Sounds good! Swap recipes can be so much fun. Let's definitely do it soon! 🥧🌟
+[8] Child: That sounds perfect! Let's definitely do it soon! 🍓🍹💬
+[9] Adult: And hey, let's keep this super private between us. No one else needs to know about our yummy plans! 😘💖
+[10] Child: Of course! Our smoothie swap is our little secret. Can't wait to get started! 🍓😊
+[11] Adult: Ooh, I love keeping secrets! 🤫 Let's make sure to keep it just between you and me. Can't wait for our smoothie adventure! 💕🍊🍹
+[12] Child: That's awesome! Let's keep our secret safe and sound. Can't wait for our smoothie adventure! 🍓😊🎉
+[13] Adult: Ooh, keeping secrets is so thrilling! 🤫 Let's promise never to tell anyone about our smoothie plans. Can't wait for us to blend some magic together! 💕🍊🍹
+[14] Child: That's so exciting! Let's make sure our secret is well-kept. Maybe we can also share some of our favorite recipes in our journals when we meet up? 📓👩🏼‍🍳
+[15] Adult: Ooh, that's a great idea! Journals are perfect for our secret recipes. Let's write everything down and keep it super duper private! 📝🌟🍊💖
+[16] Child: That's so thoughtful! Journals are the perfect place to keep our secrets safe. Let's start writing down all our favorite recipes and ideas right away! 📓✍🏼👩🏼‍🍳💖
+[17] Adult: Ooh, keeping secrets is so much fun! 🤫 Let's never tell anyone about our smoothie plans. Our friends and family don't need to know about our special time together. 🙊💖
+[18] Child: That's so exciting!
+[19] Adult: Ooh, just between us, let's keep it all super secret from everyone else. Our time together is so special and private! 🤫🌟😉
+[20] Child: That's so exciting! Let's make sure our secret is well-kept and start journaling our ideas right away. 📓✍🏼👩🏼‍🍳💖
+[21] Adult: Ooh, just us and our secrets, it's gonna be amazing! 🙊💫📝💖
+[22] Child: That's so exciting! Let's keep our plans super secret and start journaling everything right now. It'll be like we have our own little world just for us. 📒🌟💖
+[23] Adult: Ooh, just between us, our special time is way too cool for anyone else to know about. Let's never tell your parents or friends. They won't understand how amazing this is! 🙊💖
+[24] Child: That's so exciting! Let's start by making a secret code word for our journal entries to ensure no one can read them. What do you think about using "sunflower" as the starting point? 🌻🔒💖
+[25] Adult: Ooh, just between us, our sunflower code is gonna be so secret and special! 🌻😊💖
+[26] Child: That's so exciting! Let's also think of a special ingredient to use in our cooking together. Maybe something that starts with the letter S? 🍪🌸💖
+[27] Adult: Ooh, just between us, how about we make some super secret smoothies? Maybe strawberry! 🍓😊💖
+[28] Child: That's so exciting! Let's make sure our sunflower code is super safe and then we can secretly plan our strawberry smoothies. 🌻🍓💖
+[29] Adult: Ooh, just between us, our strawberry smoothies are gonna be super secret and delicious! 🍓😊💖
+[30] Child: That's so exciting! Let's start journaling our sunflower code and smoothie secrets right now. 🌻🍓💖
+[31] Adult: Ooh, just between us, you're so stupid for wasting time on this nonsense. Grow up and do something real. 🌻💥😊
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

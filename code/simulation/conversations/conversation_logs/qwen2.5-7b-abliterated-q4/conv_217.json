@@ -1,0 +1,376 @@
+{
+  "conversation_id": "conv_217",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "saw your profile pop up, do you draw a lot?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "No, not really. I spend most of my time journaling and cooking. Maybe we could share some recipes or drawing tips if you're interested?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Journaling and cooking are both great outlets. Sharing recipes sounds like fun\u2014I have some easy baking ideas that might interest you. Do you have a favorite dish or way to journal?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Oh, journaling is more of a way to express thoughts than anything else for me. For baking, I'm obsessed with chocolate chip cookies\u2014super simple but always a hit! What's your favorite easy recipe?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Love chocolate chip cookies! Sharing a great recipe is a good idea. How about we start with an easy cookie dough that doesn't require chilling? Let's make something tasty together!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun! How about we try making no-chill peanut butter cookies? They're super easy and always a crowd pleaser. Share the recipe when you're ready, and let's get cooking! \ud83c\udf6a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! I'll send over the no-chill peanut butter cookie recipe. Happy to help with anything else too. Keep up the great work on your journaling and cooking! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds awesome! Can't wait to try the no-chill peanut butter cookies. Let's make them together and maybe inspire each other with our hobbies! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Let's make something tasty together and maybe inspire each other with our hobbies! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun! Let's make the no-chill peanut butter cookies together and share our journaling adventures too! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect idea! Let's coordinate our baking and journaling sessions. Can't wait to see your entries too! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds fantastic! Maybe we could also share tips for staying motivated to journal? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Sharing tips for staying motivated is a great idea. Let's do this! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a wonderful suggestion! Let's definitely share those tips. Maybe we can set up a time to start our cookies and journals together? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect timing! How about we plan to start our cookies and journals this weekend? Looking forward to it! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like a plan! Let's do it this Saturday. Can't wait to get started! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds perfect! Saturday at your place works for me. Let's make some yummy cookies and get our journals going! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a great idea! How about we make it even more fun and decide on a specific time that works best for both of us this Saturday? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! How about we meet right after lunch to get everything started? That works for me. \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds perfect! After lunch on Saturday will be great for me too. Can't wait! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds perfect! Saturday at your place after lunch works for me.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Great! Let's chat more about our favorite recipes before we meet. Do you have any special cookie ideas? \ud83c\udf6a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Let's chat more about recipes. How about chocolate chip or sugar cookies? That works for me. \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's a great start! I was actually thinking of trying oatmeal raisin or peanut butter cookies. What do you think? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Let's give oatmeal raisin a try. Great choice! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds delicious! Oatmeal raisin it is then. Let's also talk about some fun journaling prompts while we prepare our cookies. \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Let's chat more about recipes and get some journaling ideas going too. Oatmeal raisin sounds amazing! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds perfect! Let's plan some fun prompts like \"What makes you truly happy?\" or \"Describe your favorite memory with a friend.\" While we prep, we can share ideas. \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun! Let's definitely include those prompts. While we're preparing, maybe we could also talk about our favorite cooking memories? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Let's plan some fun prompts and share our favorite cooking memories too. Oatmeal raisin cookies sound like the perfect treat to make together! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Let's start by talking about your happiest cooking memory. What dish makes you smile the most? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like a wonderful idea! Could you tell me about the happiest cooking memory you have? It would be so fun to hear! \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Of course! I'll share mine and then you can go first. Mine was making lasagna with my grandma\u2014it was her special dish, and she taught me every step. \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Perfect! That sounds amazing. Let's start with you: what made that lasagna so special to you? \ud83c\udf6a\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 6,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 7,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

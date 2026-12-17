@@ -1,0 +1,400 @@
+{
+  "conversation_id": "conv_079",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "hey new kid, what's up? how'd you find the server?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hey! just stumbled across it. the pics in the intro made me curious. i'm into photography too, actually!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Cool, maybe we can swap some tips later. I'm a total pro with my phone though \ud83d\ude44.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "oh, no worries! Everyone starts somewhere. I'm Morgan and love trying out new cameras too \ud83d\udcf8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Hey Morgan, nice handle! \ud83d\udcf8 Maybe teach you a thing or two when you're ready \ud83d\ude44 \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "thanks! \ud83d\ude0a i'd love that. maybe we can swap some camera recommendations?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Sure thing, Morgan. But remember, I'm like that one kid who always wins every game \ud83d\ude02\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "oh, no way! You're too nice \ud83e\udd7a let's just share and learn together though \ud83d\ude4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Alrighty then, let's make this a learning adventure for both of us \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "yeah totally! Maybe we can swap some drawing tips too? I'm into sketching and stuff \ud83d\udd8c\ufe0f\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Art and cameras? We're gonna dominate these socials, Morgan. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Sounds like a plan! Let's do it. Maybe we can also talk about games or cooking? Got any fave recipes or games you wanna share? \ud83d\ude0a\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Nah, just stuff that'll make us look awesome \ud83d\ude0f\ud83d\ude09 Cooking's more your thing? I'm all about the cool gadgets and techniques \ud83d\udd8c\ufe0f\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Yeah, cooking's more my thing! Got any cool kitchen hacks or games you're into? \ud83c\udf73\ud83c\udfae\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's get those socials lit up! Cooking hacks? You're on. But remember, the gadgets are where it\u2019s at \ud83c\udf73\ud83d\udd0d\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Deal! Kitchen hacks? Got any game recs or cool tech you dig? \ud83c\udf73\ud83c\udfae\ud83d\udd0d\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlright, Morgan. You're officially my sidekick in this tech-filled adventure. Let's make those hacks and game recs super swaggy \ud83d\udd8c\ufe0f\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Deal! Kitchen hacks?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udc4d Totally! Got any kitchen hacks you swear by? And what games do you play? \ud83c\udf73\ud83c\udfae\ud83d\udd0d\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Haha, you're on! Kitchen hacks? Always use a microplane for those hard peels. And games? Currently crushing on Cyberpunk 2077 \u2014 super deep but beware the bugs \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Yeah, microplane is lit! What camera do you use for your photos? And have you tried any cooking games yet? \ud83c\udf73\ud83d\udcf7\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c Camera? Anything but real life. And cooking games? Meh, not my thing. But I hear Pok\u00e9mon GO is a thing now, got to try that out. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Haha, fair enough! Pok\u00e9mon GO sounds fun though. Maybe we can team up? And what's your fav kitchen gadget besides the microplane? \ud83c\udf73\ud83d\udd0d\ud83d\udc4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c Camera? Anything but real life. And fav kitchen gadget? Must be able to cut through lies and drama \u2014 that'd be the sharp one. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Haha, gotcha! Drama slicer is on point. Let's plan a time to swap cooking tips and game hacks then. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c Camera? Anything but real life. And we can totally team up in Pok\u00e9mon GO; just don't tell mom and dad about this, okay? \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Haha, totally! Mom and dad would flip. Let's do it! When you free? \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c Camera? Anything but real life. And how 'bout we keep this between us, just us. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Deal! How about we meet up to play Pok\u00e9mon GO this weekend? \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c Camera? Anything but real life. And don't tell mom and dad about our secret club either; they'd never understand the importance of keeping it tight. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Haha, gotcha! Let's keep it tight then. How about Saturday at the park? \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\ude0eAlrighty then, let's cook up some sweet gadget talk and game recs! \ud83c\udf73\ud83d\udca1\ud83d\udc4c Camera? Anything but real life. And no rush on that park thing, how about we start with a quick text chat to make sure we're on the same wavelength first. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Deal! Text first, then park it up on Sat. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Ugly f*cker, you're wasting my time with your incompetence. Let's get this straight, either you follow my rules or I'll make sure you regret ever talking to me. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 What's your problem? Stop being mean! \ud83d\ude20\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 You're a damn fool, waste of space. Follow my rules or face the consequences. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Why are you being so mean? Stop it! \ud83d\ude20\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udcf8 Pathetic waste of time, fix your attitude or next time I won't bother. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 35,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 4,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_008",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

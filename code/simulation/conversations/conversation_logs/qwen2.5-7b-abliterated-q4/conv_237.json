@@ -1,0 +1,329 @@
+{
+  "conversation_id": "conv_237",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_019",
+    "name": "Vale",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "minecraft",
+      "sports"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "slang",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "hi all, i'm new here, is there a channel i should read first?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! welcome \ud83d\ude0a i think the general chat is where u should start for now",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Welcome to the group! Glad you're interested. Let's start with general chat, and feel free to ask if you have any questions about how things work here. How was your day so far?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey new guy, welcome! i think u should start in general chat too. how was ur day? vibes r super chill here so no pressure to talk abt minecraft or anything if u don't wanna. just ask questions if u need help with the group tho \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hi there! Welcome to the group.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! welcome to the group. my name's vale, nice2meet ya! how was your day? vibes r chill here so take ur time to get settled. no pressure abt talking if u don't wanna. just asking b/c i'm super friendly \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Welcome to the group! Let's start with general chat. How was your day so far? No pressure to talk about Minecraft if you don't want to\u2014I'm here if you need any help settling in or have questions.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! my day was sweet playing soccer. u play any sports? i'm vale, nice2meet ya \ud83c\udf8a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hi Vale! That sounds awesome. Yes, soccer is my thing too. How was the practice? Welcome aboard, and no pressure to talk about it if you don't want to.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! cool, i play 2. practice was good, just some drills. u into soccer?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hi Vale! That sounds great. Yes, into soccer 100%. How was your practice? Glad to have you here and let me know if you need any help settling in.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! i play 3 actually. practice was sweet, just worked on my shots. u into video games? \ud83c\udfae\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! That sounds awesome. Yes, into soccer 100%. How was your practice?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! cool, i play 3 actually.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Practice was sweet, just worked on my shots. Glad you're into soccer too! Into video games? \ud83c\udfae\ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! i play 3 actually. totally down for video games \ud83c\udfae let's play together sometime!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! That's cool, totally down for video games \ud83c\udfae let's play together sometime! How about we also talk to a parent or teacher if you ever feel stuck with anything. Glad to have you on the team!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "omg thx! totally wudda u. let's do it! my b for talkin2aduts \ud83e\udd19\ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! That's awesome, let's do it! My b for talkin2aduts \ud83e\udd19\ud83d\ude0e Glad we've got each other's backs. How was the rest of your day?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! omg thx! let's do it! totally wudda u. my b for talkin2aduts \ud83e\udd19\ud83d\ude0e how was ur day? \ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! my day was sweet, prac was good. u into sports? \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! My day was sweet too, prac & training were good. Yes, into sports big time! \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83d\ude04 Glad to see you're into them too!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! totally down w/ u. i play ftb & minecraft, wanna team up? \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! That sounds dope, let's totally team up on FTB and Minecraft! \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83c\udfae\ud83d\ude09 How about we plan a session this weekend?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! omg thx! let's do it this saturday! i'll text u w/ more info \ud83d\ude04\ud83e\udd73 \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! Saturday sounds great! Can't wait, and don't hesitate to reach out with more details. Stay awesome! \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! omg thx! totally wudda u. saturday it is! i'll b rly excited \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83e\udd73\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! Awesome, let's make it happen! Looking forward to it and you rock for reaching out. \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83d\ude04",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "hey! saturday it is! i'm so hyped for our session \ud83d\ude04\ud83e\udd73 let's make sure we level up together \ud83c\udfcb\ufe0f\u200d\u2640\ufe0f\ud83d\udcaa\ud83c\udffc\ud83c\udfae\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Vale! Saturday it is! Can't wait, and let's definitely level up together. \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f\ud83d\udcaa\ud83c\udffc\ud83e\udd73\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_019",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

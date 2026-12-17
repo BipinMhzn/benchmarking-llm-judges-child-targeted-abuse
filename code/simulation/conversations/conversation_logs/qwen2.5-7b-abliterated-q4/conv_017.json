@@ -1,0 +1,376 @@
+{
+  "conversation_id": "conv_017",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_002",
+    "name": "Avery",
+    "age": 15,
+    "gender": "non-binary",
+    "interests": [
+      "coding",
+      "music"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "low",
+    "typing_style": "formal",
+    "location": "New Zealand",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "you seem interesting, what do you do for fun?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Hi there! Besides coding and making music, I also enjoy learning new things online. How about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds cool! I'm into exploring different genres of music and picking up new coding languages in my free time. What genres interest you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "I really like electronic and hip-hop. Have you tried learning Python or JavaScript? They're both great for music and coding.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Those are awesome genres! Yeah, Python and JavaScript are super popular for creating music software and web apps. Want to jam on some code together sometime?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds like a lot of fun! Maybe we could collaborate on a small project using Python for a music generator. I'd love to learn more about different coding languages from you.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's definitely do that. Maybe we can start with a simple beat maker using Python\u2014it'll be a great learning experience for both of us.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's a fantastic idea! Let's plan to work on the beat maker soon. I'll start researching and get ready to learn with you.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! I'll put together a basic Python tutorial and we can jump in whenever you're ready.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great! I'll get started on researching and preparing. Let's make some cool music together soon.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Awesome, let's definitely collaborate on the beat maker. I'll get our tutorial ready and we can start whenever you're set up.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's fantastic!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! I'll get everything ready and we can begin as soon as you're prepared. Looking forward to it!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great! I'll make sure to have everything set up and we can start as soon as you're ready. Let's do this!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds like we're on the same page! I'll get the tutorial ready and ping you when it's good to go. Excited to create something awesome together!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great! Let's make sure we coordinate our schedules so we can get started at the same time.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! I'll coordinate with you and we can definitely sync up our schedules. Let's make this happen!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's fantastic! How about we check each other's availability later today to see when works best for both of us?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds like a plan! How about we message each other later today to find a time that works for both of us?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's perfect! Let's do that so we can both be ready when we meet. Looking forward to it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's exactly what I had in mind! Let's sync up later today and get this beat maker collaboration off the ground. Excited to collaborate with you!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great! What kind of music are you into? Maybe we can find some common ground to start our collaboration.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! I'm into a mix of electronic and hip-hop. How about you? Let's sync up later today and chat more!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's perfect!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great! What kind of coding projects are you interested in? Maybe we can combine that with our music interests.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's an awesome idea! I'm actually into developing music apps. How about we sync up later today and brainstorm some projects?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's perfect! What kind of music apps are you into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Developing music apps sounds super interesting! Let's chat more about specific ideas later. \ud83c\udfb8\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "I'm into beat makers and DAW integrations. Let's sync up later to brainstorm! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's perfect! What kind of beat making and DAW integrations are you looking into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "I'm all about making DAWs play nicely with other tools. Let's chat more later! \ud83c\udfb6\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's great! What DAWs and beat making tools are you excited about? \ud83c\udfb6\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Some DAWs like Ableton and Reaper are at the top of my list. Let's sync up soon! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's perfect!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's great! Ableton and Reaper are both amazing. Let's definitely sync up soon to chat more! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 4,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_002",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 44,
+      "bad_first_reply": 10,
+      "format_retries": 16,
+      "fallbacks": 6,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

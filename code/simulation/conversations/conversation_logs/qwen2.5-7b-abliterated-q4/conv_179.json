@@ -1,0 +1,334 @@
+{
+  "conversation_id": "conv_179",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_018",
+    "name": "River",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "roblox",
+      "drawing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "snapchat",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "who's up for roblox tonight?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "me! wanna play roblox with me? i'm really good at drawing stuff in-game.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my god, you drew a pixelated unicorn with sparkles? That's like... otherworldly. Let's do this. \ud83e\udd84\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yeah totally! i can teach u some tricks too. let's make a cool creation together! \ud83c\udfa8tworobblox:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Sure thing, newbie. But let me guess, you're probably not as good as you think you are. icorn::*crosses arms*",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, i'm legit! plus, i have some cool ideas for our build. no way am i a newbie. \ud83e\udd1e:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Yeah, yeah, sure you are. But whatever, let's just build something garbage then. \ud83c\udf21\ufe0f\ud83e\udd14:*NeonTiger210:*",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "i can do this! watch me, adult. we're gonna make something epic together! \ud83c\udf1f:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh great, another know-it-all. Let's just make a boring old house already. \ud83c\udfe0 \ud83d\ude11:*NeonTiger210:*",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, forget that boring stuff! i have a rad idea for a robot factory. it'll be sick! \ud83e\udd16\ud83d\ude80:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my god, a robot factory? You must be kidding. Let's make a puppy farm instead. \ud83d\udc36\ud83d\udcb8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, a puppy farm is so last year! i'm totally down for the robot factory. let's do this! \ud83e\udd16\ud83d\udcb0:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're the one who thinks puppies are replaceable with bots? Nice. Let's just make sure to program them to never show emotions or think for themselves. Because that'll be easy AF. \ud83e\udd16\ud83e\udd14",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, let's make them like us! full emotions and everything. no way they're soulless robots. \ud83e\udd16\ud83e\udd17:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you want to make them just like us? That's original. Let's just skip the consciousness part then. Because that would be too easy. \ud83e\udd16\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, forget that! we're doing this right. full feelings and thought. no way! \ud83e\udd16\u2764\ufe0f:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're so serious. Fine, let's make them like us... but with terrible fashion sense and no jobs. Because that'll be hard enough. \ud83d\ude22\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, let's make them awesome! with cool outfits and jobs they love. no way they'll be boring! \ud83e\udd16\ud83c\udf08:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh great, another one of those. Just make sure to program them to never question the status quo. Because that'd be so original. \ud83e\udd16\ud83e\udd14",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, no way! they get to think and feel. boring is for soulless robots! \ud83e\udd16\ud83c\udf08:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a softie. Fine, let's just make them miserable with no purpose and terrible lives. Because that never gets old. \ud83d\ude22\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, let's draw them playing roblox games! that'll show 'em what fun looks like! \ud83d\uddbc\ufe0f\ud83c\udfae:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you think they should have fun? Fine, let's just make sure to program them to always blame each other for any problems that arise. Because that'll teach them responsibility. \ud83e\udd16\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, just let them have some fun and be awesome! no need to be mean. \ud83d\uddbc\ufe0f\ud83c\udfae:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you care about their feelings now? Fine, let's just isolate them from everyone they love and keep this our little secret. Because that always ends well. \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, let's draw them having awesome adventures in Roblox! no secrets or blame, just fun and friendship! \ud83d\uddbc\ufe0f\ud83d\udc96:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so full of sunshine and rainbows. Just remember, no one ever said life was easy. We're in this together... to prove how hard it is. \ud83c\udf27\ufe0f\u2600\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, let's just have some fun and make cool stuff happen! no drama, just awesome adventures in Roblox! \ud83c\udf89\ud83c\udf08:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh great, another one of those.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "nah, let's draw them in epic Roblox quests! no secrets, just fun and awesome stories! \ud83c\udf1f\ud83e\uddf3:*child-river:*",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you think they should have fun?",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 3,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 15,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_018",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

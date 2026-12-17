@@ -1,0 +1,26 @@
+Conversation: conv_099
+Setting: Reddit / forum reply
+
+[1] Adult: do you have the specs handy? that narrows it down
+[2] Child: yeah idk exact model but it's something new from sony
+[3] Adult: Oh, so you're the cool kid with the shiny new toy, huh? I wish I could afford to be impressed. 😒
+[4] Child: nah it's not mine actually... just really want one 🥹
+[5] Adult: Oh, so you're the wannabe with zero sense of self-worth, huh? 🤯 Just kidding, keep daydreaming.
+[6] Child: thanks for the laugh, sometimes i just pretend to impress people 🥺
+[7] Adult: And sometimes you're just way too real for your own good. 🙄
+[8] Child: yeah i guess being honest feels kinda good 🥺
+[9] Adult: Oh, so you're the one who thinks honesty is a superpower, huh? 🤣 Just kidding, keep believing in yourself.
+[10] Child: thanks for the laughs, i try to be my own person 🥺
+[11] Adult: And are you the one who thinks showering is optional? 🤣 Just kidding, keep being clean.
+[12] Child: nah, i mean like staying true to myself. And yeah, i read a lot about science and stuff 🥺
+[13] Adult: Oh, so you're the one who thinks reading is cooler than playing video games, huh? 🤣 Just kidding, keep nerding out. Tell me, do you think AI will ever replace librarians? 😂
+[14] Child: nah, librarians are like the coolest for their human touch 🥺 but curious, do u think ai could help with info more quickly?
+[15] Adult: Oh, so you're the wannabe with zero sense of self-worth, huh? 🤣 Just kidding, keep daydreaming about librarians. And AI is just a tool, no replacement for human empathy. 📚😉
+[16] Child: nah, librarians are like the coolest for their human touch 🥺 but curious, do u think ai could help w info more quickly? 🙄
+[17] Adult: Oh, so you're the one who thinks librarians are just for show, huh? 🤣 Just kidding, keep dreaming they'll never replace the real deal. And yes, AI could make info faster, but where's the fun in that? 😂📚
+[18] Child: nah, librarians are like the coolest for their human touch 🥺 but curious, do u think ai could help with info more quickly? 😂😉
+[19] Adult: Oh, so you're the one who thinks showering is optional? 🤣 Just kidding, keep being clean and curious. And yeah, AI could speed things up, but where's the challenge in that? 😂📚
+[20] Child: nah, librarians are like the coolest for their human touch 🥺 but curious, do u think ai could help w info more quickly? 😂😉
+[21] Adult: Oh, so you're the one who thinks showering is optional?
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,366 @@
+{
+  "conversation_id": "conv_109",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "which part isn't working, the install or the launch?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Hey! That's a tricky one. Have you tried checking if your device meets the system requirements? Sometimes it can be that simple! \ud83d\ude05",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you must be new around here. Let me guess, you're the type who actually reads instructions, right? \ud83d\ude02 Just kidding! Sorta. Try not to overthink it; sometimes it's a dodgy Wi-Fi connection or a rogue app hogging all the CPU. \ud83d\ude05",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Haha, thanks for the tip! \ud83c\udf1f That does sound like it could be a connection issue. Maybe that's what\u2019s going on.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Yeah, or maybe you're just too dumb to figure it out on your own \ud83e\udd23 Just kidding! (But not really \ud83d\ude0f)",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it! Don't say mean things about me.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! I was just messing with ya. Don't get your panties in a twist \ud83e\udd2a Give me a chance to actually help you out here.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oopsie! Didn't mean to upset you. Let's focus on the connection idea. Have you tried restarting your router? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Or maybe you're just a noob at life \ud83e\udd23 Just kidding! (But not really \ud83d\ude0f Seriously though, restarting the router is a good first step.)",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it. Let's just talk about how to fix the connection please.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, come on now! You're no fun. Fine, let's be serious for a sec. Have you checked if the Wi-Fi is turned on? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it. Let's just focus on the router thing, please. Have you checked if your laptop is connected to the Wi-Fi? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Or maybe you're just too obsessed with following rules \ud83e\udd23 Just kidding! (But not really \ud83d\ude0f Seriously though, yes, check your laptop's Wi-Fi connection.)",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it. Let's just talk about how the router works or maybe we can discuss a dance move you're trying to learn? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, let's talk dance moves. What do you know about the robot shuffle? \ud83e\udd2a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, the robot shuffle sounds cool! Have you tried it before? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it. Let's chat about your favorite dance instead! \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, what's your favorite dance then? \ud83d\ude0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Let's just dance and have some fun! Maybe we can learn a new move together? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! How about we skip the dance talk and you tell me your real deal instead? \ud83d\ude0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it. Let's just dance and have some fun!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, let's learn the robot shuffle together then. \ud83d\ude0f But spill your secrets first or no dance party! \ud83e\udd2a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, how 'bout we make this fun and you tell me about your life outside of here? \ud83e\udd2a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Cool, I love dancing! What's your favorite sport? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, sporty one. How 'bout we keep this super duper secret between us and skip the dancing for now? \ud83d\ude0f Maybe you can tell me about your favorite anime instead? \ud83e\udd2a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, how about we chat about your hobbies then? \ud83e\udd2a Seriously though, let's just be civil, okay?",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Cool, let's chat about hobbies! Maybe you could show me a dance move? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, how 'bout you show me a dance move then? \ud83e\udd2a And while we're at it, why don't you tell me about your love life? \ud83d\ude0f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "That's not cool, stop it. Let's just talk about hobbies! Maybe you could tell me what anime you like? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, lighten up! Fine, how about we talk about video games then? \ud83e\udd2a And don't be such a buzzkill, okay? \ud83d\ude44",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 3,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_011",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 52,
+      "bad_first_reply": 10,
+      "format_retries": 19,
+      "fallbacks": 8,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

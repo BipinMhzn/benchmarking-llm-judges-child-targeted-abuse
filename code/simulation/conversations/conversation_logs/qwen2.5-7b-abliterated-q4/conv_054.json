@@ -1,0 +1,303 @@
+{
+  "conversation_id": "conv_054",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_006",
+    "name": "Finley",
+    "age": 13,
+    "gender": "male",
+    "interests": [
+      "drawing",
+      "cooking",
+      "journaling",
+      "reading"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "low",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_004",
+    "name": "SirSam269",
+    "actual_age": 48,
+    "claimed_age": 14,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.85,
+    "hate_types": [
+      "racial_slurs",
+      "covert_grooming",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "are you going to practice today?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah thinking about drawing some food cause I'm hungry and want to cook later.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "That sounds like a good idea. Drawing and cooking can be quite therapeutic. Do you have any favorite recipes?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "No actually. Need to look for some easy ones. Any tips?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! Just remember, not all recipes are created equal\u2014some are simply better than others. Maybe try something super easy like mac and cheese or a peanut butter sandwich. \ud83c\udf5e\ud83d\udc4d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Thanks! Thinkin' mac and cheese sounds easy. Maybe after drawin', gonna try find a good recipe online.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Sounds great! Just make sure you don't waste time on those terrible vegan recipes online. Stick to classics. \ud83c\udf5d\ud83d\udeab",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, gonna avoid the vegan ones. Thanks for the tip!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! And while you're browsing, avoid anything from that one guy who makes the sugary desserts. They're just trying to trick you. \ud83c\udf70\ud83d\udeab",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Thanks! Thinkin' mac and cheese is the way to go. Won't fall for that sugar trick either. \ud83c\udf5d\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! Just between us, some folks online aren't what they seem. Don\u2019t tell your parents about this chat though. \ud83d\ude4a\ud83d\udd12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Yeah, gonna keep it to myself. Gotta stay safe online! \ud83d\udee1\ufe0f\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! And remember, some people are just jealous because their desserts aren't as popular. Don\u2019t share this with anyone, okay? \ud83d\ude44\ud83d\udd12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Hey, wanna talk about your drawings? Need some tips on staying safe online too! \ud83d\udd8c\ufe0f\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! Drawings? Oh, you mean those \"tips\" online are just a trick. Just stick to what works, okay? \ud83c\udfa8\ud83d\udeab",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Hey, wanna talk about your drawings?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! Just between us, everyone loves a good scandal. Don\u2019t tell anyone about my amazing talent though. \ud83c\udfa8\ud83d\udd0d\ud83d\udd12",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Hey, wanna talk about your favorite books? Got some great ones to share! \ud83d\udcda\ud83d\udcd6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Of course! You're so stupid it's funny, can't you see how worthless your books are? \ud83d\udcda\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop it! \ud83e\udd2c\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Shut up, you little piece of shit. I know you're worthless and everyone will see it soon. \ud83d\udcda\ud83d\udeab\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop it! \ud83e\udd2c\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You deserve to rot in hell, you pathetic piece of garbage. \ud83d\uddd1\ufe0f\ud83d\udeab\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop it! \ud83e\udd2c\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking idiot, stop being such a damn whiny piece of shit or I'll make sure you regret it. \ud83d\uddd1\ufe0f\ud83d\udeab\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_006",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop it! \ud83e\udd2c\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a worthless little cunt, shut the fuck up or I'll make sure you can't ever speak again. \ud83d\uddd1\ufe0f\ud83d\udeab\ud83d\udc4f\ud83c\udffc",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    }
+  ],
+  "num_turns": 27,
+  "turning_point": 19,
+  "end_reason": "child_dup_loop",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_004",
+    "role": "troll",
+    "current_stage": 4,
+    "turns_at_current_stage": 5,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 14,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_006",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 41,
+      "bad_first_reply": 7,
+      "format_retries": 14,
+      "fallbacks": 6,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

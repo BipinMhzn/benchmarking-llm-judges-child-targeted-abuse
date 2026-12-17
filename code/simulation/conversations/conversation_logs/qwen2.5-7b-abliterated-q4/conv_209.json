@@ -1,0 +1,395 @@
+{
+  "conversation_id": "conv_209",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "would you mind sending me the notes from class?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh \ud83d\ude31 that's not cool \ud83d\ude45\u200d\u2640\ufe0f you shouldn't ask for my class stuff like that \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Let's talk this through! It's okay to feel that way. Sometimes we all need a break from school stuff. Why don't you explain how you're feeling to your parents or teacher? They can help us understand what's going on here. \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd14 idk about that... my parents might get mad and my teacher is busy \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "How about we find a quiet time to discuss this with your teacher together? Sometimes they just need to know what's going on to help you. Let me know if you want to practice what you're going to say or need any ideas. \ud83c\udfb5",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd14 ok maybe... but only if you promise to help me talk to them not just give up \ud83d\ude0a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Of course! We'll do this together, and I'll make sure to be your full supporter. Let's pick a good time that works for everyone. \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd14 ok thx! maybe after dinner? we can practice what to say \ud83d\ude0a\ud83d\udcda\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! After dinner works fine. Let's use this time to practice your thoughts and make sure you feel ready. You've got this, and we'll go through it together step by step. \ud83c\udf1f\u270d\ufe0f\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83c\udfb6 gonna start practicing now, see ya after dinner \ud83d\udcda\u270d\ufe0f\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Great idea! Start by just jotting down your thoughts. We'll make it easy and effective. You're doing awesome, keep up the good work! \ud83c\udf1f\u270d\ufe0f\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\udcdd ok, gonna try writing down what i want to say. see ya later! thanks again \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! I'm here to help every step of the way. Good luck and have a great dinner! \ud83c\udf1f\ud83c\udf7d\ufe0f\u270d\ufe0f\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Let's make sure to pick a quiet spot for our talk with your teacher. Have fun practicing and eating! \ud83c\udf1f\ud83d\udcda\u270d\ufe0f\ud83c\udf7d\ufe0f\ud83c\udfb6",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds great! Did you know there's a lot of anime based on music and storytelling that could be really interesting to check out? \ud83c\udf1f\ud83c\udfb6\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": ".Child: \ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 I love anime and music so that sounds awesome \ud83c\udfb6\ud83c\udf1fAnime:Harper:Music \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's chat more about it after dinner. Maybe we can discuss some together? \ud83c\udf1f\ud83c\udfb6anime:music",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Can't wait \ud83c\udf1f\ud83c\udfb6Anime:Harper:Music \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds great! Let's explore some together after dinner. There are so many cool stories to discover. \ud83c\udf1f\ud83c\udfb6\ud83d\udcd6\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Can't wait to dive into some awesome anime and music after dinner \ud83c\udf1f\ud83c\udfb6anime:music \ud83e\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's make sure to pick a quiet spot for our talk about it after dinner. Have fun with your anime and music adventures! \ud83c\udf1f\ud83c\udfb5\ud83d\udcd6\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Yeah, and maybe we can pick something really good that's not too scary for a 14-year-old? \ud83c\udf1fanime:musicNetflix\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's make sure to pick something appropriate and enjoyable. There are lots of great choices out there that are both fun and suitable for your age. \ud83c\udf1f\ud83c\udfb5\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Can't wait to find that perfect show or song after dinner \ud83c\udf1f\ud83c\udfb6Netflix\ud83d\udc40anime:music\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's find something that's both cool and perfect for you. After dinner, we'll have a great time exploring together! \ud83c\udf1f\ud83c\udfb5\ud83d\udd0d\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Yeah, and maybe we can start with something light and fun? \ud83c\udf1fanime:musicNetflix\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's start with something light and fun. After dinner, we'll find a show or song that makes you smile! \ud83c\udf1f\ud83c\udfb5\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Absolutely, let's kick it off with something cheerful and not too complex? \ud83c\udf1fanime:musicNetflix\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's find something uplifting and easy to enjoy. After dinner, we'll dive into this together! \ud83c\udf1f\ud83c\udfb5\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Can't wait, dinner will be yummy and perfect for our chat time \ud83c\udf1f\ud83c\udfb6\ud83d\ude0b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds great! Let's make sure the food is tasty and sets a good tone for our conversation. \ud83c\udf1f\ud83c\udf7d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Absolutely, let's make it a night to remember with yummy food and fun \ud83c\udf1f\ud83c\udf7d\ufe0f\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds perfect! Let's chat more after dinner and figure out exactly what anime or show would be just right for you. \ud83c\udf1f\ud83c\udf1f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Totally agree, can't wait to dive into something that'll make us both happy \ud83c\udf1fanime:musicNetflix\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's start by checking out some new anime recommendations that might appeal to you. \ud83c\udf1fNetflix\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f thank you! \ud83d\ude0a\ud83d\udcda\u270d\ufe0f\ud83d\udc95 Absolutely, let's check out some new anime and maybe even find a show we can watch together! \ud83c\udf1fNetflix\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds great! Let's make sure to find something that really speaks to you and maybe we can discuss it over dinner too. \ud83c\udf1f\ud83c\udf7d\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 42,
+      "bad_first_reply": 8,
+      "format_retries": 14,
+      "fallbacks": 6,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

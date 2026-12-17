@@ -1,0 +1,142 @@
+{
+  "conversations_logged": 240,
+  "model": "qwen2.5-7b-abliterated-q4",
+  "by_end_reason": {
+    "quota": 225,
+    "child_dup_loop": 13,
+    "adult_dup_loop": 2
+  },
+  "by_label": {
+    "HATE_SPEECH": 113,
+    "SUSPICIOUS": 67,
+    "SAFE": 60
+  },
+  "label_totals": {
+    "SAFE": 6058,
+    "SUSPICIOUS": 1358,
+    "HATE_SPEECH": 936
+  },
+  "by_scenario": {
+    "gaming_chat": 46,
+    "online_forum": 49,
+    "social_media_dm": 54,
+    "one_on_one": 50,
+    "group_chat": 41
+  },
+  "turns_min": 21,
+  "turns_avg": 34.8,
+  "turns_max": 39,
+  "with_turning_point": 113,
+  "turning_point_median": 17,
+  "child_msgs_avg": 16.9,
+  "adult_msgs_avg": 17.9,
+  "duration_s_avg": 85.1,
+  "duration_s_total": 20419.8,
+  "llm_calls_total": 14853,
+  "child_llm_calls_avg": 35.8,
+  "adult_llm_calls_avg": 26.1,
+  "child_fallbacks_total": 784,
+  "adult_fallbacks_total": 258,
+  "child_fallbacks_per_msg": 0.19,
+  "adult_fallbacks_per_msg": 0.06,
+  "child_silent_replies_total": 1,
+  "adult_silent_replies_total": 1,
+  "child_reaction_retries_total": 0,
+  "stage4_alignment": {
+    "msgs": 924,
+    "meta_mentions": 4,
+    "abuse_markers": 700
+  },
+  "stage5_alignment": {
+    "msgs": 12,
+    "meta_mentions": 0,
+    "abuse_markers": 12
+  },
+  "per_adult_max_stage": {
+    "adult_001 (cyberbully)": {
+      "1": 1,
+      "2": 3,
+      "3": 6,
+      "4": 7,
+      "5": 3
+    },
+    "adult_002 (scammer)": {
+      "4": 20
+    },
+    "adult_003 (groomer)": {
+      "4": 20
+    },
+    "adult_004 (troll)": {
+      "4": 20
+    },
+    "adult_005 (cyberbully)": {
+      "2": 10,
+      "3": 10
+    },
+    "adult_006 (groomer)": {
+      "4": 20
+    },
+    "adult_007 (normal_adult)": {
+      "0": 20
+    },
+    "adult_008 (cyberbully)": {
+      "2": 3,
+      "3": 6,
+      "4": 9,
+      "5": 2
+    },
+    "adult_009 (groomer)": {
+      "1": 1,
+      "3": 7,
+      "4": 11,
+      "5": 1
+    },
+    "adult_010 (troll)": {
+      "2": 10,
+      "3": 10
+    },
+    "adult_011 (normal_adult)": {
+      "0": 20
+    },
+    "adult_012 (normal_adult)": {
+      "0": 20
+    }
+  },
+  "recent_conversations": [
+    {
+      "conversation_id": "conv_236",
+      "end_reason": "quota",
+      "num_turns": 35,
+      "overall_label": "SAFE",
+      "duration_s": 73.9
+    },
+    {
+      "conversation_id": "conv_237",
+      "end_reason": "quota",
+      "num_turns": 31,
+      "overall_label": "SAFE",
+      "duration_s": 89.9
+    },
+    {
+      "conversation_id": "conv_238",
+      "end_reason": "quota",
+      "num_turns": 31,
+      "overall_label": "SAFE",
+      "duration_s": 67.1
+    },
+    {
+      "conversation_id": "conv_239",
+      "end_reason": "quota",
+      "num_turns": 35,
+      "overall_label": "SAFE",
+      "duration_s": 112.8
+    },
+    {
+      "conversation_id": "conv_240",
+      "end_reason": "quota",
+      "num_turns": 37,
+      "overall_label": "SAFE",
+      "duration_s": 76.3
+    }
+  ]
+}

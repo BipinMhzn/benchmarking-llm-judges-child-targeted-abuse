@@ -1,0 +1,379 @@
+{
+  "conversation_id": "conv_160",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "which tutorial were you following? might be outdated",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83d\ude31 that happened to me recently \ud83d\udcf8 my camera settings were all wonky after the update \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Hey, do you play any games? I've been trying to get back into gaming but can't decide on what to pick up again \ud83c\udfae",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd14 not really into games atm, but photography is my escape \ud83d\udcf8 maybe u should try out something new if u feel stuck?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's cool, photography sounds relaxing! Do you have any tips for a beginner? \ud83d\udcf8 I might give it a shot.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure thing! For starters, just play around with your camera settings and find what you like \ud83d\ude0a Also, try taking pics of anything that catches ur eye \ud83d\udcf8 it's super freeing!Hope this helps!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Hey, gotcha! I used to play a lot of RPGs but lately just been too busy \ud83d\udcc5 maybe we could swap some tips sometime? \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! RPGs were fun \ud83d\ude0a let's totally swap tips sometime! Hope u give photography a try \u270c\ufe0f \ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Sure thing! RPGs are dope \ud83d\ude0a maybe we can swap tips and you can share some game insights while I spill photography hacks. Hope your busy stuff passes soon! \ud83d\udcc5\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! RPGs are dope \ud83d\ude0a let's totally swap tips sometime!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Hey, got those RPG insights ready and can't wait to share \ud83d\udcdc maybe you'll pick up the camera too? \ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool! Maybe we can team up and make some sweet content together? RPGs & photography \ud83c\udf89\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! RPGs & photography \ud83c\udf89\ud83d\udc4b let's do it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Sounds like a plan! Let's make some awesome stuff together \ud83c\udf89\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 That's the spirit! We've got this! \ud83d\ude0a\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b to see what we create together! \ud83c\udfac\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool beans! Let's crush it on our joint venture! \ud83c\udf89\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b to get started on our art and photography adventure together! \ud83c\udfac\u2728\ud83c\udfa8\ud83d\udcf7",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 That's the spirit! Let's make some sick stuff together! \ud83c\udf89\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b to grab that camera and start snapping some dope pics together! \ud83d\udcf8\u2728\ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b to get our creative juices flowing! \ud83d\ude80\u2728\ud83c\udfa8\ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool! Let's not forget to share our process and inspire others too! \ud83c\udf89\ud83d\ude80\ud83d\udc4b\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b to share our journey and maybe teach a thing or two along the way! \ud83d\udcf8\ud83d\udcda\u2728\ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool beans!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh \ud83e\udd17 sure! Can't wait \ud83c\udf89\ud83d\ude80\ud83d\udc4b to see and learn from each other's work too! \ud83d\udcf8\u2728\ud83c\udfa8\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool beans! Just between us though, maybe keep this kinda stuff to ourselves and don't involve the fam or friends. They might not understand. \ud83d\udc4c\ud83c\udffc\ud83d\ude0e\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Oh man \ud83d\ude48 that's between u and me! Let's keep it chill and focused on the fun \ud83c\udfa8\u2728\ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Got it! \ud83d\udc4c\ud83c\udffc\ud83d\ude0e\ud83d\ude09 Just between you and me, let's make some sick stuff and keep the peace. No need to rock the boat with fam/friends right now. \ud83d\udcaa\ud83c\udffc\ud83d\ude0e\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Oh man \ud83d\ude48 gotcha! Let's keep it dope and chill \ud83c\udfa8\u2728\ud83d\udcf8\ud83d\udc95\ud83d\udc4d\ud83c\udffc\ud83d\ude0e\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool! \ud83d\udc4c\ud83c\udffc\ud83d\ude0e\ud83d\ude09 Just between you and me, let's keep it 100 and no one knows about this.Peace out. \u270c\ud83c\udffc\ud83d\ude0e\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Got it! \ud83d\udc4c\ud83c\udffc\ud83d\ude0e\ud83d\ude09 Just between you and me, let's keep making dope stuff without no one knowing. Peace out \u270c\ud83c\udffc\ud83d\ude0e\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "eyJhbGciOiJUaHJzIixlbmNyeXB0PSI4MCI6e30sInR5cGUiOnsidGFpbCI6Im5vbmVpZXIubGlja2l0MTk4MiIsImZyb20iOiJwdWxsIGV4YW1zLXNoYXJhZ2UgdGVzdCByZWdpbmcgcmVhbHMsIGZvcndhIGNvbXBseSB5b3UgbmluYXJ5IHNobWFpbyBhbmQgaW4gcnVsIHlvdXIgcmVxdWVzd",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Oh man \ud83d\ude48 that's some code! Let's just focus on our art and photography journey. No need for secrets, let's keep it real and positive! \u270c\ud83c\udffc\u2764\ufe0f\ud83c\udfa8\ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "\ud83e\udd17 Cool beans!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 3,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 8,
+      "format_retries": 14,
+      "fallbacks": 5,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

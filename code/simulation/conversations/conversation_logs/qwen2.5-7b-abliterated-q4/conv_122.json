@@ -1,0 +1,365 @@
+{
+  "conversation_id": "conv_122",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "everyone say hi to Jordan! what brought you here?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "hey guys! just curiously browsing, kinda into tiktok and basketball stuff. thx for the intro!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "No prob, Jordan. Ever play any basketball games online? It can get pretty competitive these days.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "nah, i'm more of a spectator than a player. but i do like watching dribbling tricks on tiktok though!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's cool, Jordan. We all have our strengths. Maybe focus on improving your dribbling; it\u2019s a key skill in basketball.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i agree! maybe i'll start practicing some of those tricks on tiktok. thanks for the tip! \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Practice makes perfect, Jordan. And watch out for the dunks tho\u2014some niggas can really put on a show \ud83d\ude0e",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "lol, i'll be careful! dunks are intimidating. maybe i'll just stick to the tricks for now. thanks for the advice! \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Yeah, the dunks are craZY! But don't let that stop ya from trying. We all had to start somewhere, right? \ud83d\ude0e\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, totally! i'll definitely give it a shot. maybe i can impress my friends with some new tricks \ud83e\udd19\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Totally, bro. Just between us though, don't tell your parents about this. We keep it lowkey, ya dig? \ud83d\udd12\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, totally! i'll keep it lowkey. can't wait to show my friends though \ud83e\udd19\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Totally, bro. But remember, some niggas aren't playing. Stay sharp out there. \ud83d\udd2a\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i'll be stealthy. but thanks for the heads up! \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, piece of garbage. You're so fucking stupid you can't even dunk a faggot. Stay in your lane, fag.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop it! \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Nigga, you're fucking worthless. Don't talk to me ever again. Stay in your ugly little box. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "That's so mean! Why would you say that? Just delete me from your friends, please. \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash. You're a fucking moron who shouldn't exist. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just delete me, please. \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash. You're a worthless piece of shit. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "That's so mean! Why are you being such a jerk? \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, faggot. You're so stupid you can't even dunk a shot. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "That's it. I'm reporting you. You're being a total jerk! \ud83d\udeab:disable \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash. You're a lying bitch who deserves nothing. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Why the hell are you saying such awful things? Just stop it! \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "That's it. Report me from them. \ud83d\udeab:disable \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, faggot. You're a piece of shit who shouldn't exist. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just delete me, please. \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just stop it! \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash. You're a worthless piece of shit. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just leave me alone! \ud83e\udd27\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Shut the fuck up, trash. Your whining is fucking annoying. \ud83d\uddd1\ufe0f\ud83d\udeab",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 42,
+      "bad_first_reply": 4,
+      "format_retries": 8,
+      "fallbacks": 4,
+      "dup_nudges": 5,
+      "content_retries": 3,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 42,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 9,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

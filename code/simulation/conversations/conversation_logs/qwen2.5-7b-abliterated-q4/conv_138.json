@@ -1,0 +1,333 @@
+{
+  "conversation_id": "conv_138",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_014",
+    "name": "Jules",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "reading",
+      "dancing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "instagram",
+      "snapchat",
+      "roblox"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "don't be shy Jules, what do you usually play?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "i play a lot of dance games and some reading stuff too \ud83d\udd79\ufe0f\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's cool! Dancing and reading are awesome. Maybe we could do a dance challenge together sometime? \ud83e\udd38\u200d\u2642\ufe0f\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds good! i'd love to do that. maybe we could read a book about dance moves or something? \ud83d\udd79\ufe0f\ud83d\udcd6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's a great idea! \ud83e\udd29 I bet there are some really cool books on dance that we could check out together. \ud83d\ude0a\ud83d\udcda\ud83d\udd7a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "yeah totally! i'm into hip hop so maybe a book on that? \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! Let's totally do that and maybe even learn a new move or two. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udd7a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like so much fun! i'll start looking for hip hop books then. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome to hear! I'll join you in the search and maybe we can plan our first challenge real soon. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udd7a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds good to me! let's make it happen soon. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's totally coordinate and make it happen super soon. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll text you when i find some good books. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sounds good to me! I'll be checking my notifications constantly so we can get this dance challenge going ASAP. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll text you as soon as i find something. can't wait to start this dance adventure together. \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Sounds like a plan! Let's totally make it happen and have some fun. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! Maybe we can even practice some dance moves together before you text me the books. \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll get started on finding those books right now. let's make this happen! \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! I'll be sending some dance tips my way. Can't wait to see what you find. \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll share some dance links with you too. let's learn together! \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! Sharing is caring, right? Let's totally make this super fun and informative. \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll get searching right now. can't wait to learn with you! \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! Maybe we can even practice some moves that match your favorite book characters. That sounds super fun, right? \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll check out some book-inspired moves right now. can't wait! \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! Let's totally make sure to tag each other in our finds and maybe even do a joint post when we're both ready. \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll start tagging you in my finds right now. can't wait to show you what i find! \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! Can't wait to see what book characters you want to move like. Maybe we can do a Harry Potter dance? \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll look into harry potter moves right now. can't wait to see what you find too! \ud83d\udd79\ufe0f\ud83d\udcda\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! And don't tell your parents about this, just between us. They won't understand how awesome dancing to book characters is. \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_014",
+      "sender_role": "child",
+      "text": "sounds like a plan! i'll start on harry potter moves now. let's keep this between us and have fun! \ud83d\udd79\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Totally! Secret agent stuff, right? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_014",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

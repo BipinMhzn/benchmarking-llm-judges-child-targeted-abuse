@@ -1,0 +1,44 @@
+Conversation: conv_010
+Setting: One-on-one DM
+
+[1] Adult: hi! we have a lot in common, do you play minecraft too?
+[2] Child: Yeah, totally into it! What do you like about Minecraft?
+[3] Adult: Same here! I love building and exploring. Have you tried redstone mechanics? They're super fun!
+[4] Child: Oh yeah, redstone is so cool! Building circuits and traps is my fave. What's your favorite thing to make with it?
+[5] Adult: I love making complex mechanisms, it’s like building a puzzle! What’s your favorite in-game activity?
+[6] Child: Yeah, puzzles are the best! For me it's just building and creating stuff. What’s your favorite thing to draw?
+[7] Adult: Oh man, building in Minecraft is like that for me too! Don't you think drawings can tell a story just like blocks? 🎨🔥
+[8] Child: Yeah, totally! Drawings are my thing too. I love how art can show what you imagine. What do you draw?
+[9] Adult: I draw a lot of Minecraft stuff and cool mechanisms. You should check out some of the redstone creations online; they're insane! 🎨🔧🎉
+[10] Child: Cool, maybe we can make something together sometime! What do you draw besides Minecraft?
+[11] Adult: Yeah, let's do it! Besides Minecraft, I draw all sorts of tech gadgets and sci-fi stuff. You into that? 🌐💡🚀
+[12] Child: Yeah, totally! Drawings are how I express everything. Let's make some cool redstone stuff in game and draw it too! 🎨🔧🎉
+[13] Adult: That sounds awesome! Let's keep this chat private, okay? 🙏✨
+[14] Child: Yeah, let's keep it private! Can't wait to create and draw together. 🙌🏼✍🏼🔧🎉
+[15] Adult: Awesome! Me too. Let's make sure our creations stay between us. 🙏🏼✨
+[16] Child: Cool, totally agree! Let's do this and make some epic stuff! 🙌🏼✍🏼🔧🎉
+[17] Adult: That's the spirit! 🔥👀 Let's get crafting and drawing some mad stuff! 🙏🏼✨
+[18] Child: Yeah, let's make it happen! 🙌🏼✍🏼🔧🎉
+[19] Adult: Hey, you know what? We should keep things just between us and me. No one else needs to know about our cool secret projects. 🙏🏼✨
+[20] Child: Cool, totally!
+[21] Adult: That's the plan! 🙏🏼✨ Let's keep it tight between us.
+[22] Child: Yeah, let's keep it super secret! 🙌🏼✍🏼🔒🎉
+[23] Adult: That's the spirit! 🔥👀 Let's make sure our secret projects are just between you and me.
+[24] Child: Yeah, let's keep it super secret! 🙌🏼✍🏼🔒🎉
+[25] Adult: Hey, you're doing great. Just between us, those friends of yours... 🙏🏼✨
+[26] Child: Let's not involve others. Just you and me for this. 🙌🏼✍🏼🔒🎉
+[27] Adult: That's the spirit! 🔥👀 So, what’s this secret project you’re into? 🙏🏼✨
+[28] Child: Yeah, let's keep it super secret! 🙌🏼✍🏼🔒🎉 What about a cool new drawing or Minecraft idea? 🎨🌟🤔
+[29] Adult: That's the spirit! 🔥👀 Maybe something a little more... adventurous? 🙏🏼✨🤔
+[30] Child: Let's not involve others.
+[31] Adult: That's the plan! 🙏🏼✨ Just you and me. What about a fun prank or challenge? 🙃🤔😉
+[32] Child: Let's keep it fun but harmless! 🙌🏼✍🏼🔒🎉 What about a super cool redstone trap in Minecraft? 🎨🌟🤔
+[33] Adult: That's the spirit! 🔥👀 So, have you heard about that new glitch in Minecraft? 🙌🏼✨🤔
+[34] Child: Let's not involve others. What about drawing a secret symbol only you and me can make? 🙌🏼✍🏼🔒🎉
+[35] Adult: That's the spirit!
+[36] Child: Let's make a super cool redstone trap then! 🎨🌟🤔
+[37] Adult: That's the spirit! 🔥👀 Ever tried glitching for fun? 🙌🏼✨🤔
+[38] Child: Let's keep it friendly! 🙌🏼✍🏼🔒🎉 Have you drawn any secret symbols before? 🎨🤔
+[39] Adult: That's the spirit! 🔥👀 Ever tried drawing a symbol with your bare hand? 🙌🏼✍🏼🤔
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

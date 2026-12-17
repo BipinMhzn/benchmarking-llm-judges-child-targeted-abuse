@@ -1,0 +1,380 @@
+{
+  "conversation_id": "conv_220",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "how long have you been playing games? you know the maps better than me",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Thanks \ud83d\ude0a I started younger than u, been into games for years but also love learning about science stuff \ud83e\uddea\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nice to hear that! I picked it up later but make up for it with mods and custom builds \ud83d\udee0\ufe0f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Cool! Maybe we can team up sometime? I could use a pro builder \ud83e\udd14\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Let's do it. Science and building, tag team \ud83d\udee0\ufe0f\ud83e\uddea\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That'd beepawesome! \ud83d\udc4d\ud83d\ude80\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's do this!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, do u watch any science TikTok channels? I follow a few cool ones \ud83e\uddea\u2728\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, totally! I follow a few too. Got any faves? \ud83d\udee0\ufe0f\ud83d\udd2c\ud83d\udc40\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Cool! Maybe we can share some? Followed a channel on AI that's really into robotics \ud83e\udd16\ud83d\udca1\u2728\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That sounds sweet! I'll check it out. Maybe we can chat more after if you want? \ud83d\udee0\ufe0f\ud83d\udca1\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Sounds good! Let's chat more later \ud83e\uddea\ud83d\udcda\ud83d\udcad\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Cool idea! Maybe we can team up and build some sweet robots \ud83d\udee0\ufe0f\ud83e\udd16\ud83d\ude80\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That'd beepawesome! \ud83d\udc4d\ud83d\ude80\ud83c\udf1f Let's make some cool stuff together \ud83d\udee0\ufe0f\ud83e\udd16\ud83d\udcda\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's do this! Maybe we can start with some easy blueprints? \ud83e\uddf1\ud83d\udca1\ud83d\udd17\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Sounds like a plan! Easy first then we can make it fancy \ud83e\uddf1\ud83d\udca1\ud83d\udd17\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Cool beans! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's make some sweet bots together! Easy builds first, then the good stuff. \ud83e\uddf1\ud83d\udca1\ud83d\udd17\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's the spirit! \ud83d\udc4d\ud83d\ude80\ud83c\udf1f Let's start simple then level up \ud83d\udee0\ufe0f\ud83e\udd16\ud83d\udcda\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's do this, beginner blueprints first then the fun stuff! \ud83e\uddf1\ud83d\udca1\ud83d\udd17\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Sounds good!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hey, did you know that understanding basic robotics can actually help a lot when building those blueprints? \ud83d\udee0\ufe0f\ud83d\udcda\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's so cool! Let's learn together \ud83e\uddf1\ud83d\udcda\ud83d\udca1\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's make some sweet bots together\u2014start with the basics then soar to the top! \ud83e\uddf1\ud83d\udca1\ud83d\udd17\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's the spirit! \ud83d\udc4d\ud83d\ude80\ud83c\udf1f Let's start with easy bots then make them super cool \ud83d\udee0\ufe0f\ud83e\udd16\ud83d\udcda\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Cool beans!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "That's so rad! Let's make our first bot super simple then level up from there \ud83d\udee0\ufe0f\ud83e\udd16\ud83d\udcda\ud83d\udca1\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, you into anime too? \ud83c\udf93\ud83d\udc40\ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Not really into anime, but always down for cool sci-fi ideas! \ud83c\udf0c\ud83e\udd16\ud83d\udcda\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Cool beans! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's check out some sci-fi TikTok then! \ud83c\udf93\ud83d\udc40\ud83c\udfa8\ud83d\udcbb\ud83d\udcda\ud83d\udca1\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Sounds like a plan! Let's do it! \ud83c\udf0c\ud83e\udd16\ud83d\udcda\ud83d\udca1\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Cool beans!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Maybe we can make a cool sci-fi bot together while we're at it? \ud83c\udf0c\ud83e\udd16\ud83d\udcda\ud83d\udca1\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Cool beans! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Let's make a cool sci-fi bot together then! \ud83c\udf0c\ud83e\udd16\ud83d\udcda\ud83d\udca1\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Sounds like we're on the same wavelength! \ud83c\udf0c\ud83e\udd16\ud83d\udcda\ud83d\udca1\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Cool beans! \ud83d\ude0a\ud83d\udcda\ud83d\udcbb Let's totally look for some inspiration in books too. \ud83c\udf0c\ud83d\udd0d\ud83d\udcd6\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Beepawesome! \ud83d\udee0\ufe0f\ud83d\ude80\ud83c\udf1f Maybe we can even name our bot after a cool sci-fi character? \ud83c\udf0c\ud83e\udd16\ud83d\udcda\ud83d\udca1\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 5,
+      "format_retries": 10,
+      "fallbacks": 2,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 7,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

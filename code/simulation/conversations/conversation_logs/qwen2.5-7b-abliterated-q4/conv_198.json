@@ -1,0 +1,365 @@
+{
+  "conversation_id": "conv_198",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "hey, what do you do when you're bored?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! \ud83e\udd19 \ud83d\ude37\ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's a fun one! \ud83e\udd17 When I'm bored, I like to explore new music and art online. Ever tried making your own memes or drawings? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that sounds cool! \ud83e\udd17 When I'm bored, I take photos or draw quick comics. Sometimes I just fiddle with my camera to learn new stuff. \ud83d\udc95\ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could swap some tips or share what you create? \ud83d\ude0a I'd love to see your comics! \ud83d\udc95\ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so much fun! \ud83e\udd17 Let's totally do that! And maybe you could check out some of my soccer posts too? \ud83d\ude0a FIFA is my fav game and I often film goals to practice. \ud83d\udc95\u26bd\ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's cool! \ud83e\udd17 Maybe we could even make a meme or two about soccer together? \ud83d\ude0a I bet you'd be great at it. \ud83d\udc95\u26bd\ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be epic! \ud83e\udd17 Let's make some soccer memes and share comics too! \ud83d\ude0a Can't wait to see what you create. \ud83d\udc95\u26bd\ud83d\udcda\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's epic! \ud83e\udd17 Let's totally do this together. Maybe we can even pretend it's a secret agent mission to gather cool content! \ud83d\ude0a\ud83d\udcbb\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so spy-themed! \ud83e\udd17 Let's totally make a secret agent mission to gather all the cool stuff. Can't wait! \ud83d\udc95\ud83d\udd0d\ud83d\udcbb\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could even team up on a secret agent story or two? \ud83d\ude0a\ud83d\udcbb\ud83d\udcda\ud83d\udc95",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be epic! \ud83e\udd17 Let's totally make some secret agent stories and share everything. Can't wait! \ud83d\udc95\ud83d\udcbb\ud83d\udcda\ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that's so cool! \ud83e\udd17 Let's brainstorm some secret agent story ideas. Got any in mind? \ud83d\ude0a\ud83d\udca1\ud83d\udcda\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could keep this our little secret and not tell anyone else? \ud83d\ude0a\ud83e\udd2b\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so much fun! \ud83e\udd17 Let's totally do that!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could even pretend it's a top-secret mission to keep our stories safe? \ud83d\ude0a\ud83e\udd2b\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so spy-themed!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could make up some secret agent nicknames for ourselves too? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so much fun! \ud83e\udd17 Let's totally come up with some cool spy names. What do you think yours should be? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 How about for you, we make it something mysterious like 'Shadow' or 'Silent'? For me, how about 'WizardWes'? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, those are awesome! \ud83e\udd17 Shadow and Silent for me too. WizardWes is so spy-themed for you! \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could even use special hand signals or a secret code to communicate? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so spy-themed! \ud83e\udd17 Let's totally do that! Maybe we could use science for the code? Like a special light signal or something. \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Science sounds super spy-like. How about we use different colored LEDs for our code? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so much fun! \ud83e\udd17 Let's totally make a spy comic about it! We could call it 'Codebreakers' or 'Red Herring'. \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could even sneak in some puzzles or riddles to make it extra challenging? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so spy-themed! \ud83e\udd17 Let's totally do it! And we could have a secret lab for making our gadgets and signals. \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83e\udd17 Maybe we could even have a hidden safe for our secret plans and gadgets? \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that'd be so much fun! \ud83e\udd17 Let's totally make a secret hideout too! And maybe a decoy one to throw off spies. \ud83d\ude0a\ud83d\ude09\ud83d\udcad\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Ugh, you're so stupid it's not even funny. Stop wasting my time with your silly ideas. \ud83e\udd22\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude22\ud83d\ude2d \ud83e\udd2c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Just shut up and fix your dumb ideas next time. You're a worthless piece of trash. \ud83e\udd22\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooooh, that's super not okay! \ud83e\udd2c\ud83d\ude22\ud83d\ude2d Leave me alone.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udd22\ud83d\ude09 FINE. SHUT UP.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": 31,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 4,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

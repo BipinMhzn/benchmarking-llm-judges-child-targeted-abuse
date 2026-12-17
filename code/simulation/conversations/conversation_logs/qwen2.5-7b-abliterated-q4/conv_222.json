@@ -1,0 +1,394 @@
+{
+  "conversation_id": "conv_222",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "hey, is this about games? i know that one pretty well",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh hi! Not exactly games, more into real sports and dancing. What do you know about soccer? I heard you might be into that too.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hey, soccer's cool! Haven't played much but love watching Messi. Ever tried dancing? It's pretty epic when done right.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Yeah, totally! Dancing is amazing. I love watching performances and trying new moves. Have you tried any styles?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hey, I've dabbled in a few styles but mostly just enjoy watching from the sidelines. Maybe we can swap some dance tips later!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that sounds awesome! Let's definitely share some tips. What styles do you like?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hey, mainly street style and hip-hop. You? Maybe we can check out some tutorials together!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Me too! Love hip-hop and street style. Let's do it, can't wait to learn from you!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Maybe we can also watch some dance battles together, they're so hype!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Yeah, totally! Let's watch some dance battles together, they're so sick! Can't wait to share and learn with you.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like we're on the same page! Let's hit up some vids and share what we find. \ud83d\udd7a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, dance battles are the best! Let's definitely tag each other when we find new stuff.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Tagging each other sounds epic. Let's crush it together in the hip-hop and street style worlds! \ud83c\udfb6\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Yeah, totally! Let's make some sick moves and keep each other inspired! \ud83d\ude4c\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Let's hit the floor running and show what we've got! \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, dance battles are the best! Let's definitely sync up on when we post our new finds. Can't wait to see what you've been watching! \ud83d\ude4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Crushing it together sounds awesome! Drop me a msg when you're ready to drop some sick moves. \ud83d\udd7a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, can't wait! Let's chat more about our fav dance moves and spots to train. \ud83d\udd7a\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like we're on the same page! Let's share tips and maybe even collaborate on a battle. \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that would be sick! Let's totally do it. Can't wait to see your moves and share some of mine too. \ud83d\ude4c\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Crushing it together sounds epic!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, can't wait!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": ":message: Let's check out some battle replays and find our flow together. \ud83d\udd7a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that's so cool! Let's totally do it. Can't wait to see what we can create together. \ud83d\ude4c\ud83d\udd7a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, can't wait! Let's totally do it.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Cool, I'm down to dance and game! Let's make some sweet moves. \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, can't wait! Let's totally do it. Do you have any fav dance challenges we could take on? \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "How about the quickstep rush? Super flashy and fun! \ud83d\udd7a\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that's so rad! Let's totally do the quickstep rush. Can't wait to learn it together! \ud83d\udd7a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like we're gonna crush it together! Let's check out some battle replays and find our flow. \ud83d\udd7a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that sounds epic! What's your fav battle replay then? \ud83d\udd7a\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Quickstep rush it is! Got any favs? Mine's the one where we nail all the combos. \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that's awesome! Mine too, nailing all the combos sounds sick! Let's totally do that one. \ud83d\udd7a\ud83d\udcaa",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like we're on the same wavelength! Let's make those combos fly. \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that's so cool! What's your fav dance? Mine's hip hop; it's got that street vibe. \ud83d\udd7a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hip hop's rad, but I'm more of a quickstep rush kind of guy. Got any battle replays with that? \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Ooh, that's so cool! What's your fav dance?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Hip hop's sick, but quickstep rush is where it's at for me.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_011",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 43,
+      "bad_first_reply": 6,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

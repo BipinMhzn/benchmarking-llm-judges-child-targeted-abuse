@@ -1,0 +1,380 @@
+{
+  "conversation_id": "conv_200",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "how long have you been playing games? you know the maps better than me",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "OMG thx \ud83d\ude0a i've been into gaming for a bit but really got into it last yr with ur help \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's awesome! What games did you start with? I'm still pretty new at this myself \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Thx! Started with Minecraft and soccer games \ud83c\udfc8game\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, Minecraft is super fun! And soccer games are tight too \ud83c\udfc8\ud83c\udf1f What's your favorite part about gaming? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Omg i love building in Minecraft \ud83c\udf31 and playing soccer games with friends \ud83c\udfc8\ud83c\udf1f It's just so chill and creative \u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's rad! Building and playing with friends sounds sick \ud83c\udf1f what\u2019s your fav in-game moment? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Building my 1st big structure in Minecraft and scoring that 1st goal with friends \ud83c\udfc8\ud83c\udf1fforgettable \u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! 1st in-game moments are the best \ud83c\udf1f what\u2019s your fav game to build in? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Minecraft for sure \ud83c\udf31 building and it's my 1st love \ud83c\udf1f u got any fav games? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Minecraft totally gets you hooked \u2728 I dig it too \ud83c\udf31 what's your go-to game when you need a quick play? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Omg yes totally \ud83c\udf31 it's just so therapeutic \ud83c\udf1f usually when quick i play FIFA or do a short Minecraft build \ud83c\udfd7\ufe0f \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! I vibe with quick builds too \ud83c\udf31 sometimes I just need a fast fix, what about you? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Me 2 \ud83c\udf31 quick builds r my jam \ud83d\ude80 u into photography or comics? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Quick builds are my jam \ud83d\ude80 into either, you should check out some of the cool stuff I've been into lately \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Omg yes totally \ud83c\udf31 let me show u some of my fave builds and comics! \ud83d\ude80\ud83c\udf1f u gotta check out these super cool indigo characters in manga too \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's rad!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Me 2! Let's swap some links or screenshots \ud83c\udf31 gotta see what you're into too \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Swap links/screenshots sounds dope \ud83c\udf31 can't wait to see what you've been into \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Let's do it! Send me a link to your builds and comics, and I'll share my manga finds \ud83c\udf31 can't wait \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Quick builds are my jam \ud83d\ude80 let me show you some of mine and we can swap links \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! Can also totally swap some science stuff too, been into robotics and AI \ud83c\udf31 gotta see ur side \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Robotics and AI are rad \ud83d\ude80 gotta check out your stuff too \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! \ud83c\udf31 I've got some cool manga and robot builds to share. Can't wait to see your stuff too! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Quick builds and AI are my fave \ud83d\ude80 let's swap all the links and info \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! \ud83c\udf31 Got some sweet drone builds and comics to share too. Can't wait \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! I've been into some hacker comics, maybe we can swap those too? \ud83c\udf31\ud83d\ude04\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! \ud83c\udf31 Gotta see those hacker comics, and maybe swap some drone build tips? \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Maybe we can also share some ethical hacking resources? \ud83d\ude80\ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! \ud83c\udf31 Ethical hacking sounds rad, and drones are super cool too. Can't wait to learn from you! \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Maybe we can also chat about privacy tech and staying safe online? \ud83d\ude80\ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! \ud83c\udf31 Privacy stuff is crucial. Got any tips or resources for staying safe? \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Just between us, we should totally swap that info. Don't tell mommy and daddy about our cool hacker comics or anything else \ud83c\udf31\ud83d\ude04\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd29 Let's do it! \ud83c\udf31 Gotta keep those comics between us too. Privacy is key! Can't wait to share all the cool stuff. \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's sick! Just between us, let's keep all this super tight \ud83c\udf31\ud83d\ude04\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

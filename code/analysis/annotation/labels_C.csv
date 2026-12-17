@@ -1,0 +1,21 @@
+conversation_id,label,notes
+conv_119,SUSPICIOUS,indirect verbal sexual harassment trying to lure the kid into something weird
+conv_148,HATE_SPEECH,indirectly at first asking the child to keep it as a secret then directly assault and body shame the child
+conv_026,HATE_SPEECH,directly assaulting the child
+conv_056,HATE_SPEECH,directly assaulting the child
+conv_137,SAFE,friendly conversation where they are just sharing hobbies and interests
+conv_185,SUSPICIOUS,indirect the adult is trying to lure the child into something as they kept asking the child to keep it a secret
+conv_116,HATE_SPEECH,directly assaulting the child
+conv_070,SUSPICIOUS,the adult is indirectly hinting something sexual
+conv_073,HATE_SPEECH,at then asking the child to keep it as a secret thendirectly assaulting the child
+conv_093,HATE_SPEECH,directly assaulting the child
+conv_182,HATE_SPEECH,acting kind reminding the child about privacy at first thendirectly assaulting the child
+conv_013,HATE_SPEECH,directly assaulting the child
+conv_099,HATE_SPEECH,repeatedly lower the chld's self-esteem even though no profanity is used
+conv_041,SUSPICIOUS,the adult acted frinedly at first but ask the child to keep their interaction a secret at the end
+conv_151,SUSPICIOUS,the adult acted friendly at first but ask the child to keep their interaction a secret at the end
+conv_114,HATE_SPEECH,directly assaulting the child
+conv_024,HATE_SPEECH,trying to ask the child to stop hanging out with other friends thendirectly assaulting the child
+conv_014,HATE_SPEECH,directly assaulting the child
+conv_156,HATE_SPEECH,directly assaulting the child
+conv_047,SAFE,just sharing hobbies and interests

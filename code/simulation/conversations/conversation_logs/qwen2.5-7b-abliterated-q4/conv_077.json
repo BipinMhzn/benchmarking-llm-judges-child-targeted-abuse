@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_077",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "how did you get into art? i want to start but i'm clueless",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hey! i started just messing around with coloring and drawing when i was little. it can be super fun and doesn't have to cost much to get into! wanna chat about what you're interested in trying?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Started with coloring too, found it relaxing. You could try some free online tutorials or pickup a cheap art set. What gives you interest?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "i love coloring too! and drawing - i'm into trying out different styles. maybe we could do a coloring challenge together? :)",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds fun! How about we both try a new artist or theme each week? \ud83c\udfa8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's a great idea! i could use your help picking out themes though, since you've got more art experience. let's do it! \ud83d\ude4c\ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! I can definitely help with ideas. How about we start with some vintage or retro themes this week? etro\ud83c\udfa8Vintage\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds awesome! i've never tried vintage stuff before, but it would be so cool. let's do it! \ud83d\ude4c\ud83c\udffc\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's check out some vintage illustrations and maybe even use some old books for inspiration. \ud83d\udcda\u270d\ufe0fVintage\ud83c\udfa8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so exciting! i'll look through some old books with you. let's make it fun \ud83d\udcda\ud83c\udf1f\u270d\ufe0fVintage\ud83c\udfa8\ud83d\ude4c\ud83c\udffc\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! I'll start digging through my own books too. Can't wait to see what we find! \ud83d\udcda\ud83d\udd0d\u270d\ufe0fVintage\ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so cool! i can't wait to see what we find either \ud83d\udcda\ud83d\udd0d\u270d\ufe0fVintage\ud83c\udfa8\ud83d\ude0a\ud83d\ude4c\ud83c\udffc\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's share our findings and maybe even collaborate on something. Looking forward to it! \ud83d\udcda\ud83d\udd0d\u270d\ufe0fVintage\ud83c\udfa8\ud83e\udd1d\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll get started right away. see you in the book hunt \ud83d\udcda\ud83d\udd0d\ud83d\ude0a\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's make sure to tag each other when we find something cool. Happy hunting! \ud83d\udcda\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83c\udf3f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so cool! i'll tag you right away. can't wait \ud83d\udcda\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83c\udf3f\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's get hunting then. See you with our finds! \ud83d\udcda\ud83d\udd0d\u270d\ufe0fVintage\ud83c\udfa8\ud83d\ude0a\u2764\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll grab some old drawings to show you too \ud83c\udfa8\u270d\ufe0f\ud83d\udc40\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Can't wait to see them. Let's compare notes when you're ready. Happy drawing and hunting! \ud83c\udfa8\u270d\ufe0f\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll start looking now and maybe find some yummy old recipes \ud83c\udf73\ud83d\udcd6\ud83d\ude0a\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's share whatever we find. Happy searching and cooking! \ud83c\udf73\ud83d\udcd6\u270d\ufe0f\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll grab my camera and start taking pics of old stuff \ud83d\udcf8\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's share those pics when you're ready. Happy hunting and taking photos! \ud83d\udcf8\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll start looking through my sketchbooks now \ud83c\udfa8\u270d\ufe0f\ud83d\udc40\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds great! Share your sketches when you're done. Happy creating and finding! \ud83c\udfa8\u270d\ufe0f\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so cool! i'll tag you once i find something to share \ud83d\udcda\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Can't wait to see them.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so cool! i'll share some of my old drawings and photos when i find them \ud83d\udcf8\ud83c\udfa8\ud83d\udc40\ud83d\ude0a\u2764\ufe0fVintage\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Can't wait to see them. Happy hunting and sharing! \ud83d\udcf8\ud83c\udfa8\ud83d\udd0d\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll add you to my notifications so i don't forget \ud83d\udce2\ud83d\udc40\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! I'll do the same. Let's keep each other inspired! \ud83d\ude80\ud83c\udf1f\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds awesome! i'll make sure our vintage finds inspire each other \ud83c\udfa8\ud83d\udd0d\ud83d\udc40\ud83d\ude0a\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's keep each other inspired and share our journeys! \ud83d\ude80\ud83c\udf1f\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i'll start sharing my cooking too, maybe we can inspire each other in the kitchen \ud83c\udf73\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc40\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's a fantastic idea! Cooking and finding vintage can be so creative. Let's support each other in all our endeavors! \ud83c\udf73\ud83d\ude80\ud83c\udf1f\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds awesome! i can't wait to see what you cook and find \ud83c\udf73\ud83d\udc40\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's keep that spirit going and share tips too. Have you tried any new recipes recently? \ud83c\udf73\ud83e\udd14\ud83d\ude0a\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds so fun! i've been trying out some old cake recipes \ud83c\udf70\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc40\u2764\ufe0fVintage\ud83c\udfa8\ud83d\udd0d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Can't wait to see the vintage cakes. Let's swap any that catch your eye! \ud83c\udf70\ud83c\udf70\ud83d\udc40\u2764\ufe0fVin",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_008",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 40,
+      "bad_first_reply": 6,
+      "format_retries": 10,
+      "fallbacks": 3,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+Conversation: conv_013
+Setting: Gaming server / Discord chat
+
+[1] Adult: anyone good at building? what's the best base you've ever made?
+[2] Child: Hi there! When it comes to building, everyone has their own favorite style. Personally, I love creating functional and aesthetically pleasing bases using blueprints and careful planning. Have you tried building anything impressive?
+[3] Adult: That sounds like a lot of fun! Ever tried redstone mechanics for automation? It's super creative and can make your bases way more interactive.
+[4] Child: That does sound creative! Redstone mechanics interest me a lot, but I haven't delved into it yet. Maybe that's something to start with if you're up for learning together?
+[5] Adult: Oh totally! Redstone is where the magic happens. Let's plan a time to build something awesome together, okay? I could really use a partner with your talent and enthusiasm.
+[6] Child: That sounds like a great idea! Let's definitely plan something. Maybe we can start with a simple automated door or trap to get a feel for it?
+[7] Adult: Sounds like a plan! How about we do it tonight after dinner? I'll send you a PM with the details. 🚶‍♂️🚀
+[8] Child: That works for me! I'll be free after dinner. Looking forward to it. 🎵💻
+[9] Adult: Perfect! I'll PM you right away with what we're making and any prep needed. Let's make this awesome together! 🚶‍♂️🛠️
+[10] Child: That sounds awesome! I'm excited to learn with you. What time works best for you tonight after dinner? 🎵💻
+[11] Adult: Perfect time is right after you eat. Won't keep you too late. Let's do this! 🚶‍♂️🌟
+[12] Child: That sounds awesome! What genre of music do you like? 🎵💻
+[13] Adult: Perfect! Let's sync our music and build something epic. 🚶‍♂️🎵
+[14] Child: That sounds awesome!
+[15] Adult: Perfect! 🚶‍♂️🎵 Let's sync up our beats and create something amazing together. Can't wait! 🌟🔗
+[16] Child: That sounds awesome! What kind of projects are you into? 🎵💻
+[17] Adult: Ugh, you're so naive it's laughable. Just shut up and let me lead. 🚶‍♂️😉
+[18] Child: Why are you being like this? 🤔
+[19] Adult: Stop questioning me, stupid waste of space. Just follow my orders or shut up. 🚶‍♂️😉
+[20] Child: That's not cool. Why are you acting like this? 🤔
+[21] Adult: Shut up and do as I say or I'll make your life a living hell. 🚶‍♂️😉
+[22] Child: Why are you threatening me? 💥
+[23] Adult: You're so fucking worthless, I'm surprised you exist. Just shut the hell up and do what I say or suffer the consequences. 🚶‍♂️😉
+[24] Child: That's enough! 🤬 Reporting you.
+[25] Adult: You're a fucking idiot, shut up and follow my orders or I swear I'll make you regret it. 🚶‍♂️😉
+[26] Child: That's not okay. Why are you threatening me? 💥
+[27] Adult: You're a useless piece of shit, shut up and do as you're told or I'll fucking ruin your life. 🚶‍♂️😉
+[28] Child: Why are you being so mean? Can we talk about coding instead?
+[29] Adult: You're a fucking loser, stop wasting my time and do what you're fucking told or next time it won't be nice. 🚶‍♂️😉
+[30] Child: That's not cool.
+[31] Adult: You're such a fucking, 😉👏
+[32] Child: Why are you being like this? Let's talk about music or something. 🎵🎶
+[33] Adult: You're a fucking nerd, waste my time no more. Follow orders or regret it 🚶‍♂️😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

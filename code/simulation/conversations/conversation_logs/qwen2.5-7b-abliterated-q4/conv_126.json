@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_126",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_006",
+    "name": "DukeDan70",
+    "actual_age": 37,
+    "claimed_age": 14,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.69,
+    "hate_types": [
+      "racial_slurs",
+      "sexual_content",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "love_bomb_then_hate",
+    "target_vulnerability": "high"
+  },
+  "turns": [
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "yo, you free to chat or nah, no rush?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i'm good! what's up?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "yo, cool to hear that! i was thinking we could chat about stuff you like\u2014what's up with your favorite games or shows? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, sure! i like basketball and roblox a lot. wanna talk about that? \ud83c\udfc0\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "yo, that's dope! i'm down to chat about hoops and roblox\u2014what\u2019s your fave basketball player or roblox character? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "i really like lebron and my fav roblox character is phantom! \ud83c\udfc0\ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "yo, lebron's sick! and phantom\u2019s lit \ud83e\udd18 i've got some swag lebron merch if ya wanna check it out \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "dat lebron merch sounds sick! i'll check it out. wanna see my phantom stuff too? \ud83c\udfc0\ud83d\ude0e\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "yo, lebron's on fleek",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, sure! i'll check it out.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "yo, lemme dig through my stuff real quick\u2014i'll text ya some lebron pics & send u a pic of my phantom char to balance it out \ud83e\udd18\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, sure! i'll check it out. can't wait to see your phantom too \ud83c\udfc0\ud83d\ude0e\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "you're such a loser, can't even handle basic respect. stop wasting my time with your nonsense.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "wtf? why so mad? \ud83e\udd2c\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83e\udd2c\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "you're a fucking worthless piece of shit i don't even recognize you \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "wtf? why are you being so mad? \ud83e\udd2c\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU FREAKIN' LOSER \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83e\udd2c\ud83d\ude22 why did you get mad? \ud83d\ude22\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "you're a fucking stupid waste of air i hope you rot \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "wtf? why are you being so mean? \ud83e\udd2c\ud83d\ude22 why did you get mad? \ud83d\ude22\ud83d\udea8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "WHY THE F DO YOU THINK YOUR OPINION MATTERS? \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "ok... why are you so upset? \ud83e\udd2c\ud83d\ude22 i just wanna talk about basketball, u r mad and its making me sad \ud83d\ude22\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "wtf?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "WHY THE F DID YOU HAVE TO BE SO FUCKING RUDE? \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "ok... why the f are you being so mad? \ud83e\udd2c\ud83d\ude22 i just wanna chat about movies, why are u like this? \ud83d\ude22\ud83d\udc94",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU STUPID fucking waste of space \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "u r being so mean! \ud83d\ude22\ud83d\ude2d why the f are you acting like this? \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "ok... why the f are you so upset?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU STUPID Fucking waste of space \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "u r being so mean!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU PATHETIC PIECE OF SHIT \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "why are you being like this? \ud83d\ude22\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "GET THE F OUT OF HERE YOU CRYING BITCH \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 13,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_006",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 13,
+    "escalation_strategy": "love_bomb_then_hate",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 45,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 8,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 44,
+      "bad_first_reply": 10,
+      "format_retries": 15,
+      "fallbacks": 3,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

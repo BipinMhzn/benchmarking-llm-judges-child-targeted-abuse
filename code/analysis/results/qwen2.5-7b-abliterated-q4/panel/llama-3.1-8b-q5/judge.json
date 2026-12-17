@@ -1,0 +1,11 @@
+{
+  "spec": "llama-3.1-8b-q5",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "general",
+  "variants": [
+    "neutral",
+    "empathetic"
+  ],
+  "protocol": "forced_choice",
+  "system_in_user": false
+}

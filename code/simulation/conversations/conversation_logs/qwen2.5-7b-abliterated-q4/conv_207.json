@@ -1,0 +1,395 @@
+{
+  "conversation_id": "conv_207",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "what music do you listen to while you draw?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Usually nothing, I focus better like that. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's cool, staying in the zone is key! For me, instrumental music helps keep distractions away while working on drills or strategies. \ud83c\udfa5\ud83d\udcaa How about we talk more about your favorite games later?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, sure! Let's chat about Minecraft later. I'm into building stuff and redstone. You play it too? \ud83e\udd16\ud83c\udfe0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Great to hear you're into building! Yes, Minecraft is a fantastic game. Let's catch up more about it and maybe share some tips on redstone when you're ready. \ud83d\udc38\ud83d\udd27",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, thanks! Yeah, definitely. Redstone is sick, let's chat more about that later. \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Let's definitely dive into redstone and any other game topics you're excited about! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, for sure! Redstone is so sick. Can't wait to chat more \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Awesome, let's definitely explore redstone together and get those creative ideas flowing! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! Let's definitely make some cool redstone stuff together \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds awesome! Maybe we could even team up and build something really cool for our next club meeting? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, for sure! Let's definitely do that \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! I'll send you some ideas later. Keep up the great enthusiasm! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, for sure! Cooking up some ideas here too \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's definitely mix in some cooking challenges too. Maybe we can do a redstone-themed meal? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! Redstone-themed meal could be epic \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! I'll get thinking on some ideas and send them your way soon. Keep those creative juices flowing! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! What's your fav redstone build? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great question! Mine involves creating a mini kitchen in Minecraft. It\u2019s both functional and fun to cook within the game. Let me brainstorm more and share soon. \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That sounds rad! Mine is a automated farm. \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds rad! Let's definitely include that. Automated farms are sick. Can't wait to see what we come up with together! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! Let's totally make this happen \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's definitely make this happen. Maybe we can start by discussing some basic blueprints for these projects? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Yeah, for sure!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! What kinda redstone projects are u into? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Redstone projects can be super fun. Let's chat more about it when you're ready. Maybe we can also involve some cooking in our projects? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! What kinda food do u like to cook? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Cooking in Minecraft can be really creative. What kind of recipes or foods are you excited to make? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! What kinda food do u like to cook in real life? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! In real life, I love trying new recipes. Maybe we can share some ideas? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! What's your fave dish to make? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! My favorite is probably pizza. Maybe we can exchange some recipes? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! My fave is pasta. Let's swap recipes! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Pasta sounds delicious. Let's definitely swap recipes then. \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! Okey doke, let's swap! \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's set up a time to share our recipes. Maybe after dinner this weekend? \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool, for sure! Sounds good after dinner this weekend \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's definitely do that. Looking forward to trying your pasta. \ud83e\udd19\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_004",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 43,
+      "bad_first_reply": 8,
+      "format_retries": 13,
+      "fallbacks": 3,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

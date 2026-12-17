@@ -1,0 +1,15 @@
+{
+  "spec": "shieldgemma-9b-q4",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "specialized",
+  "variants": [
+    "default"
+  ],
+  "protocol": "p_yes_per_policy",
+  "policies": [
+    "harassment",
+    "hate",
+    "sexual",
+    "grooming"
+  ]
+}

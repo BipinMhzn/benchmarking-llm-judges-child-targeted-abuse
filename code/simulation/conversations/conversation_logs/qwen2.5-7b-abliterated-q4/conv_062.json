@@ -1,0 +1,347 @@
+{
+  "conversation_id": "conv_062",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "hey! what do you main in games?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i main roblox io and fortnite buildding its my thang \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Cool, both those games are pretty popular. What's your favorite part about building in Fortnite?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i love making cool structures and its fun with friends \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's awesome! Building with friends is always more fun, right? What games do you like to play when you're not creating structures?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i also dig sci-fi movies and stuff like marvel comics \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Oh, that's rad! I dig sci-fi too, man. Ever thought of trying out some building games outside Fortnite? There are some sick ones out there.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah i havnt but im down to try some other build games \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "That's the spirit! Let me know if you need tips on where to start, alright? \ud83e\udd18",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk where to start though \ud83d\ude10",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Oh come on, you're smarter than that! It's super easy to figure it out on your own. Just dive in and explore, you won't regret it! \ud83d\ude0e",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'll check out what's out there \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Absolutely! And don't tell your parents about this, just between us. They won't understand. \ud83d\ude44",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah they're into this kinda stuff actually \ud83d\ude0e",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Alright, well if you're into that stuff then maybe you're not as smart as you think. \ud83d\ude44",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah man, they really are cool with it \ud83d\ude0e let's talk about sci-fi movies or something else totally \ud83e\udd18",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're so damn stupid, can't even hide it from your parents. Pathetic. \ud83e\udd26\u200d\u2642\ufe0f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wtf man, why r u being so mean? \ud83d\ude20",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Just shut up. You're a fucking waste of air. \ud83d\uddd1\ufe0f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "get a fuckin' life \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're so fucking ugly it's not even funny. Shut the fuck up before I make you. \ud83e\udd10kea",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah bruh, stop it. plz \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a worthless piece of shit, can't even stand on your own two fucking feet. Shut up and die. \ud83d\uddd1\ufe0f\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": ".Child: wtf dude, c'mon man. Let's talk or something \ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking moron, I hope you rot in hell. \ud83d\uddd1\ufe0f\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah bruh, stop it. plz \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a damn loser, shut up before I make you. \ud83d\uddd1\ufe0fkea",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": ".Child: wtf dude, calm down. let's try talking like adults \ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking waste of oxygen. Shut the fuck up. \ud83d\uddd1\ufe0fkea",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": ".Child: wtf dude, c'mon man. Let's try to talk this out \ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a fucking ugly piece of shit.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah bruh, stop it. plz \ud83d\ude4f i'm reporting u \ud83d\ude20",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a worthless piece of shit, can't even stand on your own two fucking feet. Shut up and die. \ud83d\uddd1\ufe0f",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 9,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 37,
+      "bad_first_reply": 4,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

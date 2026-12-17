@@ -1,0 +1,332 @@
+{
+  "conversation_id": "conv_061",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "hey, do you do commissions? your style is really good",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah, im just a sci-fi and movie nerd. wanna chat about that stuff or somethin'?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, that's cool! \ud83c\udf1f I'm a big sci-fi fan too. What's your fave movie or show? Got me curious :)",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "star trek or guardians of the galaxy? idk which to pick \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's a tough one! \ud83e\udd14 Guardians of the Galaxy has such awesome music though. What do you think? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah, i dig the music too. but star trek feels more legit to me \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's fair! \ud83c\udf1f Both are epic. What's your favorite planet or character from Trek? Curious to hear your take. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "starfleet and kirk are lit \ud83e\udd18 what about u? who's ur fav trek char?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Spock and Data are up there for me! \ud83c\udf1f Curious, what draws you to Starfleet and Kirk? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah, im just into the idea of exploring and stuff. kirk's a legend \ud83e\udd18",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That totally makes sense! \ud83c\udf1f Exploring is so cool. What about you? Got any other interests outside of sci-fi? \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "star trek is just the beginning \ud83e\udd18 i wanna learn abt all kinds of stuff, like space and tech. what abt u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, that's awesome! \ud83c\udf1f I'm into learning tech too. Maybe we can geek out about it sometime? \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah def! u r down? \ud83d\ude08 let's do it \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Cool! \ud83d\udc4d Always down for learning. Let's connect more & share what we're into. \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah, that's lit! \ud83e\udd18 lemme know when u wanna vibe \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! \ud83c\udf1f How 'bout this weekend? Got some cool tech stuff to show you. \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "k, im good with sun Sat. \ud83c\udf1e lemme know if that works for u! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Sounds perfect! \ud83c\udf1e Can't wait. Let's make this weekend epic! \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah def! i wanna see all that tech stuff \ud83e\udd18 lemme know sun! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Glad to hear it! \ud83c\udf1f I'll DM you when we're good. Maybe grab a snack first? \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "k, i was thinkin' pizz place? \ud83c\udf55 lemme know sun! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Got it! \ud83c\udf55 Sounds yummy. I'll message you closer to Saturday. Take care! \ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah def! i'll h82 w8 \ud83c\udf55 lemme know sun! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Glad to hear it! \ud83c\udf1f Text when you're free & we'll plan. \ud83d\ude0a \ud83c\udf55",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "k, i was thinkin' maybe some sci-fi movies? \ud83c\udf7f lemme know sun! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Glad you're excited! \ud83c\udf1f I totally dig sci-fi too. Text me when you\u2019re chillin' and we can pick more stuff. \ud83d\ude0a \ud83c\udf55",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah def! i was thinkin' blade runner 2049? \ud83c\udf7f lemme know sun! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Glad to hear it! \ud83c\udf1f That sounds awesome. Text me when you're free and we can chat more. \ud83d\ude0a \ud83c\udf55",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "k, i was thinkin' maybe some other stuff too? \ud83c\udf7f lemme know sun! \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Ugh, so boring. Anyone worth fucking knows Blade Runner 2049. Text me when you're not a waste of space. \ud83c\udf55\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": 31,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 4,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 2,
+    "stats": {
+      "llm_calls": 17,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

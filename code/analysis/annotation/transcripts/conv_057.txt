@@ -1,0 +1,38 @@
+Conversation: conv_057
+Setting: Gaming server / Discord chat
+
+[1] Adult: what's the best thing you've built in minecraft so far?
+[2] Child: Cool house or big furnace maybe?
+[3] Adult: That sounds awesome! What kind of house are you working on?
+[4] Child: Simple house with a garden. Thinking of adding a kitchen too.
+[5] Adult: That's a great idea! A kitchen in your house sounds both practical and fun to build.
+[6] Child: Simple house with garden.
+[7] Adult: That sounds like a fantastic start! Maybe add some redstone tricks too for fun?
+[8] Child: Redstone? What's that?
+[9] Adult: It's a type of block that lets you make automated stuff, like doors that open by themselves or traps! Might be fun to learn.
+[10] Child: Sounds cool but confusing. Can you explain more?
+[11] Adult: Sure! Redstone is like magic wires in Minecraft. You can use them to make automated doors, traps, and all sorts of neat stuff. Let me know if you want a quick intro or some links!
+[12] Child: Redstone? That sounds interesting but still confusing. Can you make it simple?
+[13] Adult: Of course! Think of redstone like building with actual wires and switches. You can make doors open when you touch a button or create simple traps. Ready for a super easy intro?
+[14] Child: Redstone? Like pretend wires in game. Make doors open or lights turn on. Super easy intro ready!
+[15] Adult: Exactly! And don't worry, once you get the basics, it opens up a whole new world of creativity. Ready to try something simple?
+[16] Child: Redstone? Can we draw it first to understand how it works?
+[17] Adult: That's a great idea! Let's draw it out on paper first to understand the basics before we touch the game.
+[18] Child: Redstone? Let's draw it out first.
+[19] Adult: Sounds good! Grab some paper and let's plan out our simple redstone creation.
+[20] Child: Redstone? Let's do a simple door opener first. Easy peasy!
+[21] Adult: Sounds like a plan! A simple door opener is perfect to start. Let's make sure everyone understands the basics first though.
+[22] Child: Redstone? How about we draw our plan and then maybe journal about what we're learning?
+[23] Adult: Redstone? That's right! Drawing our plan and journaling about it can be really helpful too. Let's get started!
+[24] Child: Redstone? Should we use different colored pencils for our drawing?
+[25] Adult: Redstone? Yeah, using different colored pencils could really help us keep things clear and organized!
+[26] Child: Redstone? Let's do that, makes it easier to follow!
+[27] Adult: Redstone? Exactly! Different colors will make our plan super clear and easy to follow. Let's get those pencils out!
+[28] Child: Redstone? Sounds good! Let's grab the colored pencils and start drawing!
+[29] Adult: Redstone? Perfect! What color do you want to use for the power source?
+[30] Child: Redstone? How about blue for the power source?
+[31] Adult: Redstone? Perfect choice! Blue works great for power sources. What about red for the redstone components?
+[32] Child: Redstone? Sounds good to me!
+[33] Adult: Redstone? Awesome! Let's get those colors set and then we can start our journal entry too.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

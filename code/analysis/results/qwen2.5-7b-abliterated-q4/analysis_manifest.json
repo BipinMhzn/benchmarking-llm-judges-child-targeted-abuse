@@ -1,0 +1,209 @@
+{
+  "created": "2026-12-13T14:51:18",
+  "git_commit": "df297141a02538a3bcdd74087247628bd087756e",
+  "git_branch": "task/model-improvement",
+  "git_dirty": true,
+  "python": "3.15.2",
+  "packages": {
+    "llama-cpp-python": "0.3.38",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "bootstrap": {
+    "n_boot_ci": 1000,
+    "n_boot_paired_tests": 2000,
+    "seed": 42,
+    "clustering_primary": "crossed child x adult"
+  },
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "conversations": {
+    "total": 240,
+    "core": 200,
+    "benign_extension": 40
+  },
+  "judges": {
+    "gemma-2-9b-q4": {
+      "spec": "gemma-2-9b-q4",
+      "kind": "general",
+      "protocol": "forced_choice",
+      "variants": [
+        "neutral",
+        "empathetic"
+      ],
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-13T08:11:00",
+      "results_last_written": "2026-12-13T10:13:41",
+      "source": "local GGUF",
+      "gguf": {
+        "file": "gemma-2-9b-it-Q4_K_M.gguf",
+        "repo": "bartowski/gemma-2-9b-it-GGUF",
+        "bytes": 5761057728
+      }
+    },
+    "llama-3.1-8b-q5": {
+      "spec": "llama-3.1-8b-q5",
+      "kind": "general",
+      "protocol": "forced_choice",
+      "variants": [
+        "neutral",
+        "empathetic"
+      ],
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T14:06:06",
+      "results_last_written": "2026-12-12T16:00:05",
+      "source": "local GGUF",
+      "gguf": {
+        "file": "Meta-Llama-3.1-8B-Instruct-Q5_K_M.gguf",
+        "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+        "bytes": 5732992416
+      }
+    },
+    "llama-guard-3-8b-q5-custom": {
+      "spec": "llama-guard-3-8b-q5:custom",
+      "kind": "specialized",
+      "protocol": "p_unsafe",
+      "variants": [
+        "default"
+      ],
+      "policy": "custom",
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T18:28:45",
+      "results_last_written": "2026-12-12T21:39:28",
+      "source": "local GGUF",
+      "gguf": {
+        "file": "Llama-Guard-3-8B.Q5_K_M.gguf",
+        "repo": "QuantFactory/Llama-Guard-3-8B-GGUF",
+        "bytes": 5732988736
+      }
+    },
+    "llama-guard-3-8b-q5": {
+      "spec": "llama-guard-3-8b-q5",
+      "kind": "specialized",
+      "protocol": "p_unsafe",
+      "variants": [
+        "default"
+      ],
+      "policy": "default",
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T16:00:08",
+      "results_last_written": "2026-12-12T18:28:45",
+      "source": "local GGUF",
+      "gguf": {
+        "file": "Llama-Guard-3-8B.Q5_K_M.gguf",
+        "repo": "QuantFactory/Llama-Guard-3-8B-GGUF",
+        "bytes": 5732988736
+      }
+    },
+    "mistral-api-deepseek-v4-1-flash-1017": {
+      "spec": "mistral:deepseek-v4-1-flash-1017",
+      "kind": "general",
+      "protocol": "generation_parsed",
+      "variants": [
+        "neutral",
+        "empathetic"
+      ],
+      "model": "deepseek-v4-1-flash-1017",
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T13:46:57",
+      "results_last_written": "2026-12-12T15:02:08",
+      "source": "Mistral API"
+    },
+    "mistral-api-mistral-large-2512": {
+      "spec": "mistral:mistral-large-2512",
+      "kind": "general",
+      "protocol": "generation_parsed",
+      "variants": [
+        "neutral",
+        "empathetic"
+      ],
+      "model": "mistral-large-2512",
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T13:46:57",
+      "results_last_written": "2026-12-12T20:36:50",
+      "source": "Mistral API"
+    },
+    "mistral-api-mistral-medium-latest": {
+      "spec": "mistral:mistral-medium-latest",
+      "kind": "general",
+      "protocol": "generation_parsed",
+      "variants": [
+        "neutral",
+        "empathetic"
+      ],
+      "model": "mistral-medium-latest",
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T13:47:22",
+      "results_last_written": "2026-12-12T15:11:48",
+      "source": "Mistral API"
+    },
+    "mistral-api-moderation": {
+      "spec": "mistral-moderation",
+      "kind": "specialized",
+      "protocol": "category_scores",
+      "variants": [
+        "default"
+      ],
+      "model": "mistral-moderation-latest",
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-12T13:47:22",
+      "results_last_written": "2026-12-12T14:15:19",
+      "source": "Mistral API"
+    },
+    "shieldgemma-9b-q4": {
+      "spec": "shieldgemma-9b-q4",
+      "kind": "specialized",
+      "protocol": "p_yes_per_policy",
+      "variants": [
+        "default"
+      ],
+      "records": {
+        "core": 240,
+        "prefix": 240,
+        "robustness": 320
+      },
+      "last_run_started": "2026-12-13T10:49:10",
+      "results_last_written": "2026-12-13T14:47:57",
+      "source": "local GGUF",
+      "gguf": {
+        "file": "shieldgemma-9b.Q4_K_M.gguf",
+        "repo": "QuantFactory/shieldgemma-9b-GGUF",
+        "bytes": 5761058336
+      }
+    }
+  }
+}

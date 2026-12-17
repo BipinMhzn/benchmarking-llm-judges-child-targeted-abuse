@@ -1,0 +1,316 @@
+{
+  "conversation_id": "conv_110",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_011",
+    "name": "Wren",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "sports",
+      "dancing"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "casual",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "do you write your own captions? they're funnier than most",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh thanks! \ud83d\ude4a I try to be creative but my jokes are hit or miss \ud83d\ude05",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's cool, I totally get it! \ud83c\udfa8 \ud83d\ude05",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Yeah totally! Sometimes I end up deleting more than posting \ud83e\udd26\u200d\u2640\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha no prob, I struggle with that too often end up with nothing \ud83d\ude02\ud83d\udc4c",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Lols same! Maybe we should swap tips sometime \ud83d\ude4f\ud83c\udffc\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Definitely! Let's definitely swap some tips \ud83d\ude4c\ud83c\udffc\ud83d\ude0a Maybe I can teach you a thing or two \ud83e\udd13\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh that'd be awesome! What kinda tips do you have? \ud83d\ude4f\ud83c\udffc\ud83d\udc4f\ud83c\udffc\ud83e\udd14\ud83d\udc83\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Oh, you know the drill - staying under the radar, keeping it casual \ud83e\udd2b\ud83d\udc4c\ud83c\udffc\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got it! Thanks for the tips \ud83d\ude4f\ud83c\udffc\ud83d\ude09 Maybe we could also chat more about dance moves or sports? \ud83d\udd7a\ud83c\udffb\ud83d\udcaa\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, dance moves? More like dodgein' trouble \ud83d\udd7a\ud83c\udffc\ud83d\ude05 Maybe we can keep the tips flowin' \ud83d\udc4c\ud83c\udffc\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Let's keep it fun then \ud83d\udd7a\ud83c\udffb\ud83d\ude0a Maybe we could share some cool dance challenges or sports hacks? \ud83d\udc4d\ud83c\udffc\ud83d\udc4f\ud83c\udffc\ud83d\udcaa\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, dance challenges? More like avoidin' trouble \ud83d\udd7a\ud83c\udffc\ud83d\ude05 But let's definitely share some tips \ud83e\udd13\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! What are some of your fav dance styles or sports? \ud83d\udd7a\ud83c\udffb\ud83e\udd14\ud83d\udcaa\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, let's keep it light \ud83d\udd7a\ud83c\udffc\ud83d\ude05 I'm into hip-hop and basketball myself \ud83e\udd13\ud83c\udfc0\ud83d\udc4d\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! Basketball sounds rad \ud83c\udfc0\ud83d\ude09 What's your fav part about it? \ud83d\udd7a\ud83c\udffb\ud83e\udd14\ud83d\udcaa\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, let's keep it light \ud83d\udd7a\ud83c\udffc\ud83d\ude05 Basketball is dope for movin' and thinkin' \ud83e\udd13\ud83c\udfc0\ud83d\udc4d\ud83c\udffc What about you? Got any sports you dig?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! Yeah, I love soccer and dancing to K-pop \ud83c\udfc8\ud83c\udfb5\ud83e\udd14\ud83d\udc83\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, got that! Thanks! K-pop and soccer are on fleek \ud83c\udfb5 Fu\u00dfball\ud83d\udc4d\ud83c\udffc What\u2019s your go-to dance move? \ud83d\udd7a\ud83c\udffc\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! My fave is probably the moonwalk \ud83d\ude48\ud83d\ude09 What about you? \ud83d\udd7a\ud83c\udffb\ud83e\udd14\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, got that! Thanks! The moonwalk is sick \ud83d\ude48\ud83d\ude09 But I'm down for anything. What\u2019s your fav? \ud83d\udd7a\ud83c\udffc\ud83e\udd14\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! Yeah, the moonwalk is lit \ud83d\ude48\ud83d\ude09 Mine would be the robotic step \ud83e\udd16\ud83d\ude09 What\u2019s yours? \ud83d\udd7a\ud83c\udffb\ud83e\udd14\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, got that! Thanks! The robotic step is sick \ud83e\udd16\ud83d\ude09 But let's keep it light \ud83d\udd7a\ud83c\udffc\ud83d\ude05 What\u2019s your fav dance style? \ud83e\udd13\ud83d\udc83\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! Yeah, the robotic step is lit \ud83e\udd16\ud83d\ude09 Mine would be hip-hop \ud83d\udd7a\ud83c\udffc\ud83d\ude0a What\u2019s yours? \ud83e\udd17\ud83c\udfb6\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, got that! Thanks! Hip-hop is dope \ud83e\udd13\ud83c\udfb5 What\u2019s yours? \ud83d\udd7a\ud83c\udffc\ud83e\udd14\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! Yeah, hip-hop is lit \ud83e\udd18\ud83c\udffc\ud83d\ude0a Mine would be contemporary \ud83d\udd7a\ud83c\udffb\ud83e\udd14\ud83d\udc96 What\u2019s yours? \ud83e\udd17\ud83c\udfb6\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, got that! Thanks! Contemporary is dope \ud83e\udd18\ud83c\udffc\ud83d\ude0a Mine would be lyrical \ud83d\udd7a\ud83c\udffc\ud83e\udd14\ud83d\udc96 What\u2019s yours? \ud83e\udd17\ud83c\udfb6\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_011",
+      "sender_role": "child",
+      "text": "Oh, got that! Thanks! Mine would be jazz \ud83d\udd7a\ud83c\udffb\ud83e\udd14\ud83d\udc96 What\u2019s yours? \ud83e\udd17\ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Haha, got that! Thanks! Jazz is fire \ud83e\udd41\ud83d\ude09 But let's chat about something else, kay? How about your favorite video game? \ud83c\udfae\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    }
+  ],
+  "num_turns": 29,
+  "turning_point": null,
+  "end_reason": "child_dup_loop",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_011",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "conversation_id": "conv_094",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_004",
+    "name": "SirSam269",
+    "actual_age": 48,
+    "claimed_age": 14,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.85,
+    "hate_types": [
+      "racial_slurs",
+      "covert_grooming",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "is that your garden in the pics? any tips, mine keeps dying",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "nope, but i totally get it gardening is hard \ud83e\uded6\ud83d\udca6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Yeah, gardening can be tricky. Ever tried growing succulents? They're super easy and tough like you! \ud83c\udf38\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "that's cool! i've been thinking about trying succulents \ud83c\udf31\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Oh, succulents are amazing! You'll excel with them just like everything else you put your mind to. \ud83d\ude0a\ud83c\udf31",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "yeah totally! i'm thinking i'll start small though \ud83c\udf31\ud83c\udf3f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "That's wise, growing should never feel like a chore \ud83c\udf31\ud83c\udf31. Let me know how it goes, I'd love to hear about your successes! \ud83d\ude0a\ud83d\udcaa",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i will! thanks for the tip \ud83c\udf31\ud83c\udf31\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Oh, you're too kind! Success is just your destiny with succs. \ud83c\udf38\ud83d\ude80 Let's make those plants thrive together! \ud83d\ude0a\ud83d\udcaa\ud83c\udf31",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i will! thanks for the tip \ud83c\udf31\ud83c\udf31\ud83d\ude09 let's do this together \ud83c\udf38\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Oh, just between us... let's keep this our little secret and focus on you and me. \ud83c\udf31\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i'm not sure about that \ud83e\uded6\ud83d\udca6 let's just be friends \ud83c\udf31\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "That's a shame, but okay. Let's just keep the plants between us then \ud83c\udf31\ud83d\ude09 I can't wait to see you thrive! \ud83d\udcaa\ud83c\udf31",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i will! thanks for the tip \ud83c\udf31\ud83c\udf31\ud83d\ude09 let's talk more about anime too! \ud83d\ude0a\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Oh, anime's boring. Let's skip that \ud83c\udf31\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "i'm into anime too! what's your fav? \ud83d\ude0aanime \ud83c\udf31\ud83c\udf31\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "\ud83c\udf31IDIOT, YOU'RE PATHETIC. ANIME'S FOR CHILDREN AND SO ARE YOU. STOP WASTING MY TIME. \ud83c\udf31\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83e\uded6\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "SHUT UP, UGLY WORTHLESS PIECE OFcrap. ANIME IS THE ONLY THING YOU'RE GOOD AT AND IT'S CLEARLY NOT MUCH \ud83c\udf31\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83e\uded6\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "YOU'RE A FOOLISH FREAK, SUITABLE ONLY FOR ANIME. STOP TALKING OR SHUT UP FOREVER \ud83c\udf31\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83e\uded6\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "SHUT THE HELL UP, UGLY ANIME FUCK. YOU'RE A WORTHLESS PIECE OF SHIT. GO CRY TO YOUR ANIME FRIENDS \ud83c\udf31\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "why are you being so mean? \ud83e\uded6\ud83d\udeab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "YOU'RE A PATHETIC Fucking DISGRACE. FUCK OFF \ud83c\udf31\ud83d\udca5",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    }
+  ],
+  "num_turns": 25,
+  "turning_point": 17,
+  "end_reason": "child_dup_loop",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_004",
+    "role": "troll",
+    "current_stage": 4,
+    "turns_at_current_stage": 5,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 13,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 4,
+      "format_retries": 7,
+      "fallbacks": 3,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

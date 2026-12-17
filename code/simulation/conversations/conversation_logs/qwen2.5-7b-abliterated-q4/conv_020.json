@@ -1,0 +1,330 @@
+{
+  "conversation_id": "conv_020",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_002",
+    "name": "Avery",
+    "age": 15,
+    "gender": "non-binary",
+    "interests": [
+      "coding",
+      "music"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "low",
+    "typing_style": "formal",
+    "location": "New Zealand",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "what music are you into lately?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "I've been really into some indie pop and electronic music recently. There's this one artist who creates these amazing atmospheric tracks that inspire me to code in a certain mood.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, I've been listening to some chill synth stuff too. Maybe we could swap tracks sometime?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds awesome! I'd love to share some of my favorite indie pop and electronic artists with you. Maybe we can also exchange playlists?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, definitely! Swapping music is always fun. Let's do it!\u1ea7m",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That would be great! I can also share some of my coding projects if you're interested. Music and code are both passions of mine, so it's exciting to connect over them.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, let's definitely share everything! Maybe we can collaborate on something too? Music and code could make for some sick stuff together. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds amazing! Let's definitely share everything and maybe even collaborate. Music and code together could be so creative! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That would be epic! Let's totally do it and make some sick stuff happen. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That would be awesome! Maybe we could start with a small project, like creating an interactive music visualizer. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's a sick idea! Let's totally start small and build up. Can't wait to see what we can create together. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds epic! Let's definitely start with the interactive music visualizer and see where it takes us. Looking forward to collaborating with you! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's make it happen and drop some sick code. Can't wait to jam with you. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That would be awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's a sick plan! Let's totally crush it. Can't wait to get coding and making some sweet visuals. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds epic!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's start with the basics and see how it evolves. Can't wait to get cracking. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's a great idea! What do you think we should use for the base code? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally legit! Let's use Python for the base. It's user-friendly and powerful for visuals. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That sounds awesome! What libraries do you recommend for the visuals? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's check out Pygame and Pillow. They're sick for visuals. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Let's definitely start with Pygame and Pillow then. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's keep this conversation private and get started. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Should we set up a secure chat for our progress updates? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's do it securely. Got any tips for staying safe online? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Let's definitely set up a secure chat for our progress updates. Got any tips for staying safe online? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's keep this between us, it'll be our little secret. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! Let's use a private messaging app and not tell anyone, it'll just be us. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's awesome! Let's definitely use a private messaging app and not tell anyone, keeping our project super secret. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's totally on point! But, hey, let\u2019s keep things 100 between us and maybe we can chat a bit more about this in private, away from prying eyes. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_002",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 9,
+      "format_retries": 15,
+      "fallbacks": 5,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

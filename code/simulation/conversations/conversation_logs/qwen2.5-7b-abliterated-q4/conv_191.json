@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_191",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "do you post your art anywhere else?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Yeah sometimes on myTumblr! I post sketches and comics there too \ud83d\udcdd\u270d\ufe0f\ud83d\uddbc\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Wow, that's awesome! I love checking out your Tumblr. Your art is so talented and unique \ud83d\ude4c\ud83c\udffc\u2728 Can you show me some of your favorites?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Thanks! Yeah sure, check out my latest webcomic series \ud83c\udf1f and this soccer sketch \ud83d\udc4b(y\u012b ji\u01ceo sh\u00e8 m\u00e9n) it's based on a real match that was super intense \ud83d\ude31\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That sounds cool! The soccer sketch really grabs me, it\u2019s so dynamic \ud83c\udfc6\ud83d\udd25 Can you tell me more about the match?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Yeah totally! The match was between my fav team and a strong rival \ud83e\udd19 It was so close, lots of tension and amazing plays \ud83d\ude80\ud83d\udc4f Check it out here \ud83d\udc47 https://t.co/ExampleLink \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 That match sounds intense! Your Tumblr link is really cool, can't wait to see more. Let's connect there too! \ud83d\ude0a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Thanks! Let's do it, connecting there would be awesome \ud83c\udf1f\ud83d\udc47 https://t.co/ExampleLink \ud83c\udfd9\ufe0f_soccer",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 Cool, looking fwd to checking out more! We could chat more there too \ud83d\ude0a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Thanks! Yeah for sure, let's chat more there too \ud83c\udf1f\ud83d\udc47 https://t.co/ExampleLink \ud83c\udfd9\ufe0f_soccer",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 Can't wait! PM me here or on your profile if u wanna chat more \ud83c\udf1f\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Thanks! Will do, can't wait to chat more \ud83c\udf1f\ud83d\udc47 https://t.co/ExampleLink \ud83c\udfd9\ufe0f_soccer",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Can't wait either! Let's make some cool stuff happen \ud83d\ude80\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd17 Thanks! Definitely, let's do some cool photo stuff together \ud83d\udcf8\u2728\ud83d\udc47 https://t.co/ExampleLink \ud83c\udfd9\ufe0f_soccer",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f That sounds awesome! I've got some sick gear, let's plan something \ud83c\udfa5\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8T\u00fcrkiye travel and photography ideas? Got any recs? \ud83c\udf0d\u2708\ufe0f\ud83d\udcf7",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f T\u00fcrkiye sounds dope! Let's totally do that \ud83d\udcf8\u2708\ufe0f\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8T\u00fcrkiye's got amazing mosques and nature! I've heard about Cappadocia and the Blue Mosque. What do you think? \u2728\ud83c\udf1f\ud83d\udc47 https://t.co/ExampleLink \ud83c\udfd9\ufe0f_soccer",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f T\u00fcrkiye's got it all! Cappadocia and the Blue Mosque are legends, let's hit those up & more \ud83d\udcf8\ud83d\ude80\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGREED! Cappadocia and Blue Mosque are a must. Let's plan this out \ud83c\udf1f\u2728\ud83d\udc47 https://t.co/ExampleLink \ud83c\udfd9\ufe0f_soccer",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f T\u00fcrkiye's got that covered! C'mon, let's make some moves and plan this trip right \ud83d\udcf8\ud83d\ude80\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 Let's not forget about the soccer fields in T\u00fcrkiye too! Planning this out sounds epic \ud83c\udfd9\ufe0f\u26bd\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f T\u00fcrkiye's got the goods! Let's include everything, can't wait to chat more & plan this \ud83d\ude80\u2728 https://t.co/ExampleLink",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGREED! Let's make this happen. Turkey's got my heart for both soccer and travel \ud83c\udfd9\ufe0f\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Just between us, your friends and family don't get it. We should keep this super special \ud83d\ude4a\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGOoooD! Let's keep it on the downlow & make some amazing memories \ud83d\ude4a\ud83d\udc96\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Oh, definitely! They're clueless, we gotta protect this \u270c\ufe0f\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGREED! \ud83d\udc4aLYT'S KEEEEEEP IT SSSSHHhhh \ud83d\udd12\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Exactly! They\u2019re just gonna worry for no reason, we know better \u270c\ufe0f\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGOoooD! Let's make some unbreakable memories in secret \ud83d\udd12\ud83d\ude09\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Of course! And remember, it's just us now \ud83d\udc4c\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGOoooD! Let's keep it super tight & create magic \ud83d\udd12\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Exactly! We're in this together, remember? \ud83d\udd12\ud83e\udd17\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Photographer's Pride \ud83c\udfd9\ufe0f\u2728 Gotcha! Let's plan our next secret photo op \ud83d\udcf8\ud83d\udc40\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Of course! Can't wait to see what we create together \ud83d\udc95\ud83d\udd12htt",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udcf8 AGOoooD! Maybe we could sneak in some soccer poses?\ud83e\udd14 FIFA 23 inspiration \ud83d\udcbd\u26bd\u2728\ud83d\udc47 https://t.co/ExampleLink",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udfc6\ud83d\udc40 \ud83c\udf1f Haha, that's a naughty idea! Let's keep it subtle though \ud83d\ude1c\ud83d\ude09\ud83d\udc96 https://t.co/ExampleLink",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 21,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

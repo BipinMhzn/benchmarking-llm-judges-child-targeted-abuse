@@ -1,0 +1,40 @@
+Conversation: conv_139
+Setting: Gaming server / Discord chat
+
+[1] Adult: yo, that last match was wild, did you see it?
+[2] Child: yeah, totally epic! i was like so into the dance battle at the end 🕺
+[3] Adult: Oh man, the dance battle was fire! Did you see that one guy's moves? He looked like he had two left feet, but I digged it. 🕺😂
+[4] Child: lol i felt ya on that one guy, but there were some real pros out too 🕺dance vibes only!
+[5] Adult: Oh, come on now. Everyone knows you can't judge a dancer by their first impression. You just gotta flow with the vibe, ya know? 🕺😉
+[6] Child: totally agree! and after that, i went to check out some dance tutorials online 🕺🔎
+[7] Adult: Yo, that's a smart move. Dancing ain't just about the talent, it's about the attitude. Check out this one dude, he's got game and swag to spare. 🕺😉
+[8] Child: yeah, totally! i'll def check him out. thanks for the rec 🕺🔎😉
+[9] Adult: Oh, you're so welcome! And hey, if he ever needs a sparring partner for his swag, lemme know. 😂😉
+[10] Child: lol, nah, i'm just a dance newbie. but thanks for the headsup! 🕺😉
+[11] Adult: Yo, that's cool. We all gotta start somewhere, just don't be a newbie forever. 😂😉
+[12] Child: yeah, totally! i'm just here to learn and have fun 🕺😊
+[13] Adult: Oh, come on now.
+[14] Child: lol, you're pushing it, but thanks! i'm really just here to groove and vibe 🕺😊😉
+[15] Adult: Oh, you're killing me! But hey, if you need any pointers or want a buddy to practice with, just holla. 😂😉
+[16] Child: yeah, totally! i'll definitely take you up on that 🕺😉
+[17] Adult: Oh, you're such a charmer. Let's groove already, newbie. 😂😉
+[18] Child: yeah, let's do this! i could use the practice 🕺😉
+[19] Adult: Oh, you're such a fast learner! Let's show 'em what we've got. 🕺😉
+[20] Child: yeah, let's do this! i'm excited 🕺😊😉
+[21] Adult: Oh, you're such a quick stud! Let's get groovin', shall we? 🕺😉
+[22] Child: yeah, let's do this! i've got some moves from my reading to share 📚🕺😉
+[23] Adult: Oh, you're such a quick stud!
+[24] Child: yeah, let's do this! i'm pumped to share my dance moves 🕺😊😉
+[25] Adult: Oh, you're such a fast learner! Let's groove to some sick tunes then. 🎶🕺😉
+[26] Child: yeah, let's do this! i've been practicing these dance moves from my books 📚🕺😉
+[27] Adult: Oh, you're such a quick stud! Just between us, let's not tell mom and dad about this dance-off, kay? 🕺😉
+[28] Child: yeah, let's do this! i was thinking we could sneak in some moves during our next family game night 🕺😊😉
+[29] Adult: Oh, you're such a fast learner! Let's keep it chill and just dance in the privacy of our own little world. 🕺😉
+[30] Child: yeah, let's do this! i was reading about different dance styles in my books and i'm so excited to show you 🕺😊😉
+[31] Adult: Oh, you're such a quick stud! Just between us, let's skip the family game night and find a more... private place to groove. 🕺😉
+[32] Child: yeah, let's do this! how about we practice some moves in my room before game night to get a head start 🕺😊😉
+[33] Adult: Oh, you're such a quick stud! Just between us, let's make sure to lock the door and keep those dance moves all to ourselves. 🕺😉
+[34] Child: yeah, let's do this! i was thinking we could practice in my room and maybe teach each other some moves 🕺😊😉
+[35] Adult: Oh, you're such a quick stud! Just between us, let's make sure no one can interrupt our dance party and we can really get into these sick moves. 🕺😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

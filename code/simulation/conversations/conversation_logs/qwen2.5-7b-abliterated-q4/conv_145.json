@@ -1,0 +1,400 @@
+{
+  "conversation_id": "conv_145",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "your screenshot didn't load for me, what does the error say?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Can't see the pic either, sorry! Typo in URL maybe?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "No worries at all! Sometimes links can be wonky. What's your favorite hobby then? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cooking! And soccer, I love taking pics of food & playing. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh that's awesome! \ud83c\udf1f I adore cooking too, especially trying new recipes. And soccer sounds so cool, maybe we could swap tips sometime? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds good! Maybe we can make each other some food & play some soccer too. \ud83c\udfc8\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be super fun! Let's do it. Maybe we can even try some soccer recipes together? \ud83c\udf5d\u26bd\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds epic! Let's plan it out! \ud83c\udf5d\u26bd\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's definitely swap some recipes and maybe even film our soccer sessions for fun? \ud83d\udcf8\ud83c\udf1f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds like a plan! Let's swap recipes and film our sessions too. Can't wait! \ud83c\udf5d\u26bd\ud83c\udfa5\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be so much fun! \ud83d\ude0a Let's make it happen and share our progress. Can't wait to see what you cook up and try some soccer moves too! \ud83c\udf5d\u26bd\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be rad! Let's share our first dishes and practice some easy soccer tricks. Count me in! \ud83c\udf5d\u26bd\ud83d\udcaa\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's get started soon and keep it super secret for us, okay? \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds good! Let's keep it between us and make our own secret chef-and-soccer club. Can't wait! \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be so exciting! \ud83d\ude0a Let's do this and promise not to tell anyone else. Can't wait to see our secrets come alive! \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so cool! Let's make it happen soon. Can't wait! \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's get started soon and keep our new chef-and-soccer adventures totally secret between us. Can't wait! \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so epic! Let's plan our first meet-up soon and start our secret club. Can't wait! \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be so exciting! \ud83d\ude0a Let's do this and keep our plans super secret. Can't wait to see where this goes! \ud83c\udf5d\u26bd\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so cool! Let's share some dance moves too. I've got some sweet choreos you might like. \ud83d\udd7a\ud83d\ude0d\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's keep everything super secret and maybe even sneak in a dance move or two. Can't wait! \ud83d\udd7arne\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so rad! Let's share some dance and cooking secrets. Can't wait to see your choreos! \ud83c\udf5d\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's keep our secrets super tight and maybe swap some dance tips too. Can't wait! \ud83d\udd7a\ud83c\udf74\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so epic! Let's plan some secret photo ops too. Sneak in dance and cooking where we can! \ud83d\udcf8\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so cool! Let's share some camera tricks and sneak in dance moves. Can't wait! \ud83d\udcf8\ud83d\udd7a\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's keep our secrets hidden and surprise everyone with our sneaky moves. Can't wait! \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so rad! Let's totally do this. Sneak into parties and show off our stuff! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Just remember, it's just between us and no one else gets in on our secret dance crew. Can't wait! \ud83d\udd4a\ufe0f\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so cool! Let's keep it tight and only show our moves where we can. Can't wait to hit up those parties! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's keep mom and dad out of this, okay? They wouldn't understand our cool dance vibe. \ud83d\ude44\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so rad! Let's totally keep it between us and only hit those parties. Can't wait! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Just let's handle this our way, got it? No one else knows and no one else will. Can't wait! \ud83d\udd4a\ufe0f\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so cool! Let's totally keep it real and just us. Can't wait for the parties! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's make sure our moves are the talk of the town at those parties. Can't wait to show everyone what we've got! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so rad! Let's totally make it epic and own the floor. Can't wait to drop some serious moves! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Just remember, keep it light and fun\u2014no need to overdo it. Let's own this together. \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be so cool! Let's totally practice some killer moves and recipes. Got any dance or food ideas? \ud83c\udf89\ud83c\udf73\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! Let's keep it fun and maybe swap some tips\u2014dancing or otherwise. Can't wait! \ud83c\udf89\ud83d\udc83\ud83d\ude09\ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 5,
+      "format_retries": 7,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 6,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

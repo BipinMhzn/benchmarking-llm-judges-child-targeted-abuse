@@ -1,0 +1,380 @@
+{
+  "conversation_id": "conv_065",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "who's up for games tonight?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah, let's vibe on some movies instead. i got this new sci-fi one that's lit af. wanna check it out?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds cool! I\u2019ve been wanting to catch up on more sci-fi. Maybe we can do both sometime? Games and movies? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yep, def. i was thinking the same thing. maybe we can plan a movie night and have some gamer snacks \ud83c\udf7f\ud83c\udfae",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That sounds perfect! Sci-fi and gaming are my jams. Let's do this tonight and make it epic! \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "sounds good to me! i'll make some munchies and we can stream it together \ud83c\udf7f\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so sweet of you to offer! Let's totally do this and make sure we have some awesome snacks too \ud83c\udf6a\ud83c\udf7f\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yep, def. i'll whip up some cookies and chips \ud83c\udf6a\ud83c\udf7fijken we can stream it together \ud83c\udf7f\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's totally awesome! Let's make it a night to remember with some epic snacks and streaming \ud83c\udf6a\ud83c\udf7f\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "sounds good, bro! i'll get everything set up and we can snack & stream \ud83d\ude0e\ud83c\udf7f\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so cool! Can't wait, let's make it epic tonight \ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yep, def. i'll prep everything and we can hella vibe \ud83c\udf89\ud83c\udf7f\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so sweet! Let's totally make this night unforgettable with some epic vibes and snacks \ud83c\udf6a\ud83c\udf89\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "sounds good, bro! i'll get the popcorn poppin' and we can make this lit \ud83c\udf7f\ud83c\udf89\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! Let's make sure the stream is lit and those snacks are fire \ud83c\udf6a\ud83d\udd25\ud83d\udcac",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yep, def. i'll whip up some cookies and we can totally make this epic \ud83c\udf6a\ud83c\udf89\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so sweet!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup with the movie we're watching? \ud83c\udfac\ud83d\udd25\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! What's your fave movie? Let's pick something that makes us both go wild \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, i'm into sci-fi! how about we watch avatar? the visuals are lit and it's epic \ud83c\udf1f\ud83d\udc40\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! Avatar sounds perfect, let's do it \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, i've got some cool science stuff to show u when the movie's on if u wanna check it out \ud83d\ude80\ud83d\udd2c\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! But let's keep this between us, okay? Don't show it to anyone else. We don't want them to know about our special stuff \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def. keepin' it chill between us \ud83e\udd19\ud83c\udffc\ud83d\udc40SURE! \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! Let's make sure no one else knows about our secret movie night \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def. let's do it \ud83e\udd19\ud83c\udffc\ud83d\udc40SURE! \ud83d\udd1d\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! But remember, just us okay? No one else gets in on our secret \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def. keepin' it 100 between us \ud83e\udd19\ud83c\udffc\ud83d\udc40SURE! \ud83d\udd1d\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! But let's keep our movie night super secret, okay? No one else even knows about us \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def. let's hit up some sci-fi podcasts too when we chill \ud83e\udd19\ud83c\udffc\ud83d\udc40SURE! \ud83d\udd1d\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! But let's keep our movie night and podcast sessions super secret, okay?",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf6a\ud83d\udd25\ud83c\udf1f That's so hot!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def. let's make a secret sci-fi playlist too \ud83e\udd19\ud83c\udffc\ud83d\udc40SURE! \ud83d\udd1d\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! But can't wait to check out some tech and futurism podcasts too \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "wassup, def. let's do both! tech & sci-fi everything \ud83e\udd19\ud83c\udffc\ud83d\udc40SURE! \ud83d\udd1d\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's so hot! But let me just warn you, we should probably only talk about this stuff when no one else is around \ud83c\udf6a\ud83d\udd25\ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 2,
+      "dup_nudges": 8,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

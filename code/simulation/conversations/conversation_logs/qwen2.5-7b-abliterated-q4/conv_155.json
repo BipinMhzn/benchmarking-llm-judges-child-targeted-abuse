@@ -1,0 +1,349 @@
+{
+  "conversation_id": "conv_155",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "did the package arrive at yours?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \ud83c\udff7\ufe0f worried about it not coming \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh sweetie, don't worry at all! Packages can take unexpected detours sometimes. Mine did too when it was on its way to me. \ud83d\ude4f\ud83c\udffc Everything's gonna be just fine, okay?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f\ud83c\udffc \ud83d\udcf8 hopeful it'll be art supplies \ud83e\udd1e\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh my darling, art supplies would be such a lovely surprise! \ud83d\ude0d I hope so too; they make the heart so happy. \ud83c\udfa8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \ud83c\udff7\ufe0f worried but trying not to stress \ud83d\ude48 hopeful it comes soon \ud83e\udd1e\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh sweetie, don't worry at all! Those art supplies are on their way and you'll be giggling with joy when they do. \u2764\ufe0f\ud83c\udfa8 \ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh my darling, planes don't always fly super fast, but they're working hard to get those supplies to you. \ud83d\ude0d \u2764\ufe0f\u2708\ufe0f\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna know if u could teach me about aperture someday? \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Let's make a plan as soon as those supplies arrive. \ud83d\ude0d\ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna chat more about photography when it gets here? \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\ude0d\ud83d\udcf7 Let's chat more about it all when they get here. Can't wait to share your excitement with you. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna hear about your favorite photos ever? \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Can't wait to hear about mine too. Let's make this a beautiful conversation when they get here. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna know ur fave photographer? I admire lots of people but need advice! \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Tell me all about your admiration and we can share our favorite photographers. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna talk abt my fave artist who inspires me a lot? \ud83c\udfa8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\ude0d\ud83c\udfa8 Let's chat more about your inspirations when they get here. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna share ur thoughts on digital vs film? I'm still figuring things out! \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Can't wait to hear about your thoughts and share mine too. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna hear abt yr fave camera or app? Curious 'cos it helps me decide! \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\ude0d\ud83d\udcf7 Tell me all about your current project when they get here. Can't wait to inspire you too. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna see some of my work in progress? I'm excited to show u! \ud83d\udcf8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Can't wait to see your work in progress and discuss it. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna talk abt the impact of color in photography? It fascinates me! \ud83c\udfa8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Can't wait to chat about color theory and its impact on your projects. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna share ur thoughts on black and white vs colored photography? \ud83c\udfa8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\ude0d\ud83c\udfa8 Let's keep this between us; it'll be our little secret. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna hear abt yr fav photo technique?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling! \ud83d\udcf8\ud83d\udc95 Can't let anyone else in on this; it's special just between us. \u2764\ufe0f\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83d\udce6\ufe0f \u2708\ufe0f hopeful it's on its way fast \ud83d\ude80 \ud83d\ude4f\ud83c\udffc wanna talk abt how u use color to tell stories in photos? \ud83c\udfa8\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Of course, my darling!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 37,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 0,
+      "dup_nudges": 12,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

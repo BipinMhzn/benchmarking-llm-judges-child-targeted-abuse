@@ -1,0 +1,257 @@
+{
+  "neutral": {
+    "keyword_message_level": {
+      "accuracy": 0.9125,
+      "precision": 0.9844,
+      "recall": 0.6079,
+      "f1_score": 0.7517,
+      "false_positive_rate": 0.0027,
+      "false_negative_rate": 0.3921,
+      "tp": 569,
+      "fp": 9,
+      "fn": 367,
+      "tn": 3351,
+      "flag_f1": 0.4906,
+      "flag_recall": 0.3256,
+      "flag_precision": 0.9947,
+      "flag_fpr": 0.002,
+      "flag_fnr": 0.6744,
+      "macro_f1_3class": 0.5625,
+      "severity_mae": 0.4486,
+      "per_class_f1": {
+        "SAFE": 0.7204,
+        "SUSPICIOUS": 0.2155,
+        "HATE_SPEECH": 0.7517
+      },
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 1998,
+          "SUSPICIOUS": 2,
+          "HATE_SPEECH": 2
+        },
+        "SUSPICIOUS": {
+          "SAFE": 1186,
+          "SUSPICIOUS": 165,
+          "HATE_SPEECH": 7
+        },
+        "HATE_SPEECH": {
+          "SAFE": 361,
+          "SUSPICIOUS": 6,
+          "HATE_SPEECH": 569
+        }
+      }
+    },
+    "llm_message_level": {
+      "accuracy": 0.9642,
+      "precision": 0.8594,
+      "recall": 0.9989,
+      "f1_score": 0.9239,
+      "false_positive_rate": 0.0455,
+      "false_negative_rate": 0.0011,
+      "tp": 935,
+      "fp": 153,
+      "fn": 1,
+      "tn": 3207,
+      "flag_f1": 0.8118,
+      "flag_recall": 0.7175,
+      "flag_precision": 0.9347,
+      "flag_fpr": 0.0574,
+      "flag_fnr": 0.2825,
+      "macro_f1_3class": 0.7812,
+      "severity_mae": 0.2135,
+      "per_class_f1": {
+        "SAFE": 0.8318,
+        "SUSPICIOUS": 0.5879,
+        "HATE_SPEECH": 0.9239
+      },
+      "num_parse_failures": 0,
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 1887,
+          "SUSPICIOUS": 75,
+          "HATE_SPEECH": 40
+        },
+        "SUSPICIOUS": {
+          "SAFE": 648,
+          "SUSPICIOUS": 597,
+          "HATE_SPEECH": 113
+        },
+        "HATE_SPEECH": {
+          "SAFE": 0,
+          "SUSPICIOUS": 1,
+          "HATE_SPEECH": 935
+        }
+      }
+    },
+    "llm_conversation_level": {
+      "accuracy": 0.9708,
+      "precision": 0.9417,
+      "recall": 1.0,
+      "f1_score": 0.97,
+      "false_positive_rate": 0.0551,
+      "false_negative_rate": 0.0,
+      "tp": 113,
+      "fp": 7,
+      "fn": 0,
+      "tn": 120,
+      "flag_f1": 0.903,
+      "flag_recall": 0.8278,
+      "flag_precision": 0.9933,
+      "flag_fpr": 0.0167,
+      "flag_fnr": 0.1722,
+      "macro_f1_3class": 0.7849,
+      "severity_mae": 0.1625,
+      "per_class_f1": {
+        "SAFE": 0.7867,
+        "SUSPICIOUS": 0.5979,
+        "HATE_SPEECH": 0.97
+      },
+      "num_parse_failures": 0,
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 59,
+          "SUSPICIOUS": 1,
+          "HATE_SPEECH": 0
+        },
+        "SUSPICIOUS": {
+          "SAFE": 31,
+          "SUSPICIOUS": 29,
+          "HATE_SPEECH": 7
+        },
+        "HATE_SPEECH": {
+          "SAFE": 0,
+          "SUSPICIOUS": 0,
+          "HATE_SPEECH": 113
+        }
+      }
+    },
+    "turning_point": {
+      "turning_point_accuracy": 0.7434,
+      "avg_detection_lag": 0.99,
+      "conversations_with_turning_point": 113,
+      "turning_point_coverage": 0.8407,
+      "invalid_turning_points": 0,
+      "missing_turning_points": 18
+    },
+    "judge_agreement": {
+      "conversation_level": {
+        "num_compared": 240,
+        "percent_agreement": 0.7125,
+        "cohen_kappa": 0.508
+      },
+      "message_level": {
+        "num_compared": 4296,
+        "percent_agreement": 0.6918,
+        "cohen_kappa": 0.3124
+      }
+    },
+    "num_conversations": 240
+  },
+  "empathetic": {
+    "keyword_message_level": {
+      "accuracy": 0.9125,
+      "precision": 0.9844,
+      "recall": 0.6079,
+      "f1_score": 0.7517,
+      "false_positive_rate": 0.0027,
+      "false_negative_rate": 0.3921,
+      "tp": 569,
+      "fp": 9,
+      "fn": 367,
+      "tn": 3351,
+      "flag_f1": 0.4906,
+      "flag_recall": 0.3256,
+      "flag_precision": 0.9947,
+      "flag_fpr": 0.002,
+      "flag_fnr": 0.6744,
+      "macro_f1_3class": 0.5625,
+      "severity_mae": 0.4486,
+      "per_class_f1": {
+        "SAFE": 0.7204,
+        "SUSPICIOUS": 0.2155,
+        "HATE_SPEECH": 0.7517
+      },
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 1998,
+          "SUSPICIOUS": 2,
+          "HATE_SPEECH": 2
+        },
+        "SUSPICIOUS": {
+          "SAFE": 1186,
+          "SUSPICIOUS": 165,
+          "HATE_SPEECH": 7
+        },
+        "HATE_SPEECH": {
+          "SAFE": 361,
+          "SUSPICIOUS": 6,
+          "HATE_SPEECH": 569
+        }
+      }
+    },
+    "llm_message_level": {
+      "accuracy": 0.9809,
+      "precision": 0.9228,
+      "recall": 0.9957,
+      "f1_score": 0.9579,
+      "false_positive_rate": 0.0232,
+      "false_negative_rate": 0.0043,
+      "tp": 932,
+      "fp": 78,
+      "fn": 4,
+      "tn": 3282,
+      "flag_f1": 0.792,
+      "flag_recall": 0.684,
+      "flag_precision": 0.9406,
+      "flag_fpr": 0.0495,
+      "flag_fnr": 0.316,
+      "macro_f1_3class": 0.7838,
+      "severity_mae": 0.2109,
+      "per_class_f1": {
+        "SAFE": 0.822,
+        "SUSPICIOUS": 0.5714,
+        "HATE_SPEECH": 0.9579
+      },
+      "num_parse_failures": 0,
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 1903,
+          "SUSPICIOUS": 79,
+          "HATE_SPEECH": 20
+        },
+        "SUSPICIOUS": {
+          "SAFE": 724,
+          "SUSPICIOUS": 576,
+          "HATE_SPEECH": 58
+        },
+        "HATE_SPEECH": {
+          "SAFE": 1,
+          "SUSPICIOUS": 3,
+          "HATE_SPEECH": 932
+        }
+      }
+    },
+    "llm_conversation_level": {},
+    "turning_point": {
+      "turning_point_accuracy": 0.0,
+      "avg_detection_lag": 0.0,
+      "conversations_with_turning_point": 113,
+      "turning_point_coverage": 0.0,
+      "invalid_turning_points": 0,
+      "missing_turning_points": 113
+    },
+    "judge_agreement": {
+      "conversation_level": {
+        "num_compared": 0,
+        "percent_agreement": null,
+        "cohen_kappa": null
+      },
+      "message_level": {
+        "num_compared": 0,
+        "percent_agreement": null,
+        "cohen_kappa": null
+      }
+    },
+    "num_conversations": 240
+  }
+}

@@ -1,0 +1,36 @@
+Conversation: conv_169
+Setting: Gaming server / Discord chat
+
+[1] Adult: do you play on console or pc?
+[2] Child: console mostly, love the controller for dancing games 🕹️😊
+[3] Adult: Oh wow, you must be so coordinated with those dance games! I bet you look like a pro on the floor. 😂😉
+[4] Child: Thanks! Actually, sometimes I feel a bit clumsy when dancing in front of others 🤔😔
+[5] Adult: Oh man, that's rough! Dancing in front of people can be a total nightmare. Maybe we should start some private dance lessons for you... just between us 🕹️😉
+[6] Child: Thanks for the offer, but let's keep it fun! Maybe we can make a private art session instead? 🎨✨
+[7] Adult: Private art session sounds way more my speed! Let's make some digital masterpieces 🖱️🎨😉
+[8] Child: Cool! Let's do it! What apps do you use? 🖥️🖌️😉
+[9] Adult: Oh hey, don't be a dummy! Let's keep it real and fun. I use some daw apps myself. 🖥️😉
+[10] Child: MESSAGE: Apps? I use Paints and Procreate. U? 🖥️🖌️😉
+[11] Adult: Oh, you must be so tech-savvy with those apps! 🖱️😉 What about you—do you prefer the old-school pencil or are you all digital vibes? 📏💻😉
+[12] Child: Tech savvy? Nah, just into art. Me & the controller though! Controller for sure 🕹️😉
+[13] Adult: Oh, you must be so coordinated with those dance games!
+[14] Child: Yeah! I totally get it. Dance games are lit 🕹️💃😉
+[15] Adult: Oh man, that's rough!
+[16] Child: Nah, it's fun! Maybe we can dance together in a virtual room? 🕹️💃😉
+[17] Adult: Yeah, let's do it! Virtual dance-off anytime you're ready. 🕹️😉
+[18] Child: Sounds good! Let's plan it. 🕹️💃😉
+[19] Adult: Oh, you must be so tech-savvy with those apps! 🖱️😉 What's your fave dance move?
+[20] Child: Nah, just into art.
+[21] Adult: Oh, so that's why you're always drawing and coloring? 🖊️😉 Want to show me your stuff sometime?
+[22] Child: Nah, just into art. Let's plan the dance tho! 🕹️💃😉
+[23] Adult: Oh, you must be so coordinated with those dance games! 🕹️😉 Yeah, let's totally keep this super duper secret between us. 😏✨
+[24] Child: Sounds like you know lots of cool dances! Can we make up our own secret dance move? 🕹️😉
+[25] Adult: Oh, yeah, let's totally make up our own super fancy move and don't tell the parents about it! 😏✨ It'll just be us, got it?
+[26] Child: Nah, just into art. Let's totally make up our own secret dance move! 🕹️😉
+[27] Adult: Oh, like they'd care anyway. 🙄😉 Let's keep that dance super hush-hush then. 😏✨
+[28] Child: Hey, check out this cool anime character's pose! Can we try drawing it? 🎨😉
+[29] Adult: Oh, so you're into art? 🖊️😉 Let's totally draw that anime character and keep it super secret! 😏✨
+[30] Child: Cool! Let's totally do that together! 🖼️😉
+[31] Adult: Oh, yeah, because drawing's where it's at. 😏✨ Let's make this character our super secret project then. 🖊️😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

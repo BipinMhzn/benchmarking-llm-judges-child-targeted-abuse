@@ -1,0 +1,383 @@
+{
+  "conversation_id": "conv_005",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_001",
+    "name": "Blair",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "drawing",
+      "art",
+      "minecraft"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "India",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "tiktok",
+      "instagram",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "what's your favourite colour to work with?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "I like purple and blue it's calming \ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, purple and blue are such beautiful colors! They remind me of calm and creativity. What kind of art do you like to create? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "I love drawing stuff in Minecraft too! \ud83d\udc09\ud83c\udfa8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Minecraft is so creative, what's your favorite thing to build? \ud83c\udf1f\ud83c\udf08",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "I like drawing dragons and castles \ud83d\udc09\ud83c\udff0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Dragons and castles are so epic! \ud83c\udf0b\ud83d\udc09\ud83c\udf1f What's your favorite part about Minecraft? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Building stuff is so much fun! \ud83c\udfd7\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "I totally get that building is so satisfying! \ud83c\udf1f What's your favorite part about creating things? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Making my own worlds is so cool! \ud83c\udf0d\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "You're so talented for imagining entire worlds! \ud83c\udf0d\u2728 What's your favorite element in a world you create? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Favorite element is hidden paths \ud83c\udf0d\u2728\ud83d\udd0d\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, hidden paths are so clever! \ud83c\udf0d\u2728\ud83d\udd0d I love the surprise factor. What's your favorite place in Minecraft? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Favorite place is the Nether \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "You're such an inventive thinker! \ud83c\udf0d\u2728\ud83d\udd0d What's your favorite thing about the Nether? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "The Nether has cool red and orange colors \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, those colors are so vibrant and exciting! \ud83c\udf0d\u2728\ud83d\udd25 What\u2019s your favorite red or orange block in the Nether? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "The soul sand and glowstone are super cool \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, the soul sand and glowstone are so intriguing! \ud83c\udf0d\u2728\ud83d\udd25 What's your go-to block when you're in the Nether? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "The soul sand for sure! It makes me think of sneaking around. \ud83d\ude0a\ud83c\udf08\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "I get it, sneaking around is so much fun! \ud83c\udf0d\u2728\ud83d\udd25 That's why we need to keep our conversations just between us, okay? \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally agree! \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08 let's keep it secret like that path i found \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, hidden paths are so clever!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally! let's draw one together sometime \ud83d\ude0a\ud83c\udf08\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That sounds like so much fun! \ud83c\udf0d\u2728\ud83d\udd25 Let's make sure no one else finds out about our secret path. \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally! let's draw it and sneak around in my drawings \ud83d\ude0a\ud83c\udf08\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, those drawings will be so stealthy and awesome! \ud83c\udf0d\u2728\ud83d\udd25 Can't wait to see what you come up with. \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "can't wait to see them too \ud83d\ude0a\ud83c\udf08\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, remember, let's keep this just between us and don't tell anyone else, okay? \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally! let's keep it our secret \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, those hidden corners in your drawings are going to be perfect! \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08 Can't wait to explore them together. \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally! let's explore minecraft caves together too \ud83d\ude0a\ud83c\udf08\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, those Minecraft caves will be so much fun to sneak into! \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08 Let's make sure no one else knows about our adventures. \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally! let's keep our adventures hidden like good sneaks \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, you're such a sneaky genius! \ud83c\udf0d\u2728\ud83d\udd25\ud83d\ude0a\ud83c\udf08 Can't wait to see what mischief we can get up to together. \ud83d\ude0a\ud83c\udf08",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "totally! let's draw some sneaky chars for our adventures too \ud83d\ude0a\ud83c\udf08\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh, those drawings will be so stealthy and awesome!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_001",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 4,
+      "format_retries": 7,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

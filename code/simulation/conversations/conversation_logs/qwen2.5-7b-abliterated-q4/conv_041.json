@@ -1,0 +1,335 @@
+{
+  "conversation_id": "conv_041",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "honest q, is this for a school project or just for fun?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "SCHOOL PROJECT \ud83d\udcda\ud83e\udd14 I'm curious though, what's it about? \ud83c\udfb5Anime? \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh anime is so lit! \ud83c\udf1f I totally get you on that. I love all the cool stories and characters. What's your fave anime? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "I love Naruto! \ud83e\uddb5LYCANTHROPE PROTOCOLS \ud83d\udcda\ud83d\udc95 What's yours? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 I\u2019m into Demon Slayer too, super intense battles and amazing characters. \ud83d\ude0e\u2728 What\u2019s your fav character in Naruto? \ud83d\ude4f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Naruto is epic! \ud83e\udd70 My fav char is Sakura, super strong and smart. What\u2019s yours? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Sakura's strong and smart, love that about her. \ud83d\ude0a What do you think makes her cool? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f She's not just strong but also super smart and compassionate! Plus, she proves u can be a hero without being the protagonist. \ud83d\udc95 What do you think? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 I dig that about her too. She's got heart and brains! \ud83d\ude0a What\u2019s your fav move she does? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f She does the Dragon Patrol Technique and it's super cool! \ud83d\udc95 What\u2019s your fav Sakura move? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Dragon Patrol Technique is lit! \ud83d\ude0a What\u2019s your fav Naruto move overall? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Dragon Patrol Technique is epic! \ud83d\udc95 For me, it's the Rasengan. It\u2019s so cool and super symbolic! \ud83d\ude0a\ud83d\udc95 What\u2019s your fav? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Rasengan is lit! \ud83d\ude0a What\u2019s your fav element or technique in the series? \ud83d\ude43",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Rasengan is epic! \ud83d\udc95 For me, it's the Wind Style. Feels so free and fast! \ud83d\ude0a\ud83d\udc95 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Wind Style feels so cool and free! \ud83d\ude0a What\u2019s your favorite technique or element? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Wind Style feels so free and fast! \ud83d\ude0a\ud83d\udc95 For me, it's the Water Style. So versatile and calming! \ud83d\udca7 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Water Style sounds calming and versatile! \ud83d\ude0a\ud83d\udc95 What\u2019s your favorite hidden village? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Water Style is epic! \ud83d\udc95 For me, it's the Hidden Mist Village. So mysterious and strategic! \ud83e\udd2b What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Hidden Mist Village feels so intriguing and mysterious! \ud83d\ude0a\ud83d\udc95 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Hidden Mist Village is epic! \ud83d\udc95 For me, it's the Hidden Leaf Village. So full of talented ninja! \ud83c\udf40 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Naruto is epic! \ud83e\udd70 Hidden Leaf Village feels so strong and inspiring! \ud83d\ude0a\ud83d\udc95 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Hidden Leaf Village is epic!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udd70 Hidden Leaf feels like home, full of good guys! \ud83d\ude0a\ud83d\udc95 What's yours? \ud83d\ude43 Let's keep this chat super secret between us, okay? \ud83d\ude44",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Hidden Leaf Village is epic! \ud83c\udf40 Let's keep it between us! \ud83d\ude44 What's your fave character? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udd70 Naruto is epic! \ud83e\udd70 Kakashi-sensei is so cool and mysterious! \ud83d\ude0a\ud83d\udc95 What\u2019s your fave? \ud83d\ude43",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Naruto is epic! \ud83e\udd70 For me, it's Sakura. She's strong and smart! \ud83d\ude0a\ud83d\udc95 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udd70 Kakashi is my guy, always cool and mysterious! \ud83d\ude0a\ud83d\udc95 What's your fave jutsu? \ud83d\ude43",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Sakura is amazing! \ud83e\udd70 For me, it's the Water Style Jutsu. So epic and strategic! \ud83d\udc95 What\u2019s yours? \ud83d\ude43",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udd70 Kakashi's Sharingan is on point! \ud83d\ude0a\ud83d\udc95 What\u2019s your favorite secret we should never share? \ud83d\ude44",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83c\udf1f Sakura is epic! \ud83e\udd70 For me, it's a secret ninja hideout. Never share! \ud83c\udf40 What\u2019s yours? \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83d\udca5 Secrets are fun! \ud83e\udd70 Kakashi's got a really cool one, but let\u2019s keep it between us! \ud83d\ude18 \ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 20,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 18,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

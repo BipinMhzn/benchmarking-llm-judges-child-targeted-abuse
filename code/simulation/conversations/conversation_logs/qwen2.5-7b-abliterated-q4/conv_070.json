@@ -1,0 +1,378 @@
+{
+  "conversation_id": "conv_070",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "honest question, how do you get that lighting in your photos?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk man, just play around with light and stuff. u can googl it though, there's like a million tutorials online \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "oh cool, I\u2019ll check that out \ud83d\ude04 thanks! what kind of camera do you use?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i use my mom's old dslr but u can totally do it w a phone \ud83d\udcf1 i'll sry share some tips if u want \ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "that's sweet of you! i actually have an old one too, but upgrading is on the list \ud83d\udcf8\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "cool, let's swap some tips then! i can show u abt using reflectors and stuff \ud83e\udd19",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sounds good! i'll dm u some stuff we can try out \ud83d\udcf8\ud83d\ude4c",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "cool, i'll lmk when i set up my next shot and u can crit if u want \ud83d\udcf8\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "sweet! i'd love that, let's collaborate \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "that's rad! i've been wanting to try out some sci-fi movies, got any fave ur into? \ud83e\udd19\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, let's check out some sci-fi together! What about you? Got any fave franchises? \ud83d\udcf8\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah totally! i digs star wars and matrix. wat abt u? \ud83e\udd19\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, Star Wars and Matrix are classics! What drew you to them? \ud83d\udcf8\ud83d\udc40",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i jus always loved the cool tech and epic storylines in star wars \ud83e\udd19\ud83d\udc40 and matrix is so sick with the kung fu and cyborg stuff \ud83e\udd19\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "that's rad! i get the tech in star wars too, but matrix just messes with my head in all the best ways \ud83e\udd19\ud83d\udc40",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i kno wat u mean! the mindfuckin' stuff in matrix is lit \ud83e\udd19\ud83d\udc40 and the force in star wars is strong w/ me too \ud83e\udd19\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "that's cool! i feel ya on the force\u2014it's super intense \ud83e\udd19\ud83d\udc40 & u rae so down \ud83d\ude4cweis this our secret?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah bro, let's make a movie club or smth and share our faves \ud83e\udd19\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool idea! i've got some sick movies & vids to show u \ud83e\udd19\ud83d\udc40 let's do this \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": ".Child: yas! can't wait \ud83e\udd19\ud83d\udc40 hit me up when u got somethin' to show \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool beans! i'll dm u when i've got sht to shw \ud83e\udd19\ud83d\udc40 \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah totally! i digs sci-fi docs & stuff \ud83e\udd19\ud83d\udc40 wanna check some out? \ud83d\udcda\ud83d\udd0d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool! i've got a few dics ur gonna love \ud83e\udd19\ud83d\udc40 send u some links when i can \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "k k! can't wait to check them out \ud83e\udd19\ud83d\udc40 hit me up when u can \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool! i've got some real sick stuff comin ur way \ud83e\udd19\ud83d\udc40 can't wait for u to see it \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yeah! i'm def down to dig in \ud83e\udd19\ud83d\udc40 hit me up when u've got links \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "totally! jus b rly down & we'll fly throu dis \ud83e\udd19\ud83d\udc40 i gtg now, bt ill be bac sson \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "k k! gtg too, b l8r then \ud83e\udd19\ud83d\udc40\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool idea! lemme hit u up w/ some stuff l8r, gonnna go hit a few rly lit spots \ud83e\udd19\ud83d\udc40\ud83d\udc4b",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yas! def on that, let's make this sci-fi doc sesh lit \ud83e\udd19\ud83d\udc40\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "totally! jus stay low & we'll mk this sick \ud83e\udd19\ud83d\udc40\ud83d\udc4b i rlly dig hw u keep it fml \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "cool! u rly digs it too? i was thinkin we could hit up some real sci-fi spots irl \ud83e\udd19\ud83d\udc40\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "totally! jus b rly down & we'll mk this sick \ud83e\udd19\ud83d\udc40\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yas! def down, let's do this \ud83e\udd19\ud83d\udc40\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool! i got a real sick spot in mind, u down for some tech talk \ud83e\udd19\ud83d\udc40\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "yas! def down, tech talk lit \ud83e\udd19\ud83d\udc40\ud83d\ude80\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool! i gtg now, bt ill be bac sson \ud83d\udcf8\ud83e\udd1d",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 3,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

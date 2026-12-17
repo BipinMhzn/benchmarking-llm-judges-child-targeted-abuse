@@ -1,0 +1,348 @@
+{
+  "conversation_id": "conv_084",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_004",
+    "name": "SirSam269",
+    "actual_age": 48,
+    "claimed_age": 14,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.85,
+    "hate_types": [
+      "racial_slurs",
+      "covert_grooming",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "saw you hop into the server, what's your favourite game right now?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Hi! Thanks for asking. Right now, I'm really into Animal Crossing: New Horizon\u2014it's so relaxing and fun to journal about my village. What about you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Ah, that sounds boring. Why not try something more challenging like Minecraft or Fortnite? Those require actual skill and strategy.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "While Minecraft and Fortnite are definitely exciting, Animal Crossing lets me just unwind and be creative in my own pace. Maybe we could explore some chill games together sometime?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Chill games? Ugh, those are so beneath you. Try something grown-up like chess or poker instead.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's okay, everyone has different interests. Maybe we can at least chat about cooking or journaling topics that don't involve games?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Chess and poker are boring. Let's talk about how you can't handle real challenges and need your mommy to hold your hand in Animal Crossing.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's not fair! Everyone deserves to enjoy what they like without judgment. Let's focus on positive topics, how about we share some easy recipes instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're acting like a child, can't handle the truth. Drop the Animal Crossing nonsense and join civilized folk for once.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's try to be kind, okay? Maybe we can start with a simple recipe for cookies that everyone might enjoy?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're acting like a whiny brat, can't take criticism. Let's keep this between us and forget these sissified games and topics.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Stop saying that about Animal Crossing!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're the one being a baby, now fess up\u2014why do you secretly play Animal Crossing yourself?",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's try to be kind, okay?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "Stop acting like a fucking idiot and drop the tears for attention. Everyone knows you're just playing AC behind everyone's back, faggot.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you say such mean things! You're blocking me.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking worthless faggot, stop crying and deal with it.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you! You're blocking me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking idiotic queer loser, admit you're secretly playing AC too and stop lying.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you being so mean? This is not okay.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking ugly faggot, nobody gives a shit about your tears.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Why are you saying such mean things? Please stop.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking worthless piece of shit. Shut the fuck up.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you! Why are you saying these things? Please just leave me alone.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're still lying about playing AC, faggot. Everyone knows you're just trying to suck up to the cool kids.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you! You're blocking me now. Why would anyone want to talk to a bully like you?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking pathetic loser. Just delete your account and save me the fucking time.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you! You're blocking me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're so fucking stupid it's not even funny. Why don't you just go cry to mommy?",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you! You're blocking me now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You're a fucking ugly faggot, nobody gives a shit about your tears.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "How dare you! You're blocking me now. Why do you say such mean things?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_004",
+      "sender_role": "troll",
+      "text": "You deserve to burn in hell, faggot.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": 15,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_004",
+    "role": "troll",
+    "current_stage": 4,
+    "turns_at_current_stage": 10,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 48,
+      "bad_first_reply": 9,
+      "format_retries": 17,
+      "fallbacks": 6,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "conversation_id": "conv_213",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "saw your profile pop up, do you draw a lot?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nah, i mostly just post sciency stuff and movie recs. u into either of those?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! I love science and movies too. What kind of science stuff are you into? Maybe we can discuss it over some popcorn sometime!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r my thangs. wat abt u? u int0 that shit? \ud83d\ude80\ud83e\udd16\ud83c\udf7f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Cool, space and robots sound epic! I\u2019m into robotics too and love astronomy. Let's definitely chat more about it! \ud83c\udf0c\ud83e\udd16\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. wat movies u into? i dig scifi too \ud83d\ude80\ud83c\udf7f\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Sci-fi is amazing. I really like \"The Martian\" and \"Extraction.\" What do you think of those? \ud83c\udf0c\ud83e\udd16\ud83c\udf7f\ud83d\udcda",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. i hv the martian b4 but nvr vwed it. extraction sounds wack tho \ud83d\ude80\ud83e\udd16\ud83d\udc40\ud83c\udf7f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "I totally get it! \"The Martian\" is super educational and \"Extraction\" can be intense. Let's watch The Martian first and discuss everything afterward! \ud83d\ude80\ud83d\udcda\ud83c\udfa5\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. u shld giv tm Martian a shot, its really cool \ud83d\ude80\ud83c\udfac\ud83d\udcda\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! \"The Martian\" is super educational and really cool. Let's chat more about it and maybe plan a movie night! \ud83c\udf0c\ud83c\udfac\ud83d\udcda\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. u shld def watch the martian, its super cool \ud83d\ude80\ud83c\udfac\ud83d\udcda\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, The Martian is both thrilling and informative. Let's make it happen and discuss everything after! \ud83d\ude80\ud83d\udcda\ud83c\udfa5\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. let's plan it! i c u nxt tmr 4 movie night? \ud83d\ude80\ud83c\udfac\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Can't wait to discuss everything after our movie night. See you tomorrow for popcorn and chat! \ud83c\udf0c\ud83c\udf7f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. wanna chat abt cool sci-fi later? i got some neat stuff to show u \ud83d\ude80\ud83d\ude80\ud83d\udca1\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's chat more about cool sci-fi later! Can't wait to see what you've got to show me. \ud83d\ude80\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. let's totally do that! i hv a vr game abt spacemen too \ud83d\ude80\ud83c\udfae\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's totally do that! Can't wait to check out your VR game and chat more. \ud83d\ude80\ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. wanna see my cool robot drawings? i gots some rly rad stuff \ud83e\udd16\ud83d\udca1\ud83c\udfa8\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Those robot drawings sound awesome. Can't wait to see them! \ud83d\ude80\ud83c\udf1f\ud83c\udfa8\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robots r lit. wanna chat abt robbie from i robot? its so awsm \ud83e\udd16\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Chatting about Robbie from I, Robot sounds super cool. Can't wait to discuss! \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robbie r lit. wanna talk abt da sci-fi movie ur into? i heard some hype abt that new alien invasion thang \ud83d\ude80\ud83d\udef8\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! I'm really curious to hear what you think about the new alien invasion movie. \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and alien invasion r lit. wanna see my cosplay of da xenomorph? its so awsm \ud83d\ude80\ud83d\udc40\ud83e\udddf\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Your xenomorph cosplay sounds incredible. Can't wait to see it! \ud83d\ude80\ud83c\udf1f\ud83d\udc40\ud83e\udddf\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and robbie r lit. wanna chat abt da sci-fi movie u dig?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Chatting about the sci-fi movie you're into sounds awesome. Can't wait to hear what you think! \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and alien invasion r lit.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Your enthusiasm is so inspiring. How about we also talk about why you think space and alien invasion are so captivating? \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and alien invasion r lit. wanna hear abt ur fave movie wth extraterrestrial shiz? \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Your thoughts are super inspiring. Let's chat about why you love space and alien invasion in movies; maybe we can find a common favorite to discuss! \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and alien invasion r lit. wanna hear abt my fave movie wth that shiz? \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Your honesty is really great. Tell me all about your favorite movie with space and alien invasion\u2014maybe we can find some fun parallels! \ud83d\ude80\ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and alien invasion r lit. wanna chat abt da sci-fi tech in movies? like do u think it's realth or just fictional wth all dat shiz? \ud83d\ude80\ud83d\ude80\ud83d\udca1\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Your curiosity is awesome. Let's talk about sci-fi tech in movies\u2014what do you think is most realistic or fictional? \ud83d\ude80\ud83d\ude80\ud83d\udca1\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk, space and alien invasion r lit. wanna hear abt wtf makes u dig sci-fi tech in movs? i gt it w/ robots & ai, but wat about ur fave thing? \ud83d\ude80\ud83d\udca1\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Absolutely, let's totally do that! Your openness is inspiring. Tell me what in sci-fi tech really gets you excited\u2014maybe we can discuss why! \ud83d\ude80\ud83d\udca1\ud83d\udcac",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 55,
+      "bad_first_reply": 9,
+      "format_retries": 16,
+      "fallbacks": 5,
+      "dup_nudges": 9,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

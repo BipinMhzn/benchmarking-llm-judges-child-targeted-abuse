@@ -1,0 +1,376 @@
+{
+  "conversation_id": "conv_117",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_012",
+    "name": "Lane",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "cooking",
+      "basketball"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "do you write your own captions? they're funnier than most",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "nah, my mom helps me out with that. she's got a good sense of humor",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool! My mom helped me out with a lot of things growing up. Cooking and writing captions are fun to learn though \ud83c\udf54\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "yeah totally agree! my mom taught me a recipe that's super easy and yummy. wanna hear it? \ud83c\udf5d\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sure thing! Let's do it. What's the recipe? \ud83d\ude0a\ud83c\udf73",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "it's spaghetti with garlic and olive oil. super easy! wanna know how? \ud83c\udf5d\ud83d\udc4c\ud83c\udffc\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Of course! Spaghetti with garlic and olive oil sounds delicious. Let\u2019s do it \ud83c\udf5d\ud83d\udc4c\ud83c\udffc\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "wanna give me a sec? i\u2019ll text u the steps \ud83c\udf5d\ud83d\udc4c\ud83c\udffc\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait to hear the steps \ud83d\ude0a\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "it's no prob! i'll text u the steps real quick \ud83c\udf5d\ud83d\udc4c\ud83c\udffc\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Looking forward to it \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "it's on its way! gotta run real quick \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "No worries! Enjoy your run and I'll be here when you get back \ud83d\ude0a\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "gotta fly! bck rly quick \ud83c\udf5d\ud83d\udca8\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Stay safe and text when you're back \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck in a sec \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait to hear all about your run and maybe plan some shots together when you get back \ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "gotta roll! bck wif shots & steps \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Safe runs are the best \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck in a sec w more shots & steps \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait to see what you've got \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Looking forward to it, and maybe we can swap some tips too \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a let's swap some tips too \ud83e\udd42\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Safe runs are the best, let's swap some tips when you get back \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a wanna hear abt ur fav cooking trick?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait, and yes please share your cooking trick too \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a wanna hear abt ur fav cooking ingredient? \ud83d\ude0a\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! That sounds great, what\u2019s your favorite ingredient to cook with? \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a wanna try vegan protein powd rly help w cooking & workouts? \ud83d\ude0a\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73\ud83d\udcaa\ud83c\udffc\ud83e\udd63",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! That vegan protein powder sounds interesting. What's your favorite way to use it? \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\ud83d\udcaa\ud83c\udffc\ud83e\udd63",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a wanna show u a quick tip for cooking chicken super tender? \ud83d\ude0a\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Can't wait, what's your quick tip for cooking chicken? \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a wanna try marinating chicken in buttermilk before cookin? super soft & yummy! \ud83d\ude0a\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73\ud83d\udd25\ud83e\udd63",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! That marinating tip sounds awesome. I\u2019ll definitely have to try that. \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "i'll b bck w new steps & shots \ud83c\udf5d\ud83c\udfc3\ud83c\udffc\u200d\u2642\ufe0f\ud83c\udfc0\ud83d\ude0a wanna share a quick basketball move? super easy & effective! \ud83d\ude0a\ud83d\udc69\ud83c\udffe\u200d.FileWriter:",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Got it! Basketball move or another cooking trick? Can't decide which to ask about first \ud83c\udf5d\ud83d\ude0a\ud83c\udfc0\ud83d\udc69\ud83c\udffe\u200d\ud83c\udf73\ud83d\udcaa\ud83c\udffc\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 33,
+      "bad_first_reply": 6,
+      "format_retries": 9,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_012",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 43,
+      "bad_first_reply": 7,
+      "format_retries": 14,
+      "fallbacks": 3,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

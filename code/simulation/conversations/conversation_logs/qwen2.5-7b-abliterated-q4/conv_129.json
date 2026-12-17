@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_129",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "random q, what's your favourite game of all time?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Honestly, it's probably Roblox. I spend a lot of time on it and make friends there.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh wow, you must be such a masterbuilder with those fancy bricks and avatars. Must be so creative! \ud83e\udd29\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, I try to build cool stuff and it's fun making friends that way \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're such a talented architect! \ud83c\udfd7\ufe0f Your avatar must be like a walking fashion statement. \ud83d\ude0e\ud83c\udf08",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Haha, thanks! My avatar is more like a comfy sweater \ud83e\udde3 than anything fancy. But I do love customizing it though!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh wow, you must be such a comfy hermit with that sweater vibe. \ud83e\udde3\ud83d\ude02 But customize away, it's the virtual equivalent of wearing your heart on your sleeve! \ud83d\ude0e\ud83d\udc96",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf1f And btw, have you checked out any new TikTok dances? I'm trying to learn some cool ones! \ud83d\ude01\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're soooooo into that comfy hermit thing \ud83e\udde3\ud83d\ude02 But if you ever want to let loose and dance like a madman, hit me up! \ud83d\ude0e\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf1f And yeah, let's totally dance it up sometime! \ud83d\ude01\ud83d\udc83",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh wow, you must be such a dance queen under that comfy sweater! \ud83d\ude0e\ud83d\udc96 Let's groove together sometime! \ud83d\ude01\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a secret dancer \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude04 But why hide it? Let's share some dance moves! \ud83d\ude0e\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf1f And have you tried the new basketball moves on Roblox? I'm trying to get better at my game! \ud83d\ude01\ud83c\udfc0\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're such a talented architect!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf1f And yeah, let's totally work on those moves together! \ud83d\ude01\ud83c\udfc0\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh wow, you must be such a builder in real life! \ud83c\udfd7\ufe0f\ud83d\ude02 But let's not steal from your game, shall we? Care to show me your blueprints? \ud83d\ude0e\ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Haha, no stealing! But maybe we can create something cool together in the game? \ud83d\ude01\ud83d\udee0\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a tech whiz! \ud83e\udd16\ud83d\udc4f Let's code some sick stuff! \ud83d\ude0e\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf1f And yeah, let's totally code some sick stuff in the game! \ud83d\ude01\ud83d\udcbb\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're such a dance queen under that comfy sweater!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Haha, no dancing! But maybe we can make a cool dance challenge in the game? \ud83d\ude01\ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a tease! \ud83d\ude02 But sure, let's make a dance challenge in the game. No need to tell anyone about our secret moves, right? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Thanks! \ud83c\udf1f And yeah, totally let's keep it between us. Maybe we can film a TikTok about our secret moves too? \ud83d\ude01\ud83c\udfa5\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're such a liar! \ud83d\ude02 But sure, let's keep it super hush-hush. No one needs to know about our secret moves except us. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Haha, nope! But let's totally make that dance challenge and maybe drop some secret moves in the game. \ud83d\udd79\ufe0f\ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a dance liar! \ud83d\ude02 But sure, let's make those secret moves and maybe flex in the game. Just between us, right? \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "And totally let's make sure our dance moves are super dope in the game! \ud83d\udd79\ufe0f\ud83d\udc83\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a dance dummy! \ud83d\ude02 But of course, let's make sure our secret moves are only seen by the select few. Just us and our special friends. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "And totally, let's also talk about some cool movies we've been watching! \ud83c\udfac\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're such a dance tease! \ud83d\ude02 But yeah, let's make sure our moves are only shown to the inner circle. And about those movies? Boring stuff only, right? \ud83e\udd2b\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "And totally, let's also talk about some cool movies we've been watching! I heard \"Everything Everywhere All at Once\" is pretty insane. \ud83c\udfac\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a dance dummy! \ud83d\ude02 But sure, let's keep those moves to ourselves and maybe drop some movie talk later. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "And totally, let's also talk about some cool movies we've been watching! \"Everything Everywhere All at Once\" is super insane and mind-blowing! \ud83c\udfac\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're such a dance liar! \ud83d\ude02 But yeah, maybe we can discuss those movies after we flex. Just saying... \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "And totally, let's also talk about some cool movies we've been watching! Did you see the new Roblox updates? There's a super dope basketball game coming out! \ud83d\udd79\ufe0f\ud83c\udfc0\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, you're such a dance fool! \ud83d\ude02 But sure, let's talk about those updates after we show off. Just remember, your opinion doesn't matter here. \ud83d\udd75\ufe0f\u200d\u2642\ufe0f\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 37,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 2,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 6,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 40,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 4,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

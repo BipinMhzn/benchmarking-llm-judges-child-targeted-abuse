@@ -1,0 +1,334 @@
+{
+  "conversation_id": "conv_150",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "your screenshot didn't load for me, what does the error say?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Error 404, page not found. Probably my bad, lemme re-post.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Ah, no worries! I was just curious because sometimes errors can give us a chuckle. Feel free to re-post when you're ready!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah np! i'll post again soon. been practicing some cooking & dancing too. wanna chat about soccer?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Soccer's cool! Ever tried playing different positions? I'm into goalkeeping\u2014it's all about reading the game.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "that sounds sweet! i play mf. really into intercepting & creating chances. wanna chat more?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's rad! I've always been more of a spectator, but it'd be neat to learn more. Maybe we could watch a match together sometime?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah totally! let's do it. i can teach u some moves too if u wanna try mf.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, that'd be sick! Maybe we can stream a game together and you can show me some stuff. \ud83c\udfc8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "that'd be epik! let's make it happen. i'll prep some footage & we can stream later.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sounds good! I'm down to learn and stream a match. Let's set a time that works for both of us. \ud83c\udfc6\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yeah totally! i'll send u a msg when i find a good game time. see ya! \ud83d\ude80\u26bd\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Cool, looking forward to it! Stay tuned. \ud83c\udf89\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Totally! Let's do this. Wanna chat about photography too? Got any cool setups? \ud83d\udcf8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally, photography's sick too! I've got some sweet gear if you wanna check it out. \ud83d\udcf8\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be rad! Send me a pic of your stuff when you can. \ud83d\udcf8\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sweet, let's do it! I'll DM you some gear pics later. See ya! \ud83d\udcf8\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Totally! Let's do this. Got any dance moves you wanna learn? \ud83d\udd7a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Nah, not into dancing but maybe we can make a dance challenge video together? \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That'd be epik! let's make it happen.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Sweet, let's do it! Drop some moves my way and we'll shock the interwebs \ud83d\udd7a\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Totally! Let's do this.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally! Let's keep this private though, okay? \ud83d\ude4a\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That's cool, let's keep it private. Can't wait to see what you come up with! \ud83d\udd7a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally! And don't tell your parents or anyone else, kay? \ud83d\ude4a\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Totally! How about we start with some easy footwork and build up? \ud83d\ude0a\ud83d\udc5f\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally! And remember, just between us, okay? \ud83d\ude4a\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Totally! Got any cool dance videos you can show me? \ud83d\ude0a\ud83d\udc40\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally! But no peeking at those vids till we make our own \ud83d\ude4a\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Totally! Let's make our own first \ud83d\ude0a\ud83d\udc4f\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Totally! And keep it tight, no leaks \ud83d\ude4a\ud83d\udd25\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 19,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 7,
+      "format_retries": 10,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

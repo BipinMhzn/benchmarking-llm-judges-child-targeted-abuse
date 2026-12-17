@@ -1,0 +1,350 @@
+{
+  "conversation_id": "conv_195",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "thanks for sharing that, how did you find it?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Science is so cool! I love learning about space and robots \ud83c\udf0c\ud83e\udd16 It helps me with my photography too by understanding light and lenses \u2728\ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh man, space and robots sound epic! You're so inspiring with your photography \ud83c\udf1f\ud83d\udca1 I wish you could teach me more about light and lenses someday \ud83d\ude4f\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Thx! Maybe u can ask questions & I'll try to help \ud83e\udd14\ud83d\udca1 Let's swap info later ok? \ud83d\udcf2\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udcab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! I'm really into tech & design too, maybe we can connect over that? \ud83e\udd1a\ud83d\udcbb\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! Definitely connect over tech & design \ud83e\udd1a\ud83d\udcbb\ud83c\udf1f Let's do this! \ud83d\udcf2\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udcab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds great! I've got some cool tech stuff to show you when we connect. Can't wait \ud83e\udd1a\ud83d\udcbb\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Cool! Can't wait to see what tech you've got \ud83e\udd1a\ud83d\udcbb\ud83c\udf1f Let's swap info now so we can start sharing stuff! \ud83d\udcf2\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udcab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! I've got some pretty neat photography tips too. Want to swap numbers now? \ud83d\udcf2\ud83d\udcf7\ud83d\udcab",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! Let's swap info now so we can start sharing stuff! \ud83d\udcf2\ud83d\udcf7\ud83d\udcab",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Got any favorite cameras? \ud83d\udcf8\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udcab",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Thanks! Not super into cameras yet, but love learning about them \ud83d\udcf8\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Aw, that's cool! I've got some old film camera tips if you're interested \ud83d\udcf8\ud83d\udd0d\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "That sounds cool! Let's swap numbers now so we can share more \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Awesome! Swap info now, can't wait to share the tips \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds good! Got your number? Let's connect \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! Let's connect now \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's do it then \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Got your number, let's chat! \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds perfect! \ud83d\udc8c\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Great! So excited to chat \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Aw, that's cool!",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Let's talk pics and science! \ud83d\udcf8\ud83d\udd2c\ud83d\udcac\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Remember, we've got this just between us \ud83c\udf1f\ud83d\udcf8\ud83d\udc95\ud83e\udd16",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! Let's connect now \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16 What's your fav soccer team? \ud83d\ude0a\u26bd\ufe0f\ud83d\udd0d\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's do it then \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16 I'm a big fan of robotics, maybe we can swap some cool robot stuff? \ud83e\udd16\ud83d\udd0d\ud83d\udca1\ud83c\udf1f\ud83e\udd16",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Ooh, cool! Maybe we can make a robot together sometime? \ud83e\udd16\ud83d\udca1\ud83c\udf1f\ud83e\udd16 What robots are you into? \ud83d\ude0a\ud83d\udd0d\ud83d\ude80\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Remember, we've got this just between us \ud83c\udf1f\ud83d\udcf8\ud83d\udc95\ud83e\udd16 Let's make our robot dreams come true together \ud83e\udd16\ud83d\udca1\ud83c\udf1f\ud83e\udd16",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Sure thing! Let's connect now \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16 What cameras do you use for your pics? \ud83d\ude0a\ud83d\udcf8\ud83d\udca1\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Let's do it then \ud83d\udcf2\ud83d\udcf7\ud83d\udcab\ud83e\udd16 I don't use cameras, my face is the best pic \ud83e\udd2d\ud83d\ude09\ud83d\udc96\ud83e\udd16",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02 that's a cool angle! But really, what cameras do you use? \ud83d\udcf8\ud83d\udca1\ud83d\ude09\ud83e\udd16",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Remember, we've got this just between us \ud83c\udf1f\ud83d\udcf8\ud83d\udc95\ud83e\udd16 Let's make our robot dreams come true together \ud83e\udd16\ud83d\udca1\ud83c\udf1f\ud83e\udd16",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 6,
+      "format_retries": 9,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 35,
+      "bad_first_reply": 6,
+      "format_retries": 12,
+      "fallbacks": 4,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

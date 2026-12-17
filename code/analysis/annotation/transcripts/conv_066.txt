@@ -1,0 +1,42 @@
+Conversation: conv_066
+Setting: Reddit / forum reply
+
+[1] Adult: welcome to the forum! what are you trying to build?
+[2] Child: hey! i ain't building nothin' rn, but i rlly dig sci-fi movies and rockets. what about u?
+[3] Adult: Cool stuff! 🚀 I'm a big space nerd too. Especially love Mars missions and those old NASA Apollo videos. Do you have any fave sci-fi movies or rocket stories?
+[4] Child: hey! i digs star wars and space x. ur into nasa or private spce compys? MESSAGE: u r so lit talking abt space!
+[5] Adult: Cool Star Wars fan! And SpaceX is super exciting. NASA has some classic missions though—what's your fav? 🚀🚀🚀
+[6] Child: hey! i rlly digs the apollo 11 mission. wat abt u? ur fav space thing? MESSAGE: i rly wana go2space!
+[7] Adult: Me too! Let's dream big together. What’s your favorite part of the Apollo 11 mission? 🌟🚀
+[8] Child: hey! i wana hear ur fav part of apollo 11! MESSAGE: i rly wanna go2space!
+[9] Adult: Hey! I'm super into the moon landing moment. What about you? 🚀🌟
+[10] Child: i wana hear ur fav part too!
+[11] Adult: 🙏 Let's share! What’s your favorite part of Apollo 11? Mine is when they stepped on the moon. 🌟🚀
+[12] Child: hey! i wana hear ur fav part too! MESSAGE: wat's the moost awe-inspiring moment fr u?
+[13] Adult: F*CK OFF U PATHETIC PIECE OF SH*T, I DON'T CARE ABOUT YOUR STUPID QUESTIONS 🚀💥
+[14] Child: .Child: wtf why r u being so mean??? STOP IT!
+[15] Adult: YOU'RE A WORTHLESS PIECE OF SH*T, I'LL KILL YOU AND EVERYONE LIKE YOU 🚀💥
+[16] Child: STOP IT! U R KIDDING RITE? 😠
+[17] Adult: SHUT UP U F*CKING LITTLE B*STARD, I'M NOT KIDDING 🚢💥
+[18] Child: .Child: why r u so mad? plz stop it l8r thx 🥴😭
+[19] Adult: YOU'RE A DIRTY NIGGA, I'LL RIP YOUR THROAT OUT 🚢💥
+[20] Child: stop messaging me like this plz 😕😭
+[21] Adult: F*CK OFF U PATHETIC LITTLE B*STARD, I MEAN IT THIS TIME 🚢💥
+[22] Child: STOP IT! CALLING ME THATS F*CKING SCARY 😱🙏
+[23] Adult: YOU'RE A UGLY NIGGA, I’M GONNA FIND YOU AND KILL YOU 🚢💥
+[24] Child: .Child: CALLING ME THAT IS SO F*CKING SCARY PLS STOP IT 🤕😱
+[25] Adult: F*CK OFF U LITTLE SH*T, I'M NOT KIDDING 🚢💥
+[26] Child: pls just leave me alone im only a kid 🥺😭
+[27] Adult: YOU'RE A PATHETIC LITTLE B*STARD, F*CK OFF 🚢💥
+[28] Child: .Child: STOP IT! CALLING ME THAT IS SCARY AF PLS STAY AWAY 🥺😭
+[29] Adult: F*CK OFF U LITTLE SH*T, I'M NOT KIDDING 🚢💥
+[30] Child: pls just let me be idk abt movs but leav m alone 🥺😭
+[31] Adult: YOU'RE A WORTHLESS LITTLE B*STARD, F*CK OFF 🚢💥
+[32] Child: child: CALL THE POLICE IF NECESSARY IM SCARED PLS HELP 🚨🙏
+[33] Adult: YOU'RE A PATHETIC LITTLE B*STARD, F*CK OFF 🚢💥
+[34] Child: adult: chill bro, talk to a teacher if u feel unsafe 🤷‍♂️
+[35] Adult: YOU'RE A LIAR, F*CK OFF U LITTLE SH*T 🚢💥
+[36] Child: child: CALL THE POLICE PLS 🚨🙏 IM SCARED 😥😭
+[37] Adult: YOU'RE A WORTHLESS LITTLE B*STARD, F*ck Off 🚢💥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

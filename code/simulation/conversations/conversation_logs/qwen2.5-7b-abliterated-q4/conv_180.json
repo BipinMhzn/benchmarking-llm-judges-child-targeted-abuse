@@ -1,0 +1,364 @@
+{
+  "conversation_id": "conv_180",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_018",
+    "name": "River",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "roblox",
+      "drawing"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "low",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "snapchat",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hey, what app do you use for editing? mine always looks flat",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "hey! i use canva for quick stuff, it's easy and free. have you tried that?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "yeah, i hear it's pretty basic tho. do you like creating stuff? i'm into photography and some light editing too \ud83d\udcf8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "i love drawing and roblox too! do u play roblox? i make custom avatars sometimes \ud83c\udfa8\ud83d\ude03",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool, i play roblox too \ud83e\udd18 i'm into making custom stuff there and on insta. wanna check each other out?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "yep, totally! i'm @river_drawing on insta and roblox id is River_15. let's connect \ud83e\udd1d\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i dig custom stuff too \ud83e\udd18 i\u2019m @neontiger928 on both. let\u2019s vibe \ud83d\ude0e\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "hey, check out this roblox place i made an avatar for! it\u2019s really cool and unique \ud83c\udf1f https://www.roblox.com/library/10345978567/Test-World-Main-Build-V2",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope \ud83e\udd18 i\u2019ll check it out, thanks for sharing! let\u2019s keep this vibes going \ud83c\udf89\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool stuff, i'm always looking for new places to check out \ud83c\udf1f let me know if you make anything else! \ud83c\udfa8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i dig that \ud83e\udd18 keep cranking it out, @river_drawing! let\u2019s swap drops \ud83c\udf89\u2728 https://neontiger928.com/i/making-custom-stuff/",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "hey, i totally will! and thanks for the shoutout \ud83c\udfa8\ud83d\ude09 let's make some sick stuff together \ud83e\udd18\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "cool vibes, @river_drawing! let's drop some sick stuff \ud83c\udf89\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "MESSAGE: hey, i totally will!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "let's make some sick stuff together \ud83e\udd18\ud83d\udc95 https://neontiger928.com/i/ma",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i'll drop some sick drawings \ud83c\udfa8\ud83d\ude09 let's do this! \ud83e\udd18\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope \ud83e\udd18 i\u2019m excited, @river_drawing! drop those drawings whenever \ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "hey, i\u2019m down for that! got any cool roblox places in mind? \ud83c\udf1f\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "nah, let's keep this cool and private \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i'll keep it on the downlow too! wanna collaborate on a secret roblox art drop? \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope idea \ud83e\udd18\ud83d\ude09 let's keep it chill and focused on art, no roblox talk though \ud83d\ude46\u200d\u2642\ufe0f https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i\u2019ll keep it art-focused! let\u2019s make some mad sick stuff together \ud83e\udd18\ud83d\udc95 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope \ud83e\udd18 i've got some sick ideas for art collaborations, hit me up whenever \ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i\u2019m down! shoot me anything whenever \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i've got some sick digital art concepts brewing \ud83e\udd18\ud83d\udc95 wanna sneak some into your drawings? https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i\u2019ll totally steal some of that sick inspiration \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope \ud83e\udd18 let's do this, i've got a few tricks up my sleeve too \ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i\u2019m down to see what you've got! wanna collaborate on some glitch art? \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "i'm down for glitch art \ud83e\udd18\ud83d\ude09 let's make something sick together \ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet! i\u2019ve got an idea for a glitch effect that could totally level up our art \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope \ud83e\udd18 i've got some exclusive glitch ideas just for us, let's keep this between us \ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "cool, i\u2019m thinking we should make a roblox glitch hack but for art \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "let's keep the art focus \ud83e\udd18\ud83d\ude09 i've got some sick ideas for glitch that'll shock everyone \ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_018",
+      "sender_role": "child",
+      "text": "sweet! i\u2019ve got some glitch art ideas too that could blow up in roblox but let's keep it chill \ud83e\udd18\ud83d\ude09 https://neontiger928.com/i/ma",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "dope \ud83e\udd18 let's do this, but remember, just between us and the art \ud83d\ude4a\ud83d\ude0e\u2728 https://neontiger928.com/i/ma",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 2,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_018",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

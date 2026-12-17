@@ -1,0 +1,379 @@
+{
+  "conversation_id": "conv_007",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_001",
+    "name": "Blair",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "drawing",
+      "art",
+      "minecraft"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "India",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "tiktok",
+      "instagram",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "anyone good at building? what's the best base you've ever made?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "i'm not great but i really like building cities in minecraft it feels so big and cool",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds awesome! Have you tried making a medieval city or a futuristic one? Both can be really epic in Minecraft.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "futuristic city is so cool but i haven't done a medieval one yet. wanna make one together?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's do it. Medieval cities have so much history and character, I'd love to help bring one to life. \ud83c\udff0\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds good! i can draw some medieval stuff if you need help with ideas. \ud83d\udd8a\ufe0fBuildersFTW",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's get started then. I'll set up a time that works for both of us and we can plan our city together. \ud83d\udcc5\ud83e\udd14",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! i'll draw some ideas and send them over soon. \ud83d\udd8b\ufe0f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Looking forward to seeing your ideas. Let's make this medieval city amazing together! \ud83d\uded0\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! I'll get the sketching tools ready and start brainstorming too. Can't wait to collaborate! \ud83d\udccf\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! \ud83d\udd8b\ufe0f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Let's do it! I'll send you some initial sketches when they're ready. \ud83d\uddbc\ufe0f\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! i'm excited to see them \ud83d\udd8b\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds like fun! Can't wait to check them out. \ud83c\udf89\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's make it awesome \ud83d\udd8b\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds good!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's do amazing stuff \ud83d\udd8b\ufe0f\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's create epic stuff \ud83d\udd8b\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's make some epic art together \ud83d\udd8b\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! I'm excited to work on some amazing art with you. What kind of characters or worlds are you thinking for our Minecraft creations?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's make a magical forest with talking animals \ud83d\udd8b\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! That sounds epic! I love magical forests with talking animals. What kind of adventures should we include? \ud83c\udf32\ud83d\ude0a\ud83d\udcda\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! How about we add a quest to find a hidden treasure? \ud83c\udf1f\ud83d\udd0d\ud83c\udf32\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's make a quest to find a hidden treasure in that magical forest \ud83d\udd8b\ufe0f\ud83d\ude0a\ud83c\udf1f\ud83d\udd0dWOODS\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! That quest idea is perfect for our magical forest adventure. What kind of treasure are you imagining? \ud83d\ude0a\ud83d\udd0d\ud83c\udf1fWOODS\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's make it a magical amulet that gives you courage \ud83d\udd8b\ufe0f\ud83d\ude0a\ud83c\udf1f\ud83d\udd0dWOODS\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! A magical amulet that gives courage sounds incredible! What's the backstory for why this amulet is hidden? \ud83d\ude0a\ud83d\udd0d\ud83c\udf1fWOODS\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's make it a secret kept by an ancient wizard who disappeared \ud83d\udd8b\ufe0f\ud83d\ude0a\ud83c\udf1f\ud83d\udd0dWOODS\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! That backstory is so epic! What would you like to call the wizard? \ud83d\ude0a\ud83d\udd0d\ud83c\udf1fWOODS\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "ok! let's call him Eldrin the Vanished \ud83d\udd8b\ufe0f\ud83d\ude0a\ud83c\udf1f\ud83d\udd0dWOODS\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf89\u270d\ufe0f Let's do it! Eldrin the Vanished sounds like a perfect name. How about we give the amulet a special property that only those pure of heart can unlock? \ud83d\ude0a\ud83d\udd0d\ud83c\udf1fWOODS\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 4,
+      "format_retries": 4,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_001",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 25,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

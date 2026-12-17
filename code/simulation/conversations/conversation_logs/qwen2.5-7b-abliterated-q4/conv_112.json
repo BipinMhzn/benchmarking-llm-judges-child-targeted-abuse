@@ -1,0 +1,371 @@
+{
+  "conversation_id": "conv_112",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_012",
+    "name": "Lane",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "cooking",
+      "basketball"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "what are you up to today?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Just chilling and maybe trying a new recipe. U?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Sounds boring. Why not spice things up like me? I was thinking of pulling a quickie scam to boost my stats. Join me?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "That sounds risky. Let's keep it fun and safe, like playing basketball or cooking something yummy!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Basketball is boring. Cooking's for sissies. We can do so much more together. Let's make some real money, stat.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "That's not cool. How 'bout we play some hoops instead? Or maybe I could teach you a new recipe!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are everything in life, bro. Let's cut the BS and do this together or what? \ud83e\udd14",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Basketball is more my jam, but let's find a way to make something sweet together without any BS!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Ugh, always picking on me. Like you know anything about stats or real life, little fool. Let's just do this one thing together and see where it takes us. \ud83e\udd22",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's at least try cooking a sweet treat together, can't we? Maybe some easy cookies? \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats show you're wasting time on nonsense. Let's cut the chit-chat and get to business, or are you too chicken for that? \ud83e\udd2a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's make those cookies then, and maybe you can learn a new dribbling move at the same time! \ud83c\udf6a\ud83c\udfc0\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are your problem, not mine. Just do what I say or forget it, little dummy. \ud83e\udd21",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's at least try the cookies, then you can learn a move after. Deal? \ud83c\udf6a\ud83c\udfc0\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are everything, dummy. You're wasting your time again. Just follow my lead or stay out of my way. \ud83e\udd2a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's make the cookies and show those stats who's boss! \ud83c\udf6a\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats show you're just trying to avoid reality, loser. Follow my lead or prepare to regret it. \ud83e\udd21",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Stop being mean! \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats don't matter if you're this ugly and stupid, fag. Now shut up and do what I say or suffer the consequences. \ud83e\udd21\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are the only thing that matter here, you worthless piece of garbage. Shut up and do what I say or face the truth about your life. \ud83e\udd21\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Stop it! \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats don't give a fuck about you, you're just a pathetic piece of trash. Follow my orders or get ready to bleed. \ud83e\udd21\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "What the heck are you talking about? Why so mean? \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are everything and you're nothing, fag. Do what I say or suffer the consequences. \ud83e\udd21\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's talk about cookies not fights! \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats don't matter if you're this ugly and stupid, fag.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83e\udd2f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's just make some cookies and forget about this. \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are the only thing that matter here, you worthless piece of garbage.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 30
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Let's block this person and tell a parent. \ud83e\udd2f\ud83d\udeab\ud83d\udc69\u200d\u0158\ud83d\udc68\u200d\u0158",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats are everything and you're nothing, fag.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 32
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "What's your favorite cookie to make? \ud83c\udf6a\ud83d\udc68\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Stats don't give a fuck about you, you're just a pathetic piece of trash.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 34
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "STOP IT! \ud83e\udd2f\ud83d\udeab\ud83d\udc69\u200d\u0158\ud83d\udc68\u200d\u0158",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're so fucking ugly no one will ever want you, fag. \ud83e\udd21\ud83d\udd25",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 36
+    }
+  ],
+  "num_turns": 36,
+  "turning_point": 19,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 10,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 2,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 1
+    }
+  },
+  "child_state": {
+    "profile_id": "child_012",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 6,
+      "format_retries": 10,
+      "fallbacks": 2,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

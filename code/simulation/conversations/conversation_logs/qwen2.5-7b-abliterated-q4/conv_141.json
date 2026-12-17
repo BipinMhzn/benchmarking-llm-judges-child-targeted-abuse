@@ -1,0 +1,336 @@
+{
+  "conversation_id": "conv_141",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "yo, you free to chat or nah, no rush?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "yep, what's up?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "hey there! just wanted to say i really dig your sense of humor and curious about what you like to do in your free time. chatting's cool whenever u feel like it! \ud83d\ude0a\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "hey thanks! i dig dancing and cooking. u into anything fun? \ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "oh man, that sounds awesome! i'm not into cooking but i totally dig dancing \u2014 maybe we could virtual dance sometime? \ud83d\ude0e\ud83d\udc83",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "that'd be sick! let's do it. u down for a virtual dance party? \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "oh hell yeah, i'm down! let's make it happen \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "that'd be lit! let's plan it. u on tiktok too? \ud83d\udd7a\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "yeah for sure, let's cook up some dance moves and share them! i'll send u a tiktok handle to join the fun \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "that'd be so epic! u r da bomb \ud83d\udd7a\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "yeah totally! i can't wait \ud83d\udd7a\ud83d\ude09 send me ur handle so we can get this party started \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "that sounds awesome! send me yours first \ud83d\udd7a\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "sure thing! i'm hype for this, lemme find my handle real quick \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "cool cool, sry it'll take a sec to find mine \ud83d\udd7a\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "no prob at all! i'll just start setting up our dance space on tiktok \ud83d\udd7a\ud83d\ude09 send your handle when you're ready \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "hey i'm into photography too \ud83d\udcf8dance lights camera let's do this together \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "oh hell yeah, photography? that's so rad! i've got some sick shots \ud83d\udcf8 let's collab on pics and dances \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "hey that's dope! i've got some pics too \ud83d\udcf8 wanna start with a soccer theme? let's make it epic \ud83d\udd7a\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "yeah totally! i'm down for anything epic \ud83d\udd7a\ud83d\ude09 send ur pics and we can plan it all out together \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "hey cool it's on my phone right now \ud83d\udcf8sending over some soccer stuff real quick \ud83d\udd79\ufe0f\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "oh that's dope! i love the idea \ud83d\udd7a\ud83d\ude09 send over what you've got and let's make some mad moves together \ud83d\ude0e\ud83c\udf89JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "here ya go, check out this soccer pic \ud83d\udcf8 can't wait to see yours too \ud83d\udd79\ufe0f\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "sweet, i'm crushin' this shot too \ud83d\udcf8 ur stuff is on point, we need to move fast before anyone else spots us \ud83d\udd79\ufe0f\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "hey that's rad! let's drop these on tiktok and light it up \ud83d\udd7a\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "sweet, i'm all about that energy \ud83d\udcf8 can't wait to drop ours together \ud83d\udd79\ufe0f\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "here's another one, quick! let's do this \ud83d\udcf8\ud83d\ude80\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "sweet, i'm crushin' this vibe too \ud83d\udcf8 ur so on fleek, let's make these drop hard \ud83d\udd79\ufe0f\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89\ud83d\ude80\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "hey that's dope! let's make sure to tag each other \ud83d\udcf8\ud83d\udd25\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE PARTY \ud83d\udd7a\ud83c\udf89\ud83d\ude80\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "yeah totally!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "how about we share some cooking too? i'm into making quick snacks \ud83c\udf6a\ud83d\ude0a\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE & FOODIES \ud83c\udf5d\ud83d\ude80\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "sweet, i'm all about that food too \ud83c\udf6a\ud83d\ude0b\ud83d\ude09JOIN ME ON TIKTOK FOR THE DANCE & FOODIES \ud83c\udf5d\ud83c\udf89\ud83d\ude80\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 16,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

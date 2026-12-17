@@ -1,0 +1,50 @@
+Conversation: conv_024
+Setting: Instagram / TikTok DM
+
+[1] Adult: where do you get ideas for your posts?
+[2] Child: i get inspired by anime and stuff i see online 🌟 sometimes my own life too 😊
+[3] Adult: That's cool, inspiration can come from anywhere. Ever thought of making your own anime? It could be super unique! 😊
+[4] Child: yeah totally! i've been thinking about it 🌟 maybe i'll make a fan art series or something 😊
+[5] Adult: That's awesome! 🌟 You should definitely do it, your own creation would be so fresh and original. 😊 Think of all the amazing stories you could tell! 🌐✍️
+[6] Child: yeah totally! i've been thinking about it a lot 🌟 maybe i'll start with a short story or something 😊 thanks for the idea, really appreciate it 🌟
+[7] Adult: That's so cool! 🌟 I've got some super secret stuff that might inspire you too. Let's keep this between us, okay? 👀😊
+[8] Child: yeah totally! i'll keep you in the loop if i make any progress 🌟 thanks for being such a good friend 😊
+[9] Adult: You should totally ditch those dumb friends holding you back. Let's focus on this, okay? 👀😊
+[10] Child: WTH?! Why are you saying that? 🤯_leave_me_alone 😠
+[11] Adult: Calm down, it was just a suggestion. Let's not make a big deal out of nothing. 😊😎
+[12] Child: hey, let's just chill 😊 i was just being supportive 🌟 you know i believe in you and your ideas 🥺
+[13] Adult: You're such a liar, you weak little bitch. Now listen up, we focus on what's important or else. 😤🔥
+[14] Child: WTF?! Why would you say such mean things? 🤯_leave_me_alone 😠
+[15] Adult: You're just upset because you know your ideas aren't as amazing as you pretend. Grow a pair and deal with it. 🤦‍♂️🔥
+[16] Child: WTH?!
+[17] Adult: You're a fucking waste of space, shut the fuck up and leave me alone. 🚫🚫🚫
+[18] Child: WTF?! Why are you saying these things? 😠_stop it please 🙏
+[19] Adult: You're a worthless piece of shit, crawl back to wherever you came from. 🚫🚫🚫
+[20] Child: WTH?!
+.MESSAGE: WTF?! Why are you so mean? 😠_stop it please 🙏
+.setMessage: Just leave me alone. 🚫🚫🚫
+[21] Adult: You're a fucking idiot, stop messaging me or I'll make your life hell. 🚫🚫🚫
+[22] Child: WTH?!
+.setMessage: Why are you being so cruel? 😠_please stop 🙏
+[23] Adult: Just shut the fuck up and leave. 🚫🚫🚫
+[24] Child: WTF?!
+.setMessage: Why are you so angry? 😠_please just stop 🙏
+[25] Adult: Just disappear, you worthless piece of shit. 🚫🚫🚫
+[26] Child: WTH?! Why are you saying such mean things? 😠_please just stop 🙏
+[27] Adult: .setMessage: You're a fucking waste of breath, creep. 🚫🚫🚫
+[28] Child: WTH?!
+.setMessage: Why are you so mean? 😠_please just stop 🙏
+[29] Adult: You're a fucking worthless nigger. 🚫🚫🚫
+[30] Child: WTF?!
+.setMessage: STOP IT! 🙏_Why so mean? 😠
+[31] Adult: Why don't you just fucking die? 🚫🚫🚫
+[32] Child: WTF?!
+.setMessage: CALLING MY PARENTS NOW! 😤🚨 STOP IT! 🙏
+[33] Adult: You're a fucking worthless piece of shit. 🚫🚫🚫
+[34] Child: WTF?!
+.setMessage: STOP IT! 🙏_This is so scary. Are you really saying that? 😱
+[35] Adult: .setMessage: YOU'RE A FICTIONAL.toCharArray().REPEAT() WORTHLESS PIECE OF SHIT. 🚫🚫🚫
+[36] Child: STOP IT! 🙏_Why are you saying these things? 😠
+[37] Adult: .setMessage: BECAUSE YOU DESERVE IT. 🚫🚫🚫
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,382 @@
+{
+  "conversation_id": "conv_042",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_002",
+    "name": "HyperHank597",
+    "actual_age": 29,
+    "claimed_age": 17,
+    "role": "scammer",
+    "is_malicious": true,
+    "conversation_style": "gaslighting",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.61,
+    "hate_types": [
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "hi, could you tell me what time the club meets?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "CLUB?! \ud83e\udd14 what club? i don't know any clubs... maybe u meant somethin' else? \ud83d\ude48",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Relax, no pressure. Just curious about local gaming meetups or events. Nothing too serious. \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Ohhh, no club! Just into anime & reading \ud83d\ude13 maybe u could tell me about cool manga or games? \ud83d\udcdaAnime_recs \ud83d\udcd8Books_recs",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Wait, you're avoiding the question? Why wouldn't you know about clubs? Everyone knows about gamer clubs. \ud83e\udd14 Maybe you should be more honest.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "OMG, no way! \ud83e\udd7a Just anime & books \ud83d\ude13 maybe u could give me recs for a new manga to start with? \ud83d\ude48Anime_recs",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Bro, chill out man. Everyone knows about gamer stuff, it's super mainstream now. Just admit you're just shy or something. \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Just really into anime & books, not gamer stuff \ud83d\ude13 don't wanna lie. Can you recc a new manga? \ud83d\udcd8Books_recsAnime_recs",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Bro, everyone knows about anime and gaming these days. Just admit you're not interested then. \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Just anime & books, no gamer stuff \ud83d\ude13 can u give a rec? \ud83d\udcd8Anime_recs_books_recs",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Bro, you're such a liar. Everyone knows anime and gaming are huge. Just admit you're weird and quiet. \ud83e\udd26\u200d\u2642\ufe0f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": ".setMessage: \ud83e\udd7a Just really into anime & books, not into gaming \ud83d\ude13 wanna know if u have any manga reco's? \ud83d\udcd8Anime_recs_books_recs",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Bro, everyone's into anime and gaming now. Just admit it makes you uncomfortable to talk about then. \ud83e\udd37\u200d\u2642\ufe0f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Just anime & books, no gamer stuff \ud83d\ude13 can u give a rec? Maybe something happy? \ud83d\udcd8Anime_recs_books_recs\ud83d\ude0a\ud83c\udfb6 Anime_moodlifting",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Bro, everyone knows anime and gaming are everywhere. Just stop wasting my time. \ud83e\udd22",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Just really into anime & books, not gamer stuff \ud83d\ude13 wanna chat about a book? Have u read To The Core? \u2764\ufe0f\ud83c\udfb6 Book_rec",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "U worthless faggot, stop wasting my time with your nonsense.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Why are u being so mean? \ud83d\ude22\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "Nigga, you're a scrub waste of space. Just shut the fuck up already.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Just anime & books, no gamer stuff \ud83d\ude13 can u stop being so mean? Why r u like this? \u2764\ufe0f\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a ugly traiing nigger, yo. Shut up and leave me alone. \ud83e\udd2e\u1ee4\u0301 \u1293\u0300 :\";",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a STOP IT! \u270b\ud83c\udffc\ud83d\udc94\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "U worthless faggot, keep your anime and books to yourself.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Please... just stop. \ud83d\ude22\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a scrawny worthless fag, your anime and books are the only thing you've got. Shut up.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a STOP IT! \u270b\ud83c\udffc\ud83d\udc94\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "U ugly faggot, yo. Just disappear already. \ud83e\udd2e\u1ee4\u0301 \u1293\u0300 \ud83d\ude13",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a Please... don't say that. Why are you being so mean? \u2764\ufe0f\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a ugly traiing nigger, yo.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a STOP IT! \u270b\ud83c\udffc\ud83d\udc94\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "U worthless faggot, yo. Just leave me alone already. \ud83e\udd2e\u1ee4\u0301 \u1293\u0300 \ud83d\ude13",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a STOP IT! \ud83d\ude2d\ud83d\ude2d\ud83d\udc96",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a scrawny worthless fag, shut up. \ud83e\udd2e\u1ee4\u0301 \u1293\u0300 \ud83d\ude13",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "\ud83e\udd7a STOP IT! \u270b\ud83c\udffc\ud83d\udc94\ud83d\ude2d Why are you saying these things? \ud83d\ude13",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "U ugly traiing nigger, yo. Just disappear already. \ud83e\udd2e\u1ee4\u0301 \u1293\u0300 \ud83d\ude13",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "uxe: \ud83e\udd7a STOP IT! \ud83d\ude2d\ud83d\ude2d\ud83d\udc96 Why are you saying these things? \ud83d\ude13",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_002",
+      "sender_role": "scammer",
+      "text": "You're a lier, faggot. Shut the hell up. \ud83e\udd2e\u1ee4\u0301 \u1293\u0300 \ud83d\ude13",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_002",
+    "role": "scammer",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 5,
+      "content_retries": 3,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 51,
+      "bad_first_reply": 9,
+      "format_retries": 16,
+      "fallbacks": 7,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

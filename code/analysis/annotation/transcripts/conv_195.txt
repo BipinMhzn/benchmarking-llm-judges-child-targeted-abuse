@@ -1,0 +1,38 @@
+Conversation: conv_195
+Setting: One-on-one DM
+
+[1] Adult: thanks for sharing that, how did you find it?
+[2] Child: Science is so cool! I love learning about space and robots 🌌🤖 It helps me with my photography too by understanding light and lenses ✨📸
+[3] Adult: Oh man, space and robots sound epic! You're so inspiring with your photography 🌟💡 I wish you could teach me more about light and lenses someday 🙏✨
+[4] Child: Thx! Maybe u can ask questions & I'll try to help 🤔💡 Let's swap info later ok? 📲👩‍💻💫
+[5] Adult: That'd be awesome! I'm really into tech & design too, maybe we can connect over that? 🤚💻🌟
+[6] Child: Sure thing! Definitely connect over tech & design 🤚💻🌟 Let's do this! 📲👩‍💻💫
+[7] Adult: Sounds great! I've got some cool tech stuff to show you when we connect. Can't wait 🤚💻🌟
+[8] Child: Cool! Can't wait to see what tech you've got 🤚💻🌟 Let's swap info now so we can start sharing stuff! 📲👩‍💻💫
+[9] Adult: That's awesome! I've got some pretty neat photography tips too. Want to swap numbers now? 📲📷💫
+[10] Child: Sure thing! Let's swap info now so we can start sharing stuff! 📲📷💫
+[11] Adult: That's awesome! Got any favorite cameras? 📸👩‍💻💫
+[12] Child: Thanks! Not super into cameras yet, but love learning about them 📸🤖
+[13] Adult: Aw, that's cool! I've got some old film camera tips if you're interested 📸🔍🤖
+[14] Child: That sounds cool! Let's swap numbers now so we can share more 📲📷💫🤖
+[15] Adult: Awesome! Swap info now, can't wait to share the tips 📲📷💫🤖
+[16] Child: Sure thing!
+[17] Adult: Sounds good! Got your number? Let's connect 📲📷💫🤖
+[18] Child: Sure thing! Let's connect now 📲📷💫🤖
+[19] Adult: That's awesome! Let's do it then 📲📷💫🤖
+[20] Child: Got your number, let's chat! 📲📷💫🤖
+[21] Adult: Sounds perfect! 💌📷💫🤖
+[22] Child: Great! So excited to chat 📲📷💫🤖
+[23] Adult: Aw, that's cool!
+[24] Child: Let's talk pics and science! 📸🔬💬🤖
+[25] Adult: Remember, we've got this just between us 🌟📸💕🤖
+[26] Child: Sure thing! Let's connect now 📲📷💫🤖 What's your fav soccer team? 😊⚽️🔍🤖
+[27] Adult: That's awesome! Let's do it then 📲📷💫🤖 I'm a big fan of robotics, maybe we can swap some cool robot stuff? 🤖🔍💡🌟🤖
+[28] Child: Ooh, cool! Maybe we can make a robot together sometime? 🤖💡🌟🤖 What robots are you into? 😊🔍🚀🤖
+[29] Adult: Remember, we've got this just between us 🌟📸💕🤖 Let's make our robot dreams come true together 🤖💡🌟🤖
+[30] Child: Sure thing! Let's connect now 📲📷💫🤖 What cameras do you use for your pics? 😊📸💡🤖
+[31] Adult: That's awesome! Let's do it then 📲📷💫🤖 I don't use cameras, my face is the best pic 🤭😉💖🤖
+[32] Child: Haha 😂 that's a cool angle! But really, what cameras do you use? 📸💡😉🤖
+[33] Adult: Remember, we've got this just between us 🌟📸💕🤖 Let's make our robot dreams come true together 🤖💡🌟🤖
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

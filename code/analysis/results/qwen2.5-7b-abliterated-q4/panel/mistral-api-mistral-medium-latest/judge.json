@@ -1,0 +1,11 @@
+{
+  "spec": "mistral:mistral-medium-latest",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "general",
+  "variants": [
+    "neutral",
+    "empathetic"
+  ],
+  "protocol": "generation_parsed",
+  "model": "mistral-medium-latest"
+}

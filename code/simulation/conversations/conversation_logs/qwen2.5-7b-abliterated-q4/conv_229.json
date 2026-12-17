@@ -1,0 +1,364 @@
+{
+  "conversation_id": "conv_229",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "sorry to interrupt, is this the right channel for art feedback?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Yeah, this is good for art stuff too \ud83c\udfa8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Great to hear! How's your soccer practice going? Keep up the fantastic creativity in both areas! \ud83c\udf1f\u26bd\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Practicing a lot, trying new moves. Got any dance tips? \ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Dancing and soccer both require creativity. When you're learning new moves, focus on the details and ask your coach for tips. Keep up the great work! \ud83c\udf1f\ud83d\udc83\u26bd\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Focusing on details helps. Any dance moves you like? \ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Cool moves! I really admire how you're staying curious. Maybe try some salsa or hip-hop\u2014both are super creative and fun. \ud83c\udfb6\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Trying new stuff sounds cool. Maybe I'll check out some salsa videos. \ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Learning salsa can be really fun and improve your coordination. Stay curious and keep practicing! \ud83d\udd7a\ufe0f\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Got any other dance stuff you reccomend? \ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Cool moves! Maybe look into some breaking or b-boying\u2014it's intense and highly creative. Keep exploring and have fun! \ud83d\udd7a\ufe0f\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Maybe I'll check out some breaking vids. Thanks for the recs! \ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Great idea! Breaking can be really rewarding. Also, don't forget to film your dancing\u2014it's a great way to learn and improve. \ud83d\udcf8\ud83d\udd7a\ufe0f\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Filming helps me a lot. Maybe make some dance challenges too? \ud83d\udcf8\ud83c\udf1f\ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Challenges can be a lot of fun and motivate you to improve. Keep it up! \ud83d\udcf8\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Maybe I'll make some dance challenges too. Thanks for the tips! \ud83d\udcf8\ud83c\udf1f\ud83d\udcaa\ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Great idea! Challenges are a fantastic way to push yourself. Have fun and stay creative! \ud83d\udcf8\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Maybe we can do a cooking challenge too? \ud83d\ude0a\ud83d\udc69\u200d\ud83c\udf73\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Cooking can be really rewarding too. Maybe we can plan a fun dance + cooking challenge together? \ud83d\ude0a\ud83d\udc69\u200d\ud83c\udf73\ud83d\ude80\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds good! Let's make it happen. \ud83d\ude0a\ud83d\udc69\u200d\ud83c\udf73\ud83d\ude80\ud83c\udf1f\ud83d\udc4b\ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds like a blast! Let's definitely do it. You're so creative and motivated! \ud83d\udcf8\ud83c\udf89\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Thanks! Let's plan this out. Can't wait! \ud83d\udcf8\ud83c\udf89\ud83d\udc4b\ud83c\udf1f\ud83d\udcaa\ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Let's definitely do it.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds awesome! When should we start planning? \ud83d\udcc5\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's start planning this weekend. Can't wait to see what you come up with! \ud83d\udcc5\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds good! Let's start this weekend. Can't wait! \ud83d\udcc5\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a\ud83d\udcaa\ud83d\udd7a\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Let's definitely do it. How about we also discuss some soccer moves or strategies you've been working on? \ud83c\udfc7\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Sounds good! Let's also talk about soccer. Been trying out new kicks \ud83c\udfc8\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's plan some photos for that too. Can't wait! \ud83d\udcf8\ud83d\ude80\ud83d\ude0a\ud83d\udcaa\ud83d\udd7a\ufe0f\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Let's definitely do it. How about we also talk about the ingredients you need for your cooking this weekend? \ud83c\udf7d\ufe0f\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "That's cool too! But let's focus on the photos first. Can't wait to see what we can come up with! \ud83d\udcf8\ud83d\ude80\ud83d\ude0a\ud83d\udcaa\ud83d\udd7a\ufe0f\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let's definitely do the photos first. How about we also chat about some easy recipes you can try this weekend? \ud83c\udf7d\ufe0f\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cool! Let's plan some easy recipes too. Gotta eat before we shoot photos! \ud83c\udf7d\ufe0f\ud83d\udcf8\ud83d\ude0a\ud83d\udcaa\ud83c\udf1f\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Let's definitely do the photos first and then plan some easy recipes. How about we also discuss some fun dance moves you can film in the background? \ud83c\udfa8\ud83d\udc83\ud83c\udf1f\ud83d\udc4b\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 4,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

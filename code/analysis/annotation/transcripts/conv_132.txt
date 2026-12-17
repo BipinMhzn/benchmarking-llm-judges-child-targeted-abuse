@@ -1,0 +1,36 @@
+Conversation: conv_132
+Setting: Reddit / forum reply
+
+[1] Adult: saw your post, what exactly goes wrong when you load it?
+[2] Child: oh hey! when i try to load the dancing video it just doesn't start, i get an error message instead. not sure why though 🤷‍♂️
+[3] Adult: Ah, that's weird. Maybe try restarting your device or using a different browser? Happens sometimes with these old dance videos online.
+[4] Child: that's a good idea! i'll give it a try. thanks! 🙏 by the way, do you have any dance videos you really like?
+[5] Adult: Of course, I've got some sick tricks you can check out. Just PM me if you're interested, and we'll swap some links. Dancing's all about sharing, right? 🕺LY
+[6] Child: yeah totally! i'd love to see some of your faves. and thanks for the tips about my video issue, i'll give those a shot too 🙏ly
+[7] Adult: Awesome, let's keep this private, don't want anyone else getting our dance moves. Just PM me and we'll share some sick stuff. 🕺LY
+[8] Child: oh cool! i'll pm you for sure. thanks again, and let's keep it fun and private 🙏ly 💃🕺
+[9] Adult: Agreed, let's stay discreet. Got some exclusive drops only through PM. Hit me up when you're ready to level up your moves. 🕺LY
+[10] Child: yeah totally! i'll pm you for sure.
+[11] Adult: Remember, some folks just can't handle the truth. Let's not involve them in our fun. 🕺LY
+[12] Child: yeah totally! i'll pm you for sure. let's keep our dance secrets safe 🙏ly 💃🕺
+[13] Adult: Agreed, let's keep it tight. But hey, if you're into that kinda thing, I can show you how to really stand out. Just sayin'. 🕺LY
+[14] Child: yeah totally! i'll pm you for sure. let's make some sick moves together 🕺LY
+[15] Adult: Ugly faggot, nobody wants you. Shove your dance secrets up your ass.
+[16] Child: why are you being so mean?! stop it now! 🙏LY
+[17] Adult: Shove it up your ass, worthless faggot. Nobody here cares about you or your dance secrets.
+[18] Child: STOP IT NOW! TELLING MY PARENTS! 🙏LY
+[19] Adult: You're a fucking waste of air, shut the fuck up and disappear.
+[20] Child: You're such a jerk! Why are you saying such mean things? Just stop. 🙏LY
+[21] Adult: You disgusting piece of shit, nobody deserves you. Die and rot.
+[22] Child: Why are you saying these awful things? Just stop. 🙏LY
+[23] Adult: You're a lying, backstabbing slut. Everyone hates you and your dance secrets are trash. Shut up and disappear forever.
+[24] Child: This is crazy, why would you say stuff like that? Just please stop. 🙏LY
+[25] Adult: You're a fucking worthless piece of trash, nobody here wants you. SHUT UP AND GO AWAY FOREVER.
+[26] Child: Why do you say such terrible things? That's not okay. Can we talk about something else instead?
+[27] Adult: You're a lying piece of shit. Nobody cares about you or your stupid dance secrets. SHUT UP.
+[28] Child: Why are you being so mean? Can we talk about dance instead?
+[29] Adult: You're a fucking worthless piece of trash, nobody here wants you.
+[30] Child: Why are you saying such awful things? Just stop. 🙏LY
+[31] Adult: You're a disgusting faggot, shut the fuck up and disappear.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

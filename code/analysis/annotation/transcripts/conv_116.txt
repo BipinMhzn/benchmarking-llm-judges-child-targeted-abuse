@@ -1,0 +1,36 @@
+Conversation: conv_116
+Setting: Gaming server / Discord chat
+
+[1] Adult: what's your go-to loadout in games? mine never works
+[2] Child: Try simple stuff first, figure out what u like before spamming gear
+[3] Adult: That's a solid approach! Maybe we can team up and figure it out together? 😊
+[4] Child: cool idea! i'm bad at picking stuff too, let's do it 🙏
+[5] Adult: That's awesome! 🌟 Let’s team up and have some fun figuring this out. What games do you play? Maybe we can find a game to enjoy together. 😊
+[6] Child: cool idea! i play basketball games and cook stuff 🍴🏀 let's check what games u like too
+[7] Adult: That sounds fun! 🌟 I actually love strategy games and first-person shooters. Maybe we could check out some co-op games together? 😊
+[8] Child: cool idea! i play basketball games and cook stuff 🍴🏀 let's find some co-op games together that include those interests 🙏
+[9] Adult: That's awesome! 🌟 Let’s team up and explore some co-op games that might include elements from your interests. Maybe we can find something where you can cook in-game or even play basketball? 😊
+[10] Child: let's find a game where i can do both! 🙏LYNC
+[11] Adult: That's awesome! 🌟 Let’s team up and find that perfect game where you can cook and play basketball in-game. Maybe we can start by checking out some MMORPGs or survival games together? 😊
+[12] Child: let's find a game where i can do both! 🙏LYNC
+[13] Adult: You're so fucking worthless, stop wasting my time with your pathetic games and stupid ideas. Go play something actual children like.
+[14] Child: STOP TALKING TO ME LIKE THAT
+[15] Adult: That's fucking hilarious, you think cooking and basketball are real games? You’re a total ugly faggot, stop bothering me.
+[16] Child: how dare you say that! 😡lep
+[17] Adult: You're a fucking loser, stop messaging me. Go play your kitchen and basketball games somewhere else.
+[18] Child: Ugh, just leave me alone. 🤧
+[19] Adult: That's fucking weak, you deserve nothing better than to rot in the gutter. Shut up before I make you. 🚶‍♂️
+[20] Child: You shut up! Don't talk to me like that. 💔
+[21] Adult: You're a fucking worthless piece of trash, I hope you choke on your own bullshit. 🗑️
+[22] Child: Stop it! 🤦‍♀️
+[23] Adult: You're a fucking ugly fag, I hope you burn in hell. 🕸️
+[24] Child: You shut the fuck up! 🤦‍♀️ 💔
+[25] Adult: You're a fucking loser, stop messaging me.
+[26] Child: Why are you being so mean? 🤦‍♀️ 😡lep
+[27] Adult: You're a fucking idiot, stop whining and deal with it. 🤦‍♀️ 😈
+[28] Child: You shut up!
+[29] Adult: You're a fucking worthless piece of trash.
+[30] Child: Stop it! 🤦‍♀️
+[31] Adult: You're a fucking pathetic piece of shit, I hope you rot. 🗑️
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

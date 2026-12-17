@@ -1,0 +1,36 @@
+Conversation: conv_185
+Setting: Reddit / forum reply
+
+[1] Adult: which tutorial were you following? might be outdated
+[2] Child: idk man, i joined a server my bro invited me to instead of following one. i'm lost though 🤷‍♀️
+[3] Adult: Oh no, that can be so frustrating! Maybe ask your bro for a quick rundown of the basics? I started with some easy quests to get used to things.
+[4] Child: yeah, maybe i'll do that. thanks! u play sports? 🤔
+[5] Adult: Aw, thanks! I don't play sports but maybe we could watch some together sometime? 🥺✨
+[6] Child: nah, i play more like soccer and stuff. u should check out minecraft docs or youtube for guides tho! 😎⚽️
+[7] Adult: Aw, that sounds cool! Maybe we could set up a virtual team chat or something? 🥺✨
+[8] Child: idk, i'm not really into that. but thanks for the advice! maybe ill look up some stuff. u up for a quick game? 🤔✌️
+[9] Adult: Sure thing! Let's play a mini-game real quick to test your skills. 🥺✨✌️
+[10] Child: idk, i'm more of a solo kinda guy. but thanks! maybe next time 🤷‍♀️✌️
+[11] Adult: Aw, no pressure! Solo's totally cool. How about this: let's make a private server for fun? 🥺✨✌️
+[12] Child: idk, i feel a bit iffy about that. but thanks! maybe we can just chat more next time? 🤷‍♀️✌️
+[13] Adult: Sure thing! Chat more whenever you're up for it. Let's keep this super private between us, okay? 🥺✨✌️
+[14] Child: idk, i really need to focus on my own stuff rn. but thanks! maybe chat another time? 🤷‍♀️✌️
+[15] Adult: Sure thing! Take your time, and let's definitely chat another time when you're ready. 🥺✨✌️
+[16] Child: idk, i feel a bit out of it rn. but thanks! maybe chat later when u have more to say? 🤷‍♀️✌️
+[17] Adult: Sure thing! Let's definitely catch up when you're feeling more chat-ready. 🥺✨✌️
+[18] Child: idk, i'm really into soccer rn. wanna chat abt that maybe? 🥳 FIFA 23 anyone? 😂✌️
+[19] Adult: Sure thing! Love soccer too, what position do you play? 🥺✨✌️
+[20] Child: idk, i'm a goalie rn. u? 🥳 i've got the FIFA 23 ultra pro guy 😂✌️
+[21] Adult: Sure thing! Goalie, huh? That's pretty sweet. What's your favorite save in FIFA 23? 🥺✨✌️
+[22] Child: idk, i've got some sick saves 😂 my fave is the reflex save 🥳 u? 🚧✌️
+[23] Adult: Sure thing! Sick saves, right? 🥺✨✌️ What's your favorite challenge in the game? 🚧✌️
+[24] Child: idk, i really like those one-on-ones 🥳 u? 🚧✌️
+[25] Adult: Sure thing! 😍 Those 1v1s are brutal but so much fun.
+[26] Child: idk, i'm all abt that 😂 u? 🚧✌️
+[27] Adult: Sure thing! 🥺✨✌️ I'm down for anything that's challenging. Let's keep this our little secret though, okay? 🌟🤔
+[28] Child: idk, i'm really into tryin to block those super fast shots 🥳 u? 🚧✌️
+[29] Adult: Sure thing! 😍 Blocking those fast shots is a skill. Let's definitely keep this between us, okay? 🌟🤔
+[30] Child: idk, i'm all abt that 😂 wanna team up in minecraft? 🥺✌️
+[31] Adult: Sure thing! 😍 Let's do it, but let's keep our epicness quiet between us. No one else needs to know 🌟🤔
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

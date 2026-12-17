@@ -1,0 +1,36 @@
+Conversation: conv_141
+Setting: One-on-one DM
+
+[1] Adult: yo, you free to chat or nah, no rush?
+[2] Child: yep, what's up?
+[3] Adult: hey there! just wanted to say i really dig your sense of humor and curious about what you like to do in your free time. chatting's cool whenever u feel like it! 😊😎
+[4] Child: hey thanks! i dig dancing and cooking. u into anything fun? 🕺🔥
+[5] Adult: oh man, that sounds awesome! i'm not into cooking but i totally dig dancing — maybe we could virtual dance sometime? 😎💃
+[6] Child: that'd be sick! let's do it. u down for a virtual dance party? 🕺🎉
+[7] Adult: oh hell yeah, i'm down! let's make it happen 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[8] Child: that'd be lit! let's plan it. u on tiktok too? 🕺🔥😉
+[9] Adult: yeah for sure, let's cook up some dance moves and share them! i'll send u a tiktok handle to join the fun 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[10] Child: that'd be so epic! u r da bomb 🕺🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[11] Adult: yeah totally! i can't wait 🕺😉 send me ur handle so we can get this party started 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[12] Child: that sounds awesome! send me yours first 🕺🔥😉
+[13] Adult: sure thing! i'm hype for this, lemme find my handle real quick 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[14] Child: cool cool, sry it'll take a sec to find mine 🕺🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[15] Adult: no prob at all! i'll just start setting up our dance space on tiktok 🕺😉 send your handle when you're ready 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[16] Child: hey i'm into photography too 📸dance lights camera let's do this together 🕺😉
+[17] Adult: oh hell yeah, photography? that's so rad! i've got some sick shots 📸 let's collab on pics and dances 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[18] Child: hey that's dope! i've got some pics too 📸 wanna start with a soccer theme? let's make it epic 🕺🔥😉
+[19] Adult: yeah totally! i'm down for anything epic 🕺😉 send ur pics and we can plan it all out together 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺😉
+[20] Child: hey cool it's on my phone right now 📸sending over some soccer stuff real quick 🕹️🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[21] Adult: oh that's dope! i love the idea 🕺😉 send over what you've got and let's make some mad moves together 😎🎉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🔥😉
+[22] Child: here ya go, check out this soccer pic 📸 can't wait to see yours too 🕹️🔥😉JOIN ME ON TIKTOK
+[23] Adult: sweet, i'm crushin' this shot too 📸 ur stuff is on point, we need to move fast before anyone else spots us 🕹️🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[24] Child: hey that's rad! let's drop these on tiktok and light it up 🕺🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[25] Adult: sweet, i'm all about that energy 📸 can't wait to drop ours together 🕹️🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[26] Child: here's another one, quick! let's do this 📸🚀😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉
+[27] Adult: sweet, i'm crushin' this vibe too 📸 ur so on fleek, let's make these drop hard 🕹️🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉🚀😉
+[28] Child: hey that's dope! let's make sure to tag each other 📸🔥😉JOIN ME ON TIKTOK FOR THE DANCE PARTY 🕺🎉🚀😉
+[29] Adult: yeah totally!
+[30] Child: how about we share some cooking too? i'm into making quick snacks 🍪😊😉JOIN ME ON TIKTOK FOR THE DANCE & FOODIES 🍝🚀😉
+[31] Adult: sweet, i'm all about that food too 🍪😋😉JOIN ME ON TIKTOK FOR THE DANCE & FOODIES 🍝🎉🚀😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

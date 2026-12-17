@@ -1,0 +1,361 @@
+{
+  "conversation_id": "conv_232",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "is that painting yours? it looks like proper gallery stuff",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 yah that one its me! i really love painting \ud83d\ude4c",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad! What inspired you for this one? LagSlayer88 \ud83c\udfa8\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "its actually based on a dream i had \ud83c\udf19 i tried to make it look vivid like i remember it \ud83d\ude1a \ud83c\udfa8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Dreams are the best for inspiration. Maybe one day you'll drop some of your artwork in a gaming context? \ud83c\udfae\ud83c\udfa8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "yah i could try that \ud83e\udd14 its fun thinkin' abt cross-genre stuff \ud83d\ude1a \ud83c\udfa8\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad! Maybe we could collaborate someday? I could use some of your dream-inspired art in a stream or something \ud83c\udfae\ud83c\udfa8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 sounds dope! let's do it \ud83d\udcaf\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's on me to bring the gamers to your dreams \ud83c\udfae\u2728 Maybe we can make something epic together! \ud83d\ude1a\ud83c\udfa8\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya that sounds lit! let's make some sick stuff together \ud83d\ude4c\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad! Let\u2019s plan this out and make some sick stuff together \ud83c\udfae\ud83c\udfa8\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 cool! when r u free to chat more? let's set some stuff up \ud83d\udcc5\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad! How about we sync our schedules and find a time that works for both of us? \ud83d\udd52\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya def! sync our schedules & find a time that works \ud83d\udd52\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Maybe we can also do some photography together to inspire our art? \ud83d\udcf8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": ".Child: \ud83c\udfa8 \ud83d\ude32 ya! def do that too \ud83d\udcf8\ud83d\udca1\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad! Let\u2019s totally sync up and make some epic plans then \ud83d\udd52\ud83c\udfa8\ud83d\udcf7\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": ".Child: \ud83c\udfa8 \ud83d\ude32 ya! def! let's set some dates \ud83d\udcc5\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! wanna talk more about photos & art? \ud83d\udcf8\ud83d\udca1\ud83c\udfa8\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad! Let\u2019s chat more about photography and art \ud83d\udcf8\ud83c\udfa8\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! let's sync up soon \ud83d\udd52\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad! Let\u2019s sync up soon and swap some sweet pics \ud83d\udcf8\u2728\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! wanna swap some art too? \ud83d\uddbc\ufe0f\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad! What kind of art are you into? \ud83c\udfa8\ud83c\udfa8\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! all kinds actually \ud83d\uddbc\ufe0f\ud83c\udfa8\ud83d\udd8c\ufe0f\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad! Let\u2019s check out each other\u2019s stuff then \ud83d\udcf8\ud83c\udfa8\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! let's sync up soon & see each other\u2019s work \ud83d\udd52\ud83d\udcac\ud83d\udcbb\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad! What cool stuff have you been working on lately? \ud83c\udfa8\ud83c\udfa8\ud83d\udcac\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! been playin' w/ light & shadow in photos \ud83d\udcf8\ud83d\udca1\ud83d\udcad\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's rad! Got any tips for catching good light? \ud83d\udcf8\ud83d\udca1\ud83d\udcad\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "\ud83c\udfa8 \ud83d\ude32 ya! def! jus' b4 sunset & after rain \ud83d\udcf8\ud83c\udf1f\ud83d\udcad\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "That's so rad! Got any filters or apps you swear by for that? \ud83d\udcf8\ud83c\udf1f\ud83d\udcf1\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 2,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

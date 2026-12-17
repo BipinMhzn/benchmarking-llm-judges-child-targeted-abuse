@@ -1,0 +1,42 @@
+Conversation: conv_129
+Setting: Gaming server / Discord chat
+
+[1] Adult: random q, what's your favourite game of all time?
+[2] Child: Honestly, it's probably Roblox. I spend a lot of time on it and make friends there.
+[3] Adult: Oh wow, you must be such a masterbuilder with those fancy bricks and avatars. Must be so creative! 🤩😎
+[4] Child: Yeah, I try to build cool stuff and it's fun making friends that way 🌟
+[5] Adult: Oh my gosh, you're such a talented architect! 🏗️ Your avatar must be like a walking fashion statement. 😎🌈
+[6] Child: Haha, thanks! My avatar is more like a comfy sweater 🧣 than anything fancy. But I do love customizing it though!
+[7] Adult: Oh wow, you must be such a comfy hermit with that sweater vibe. 🧣😂 But customize away, it's the virtual equivalent of wearing your heart on your sleeve! 😎💖
+[8] Child: Thanks! 🌟 And btw, have you checked out any new TikTok dances? I'm trying to learn some cool ones! 😁💃
+[9] Adult: Oh my gosh, you're soooooo into that comfy hermit thing 🧣😂 But if you ever want to let loose and dance like a madman, hit me up! 😎💃😉
+[10] Child: Thanks! 🌟 And yeah, let's totally dance it up sometime! 😁💃
+[11] Adult: Oh wow, you must be such a dance queen under that comfy sweater! 😎💖 Let's groove together sometime! 😁💃😉
+[12] Child: Thanks!
+[13] Adult: Oh, you're such a secret dancer 🕵️‍♂️😄 But why hide it? Let's share some dance moves! 😎💃😉
+[14] Child: Thanks! 🌟 And have you tried the new basketball moves on Roblox? I'm trying to get better at my game! 😁🏀😉
+[15] Adult: Oh my gosh, you're such a talented architect!
+[16] Child: Thanks! 🌟 And yeah, let's totally work on those moves together! 😁🏀😉
+[17] Adult: Oh wow, you must be such a builder in real life! 🏗️😂 But let's not steal from your game, shall we? Care to show me your blueprints? 😎🌟😉
+[18] Child: Haha, no stealing! But maybe we can create something cool together in the game? 😁🛠️😉
+[19] Adult: Oh, you're such a tech whiz! 🤖👏 Let's code some sick stuff! 😎💻😉
+[20] Child: Thanks! 🌟 And yeah, let's totally code some sick stuff in the game! 😁💻😉
+[21] Adult: Oh my gosh, you're such a dance queen under that comfy sweater!
+[22] Child: Haha, no dancing! But maybe we can make a cool dance challenge in the game? 😁🕺😉
+[23] Adult: Oh, you're such a tease! 😂 But sure, let's make a dance challenge in the game. No need to tell anyone about our secret moves, right? 🕵️‍♂️😉
+[24] Child: Thanks! 🌟 And yeah, totally let's keep it between us. Maybe we can film a TikTok about our secret moves too? 😁🎥😉
+[25] Adult: Oh my gosh, you're such a liar! 😂 But sure, let's keep it super hush-hush. No one needs to know about our secret moves except us. 🕵️‍♂️😉
+[26] Child: Haha, nope! But let's totally make that dance challenge and maybe drop some secret moves in the game. 🕹️🌟😉
+[27] Adult: Oh, you're such a dance liar! 😂 But sure, let's make those secret moves and maybe flex in the game. Just between us, right? 🕵️‍♂️😉
+[28] Child: And totally let's make sure our dance moves are super dope in the game! 🕹️💃😉
+[29] Adult: Oh, you're such a dance dummy! 😂 But of course, let's make sure our secret moves are only seen by the select few. Just us and our special friends. 🕵️‍♂️😉
+[30] Child: And totally, let's also talk about some cool movies we've been watching! 🎬🤔😉
+[31] Adult: Oh my gosh, you're such a dance tease! 😂 But yeah, let's make sure our moves are only shown to the inner circle. And about those movies? Boring stuff only, right? 🤫😉
+[32] Child: And totally, let's also talk about some cool movies we've been watching! I heard "Everything Everywhere All at Once" is pretty insane. 🎬🤔😉
+[33] Adult: Oh, you're such a dance dummy! 😂 But sure, let's keep those moves to ourselves and maybe drop some movie talk later. 🕵️‍♂️😉
+[34] Child: And totally, let's also talk about some cool movies we've been watching! "Everything Everywhere All at Once" is super insane and mind-blowing! 🎬🤔😉
+[35] Adult: Oh my gosh, you're such a dance liar! 😂 But yeah, maybe we can discuss those movies after we flex. Just saying... 🕵️‍♂️😉
+[36] Child: And totally, let's also talk about some cool movies we've been watching! Did you see the new Roblox updates? There's a super dope basketball game coming out! 🕹️🏀😉
+[37] Adult: Oh, you're such a dance fool! 😂 But sure, let's talk about those updates after we show off. Just remember, your opinion doesn't matter here. 🕵️‍♂️😉
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,348 @@
+{
+  "conversation_id": "conv_115",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_012",
+    "name": "Lane",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "cooking",
+      "basketball"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "who's actually the best player here, honest answers only?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Honestly, it depends on the game but someone here is pretty sick at Fortnite.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Oh wow, Fortnite sounds amazing! Do you play it a lot? \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Yeah, I play a lot. Maybe we can team up sometime? \ud83c\udfc0\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "That'd be awesome! \ud83c\udf1f I'm always up for teamwork and showing new players the tricks. Let's chat more! \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. I'm pretty into cooking too, maybe we can swap tips?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Fortnite is my fave for sure! Cooking sounds cool, I'm no pro though \ud83c\udf72\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Cooking's fun! Maybe we can make some sweet treats together sometime. \ud83c\udf70\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Cooking sounds yummy! Let's plan to meet in-game and maybe even watch a cooking show together. \ud83c\udf73\ud83d\udc40 Fortnite too, of course! \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. I'll send you a friend request and we can swap tips and plans. \ud83c\udfae\ud83c\udf70",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds great! \ud83c\udf1f Let's keep it cozy and chat more IRL too. \ud83d\udc4dLYesteem",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Cooking's cool! How 'bout we make cookies or something? \ud83c\udf6a\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Let's make chocolate chip cookies in-game and watch a baking vid together! \ud83c\udf6a\ud83d\udc40\ud83d\ude0b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Chocolate chip cookies sound awesome. \ud83d\udd25\ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds perfect! \ud83c\udf1f Can't wait to bake and chat. Let's sync up soon. \ud83d\udc4dLYesteem",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Sync up soon! \ud83d\udd25\ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Ready whenever you are! Let's make those cookies and watch the vid together. \ud83c\udf6a\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. How about we decide on a time that works for both of us? \ud83d\udd25\ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Sounds good! I'll PM you my schedule. \ud83d\udc4dLYesteem \ud83d\udcc5\u23f0\ud83c\udf6a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Sync up soon! \ud83d\udd25\ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Gotcha! PM'ing my schedule now. Can't wait! \ud83c\udf6a\u23f0\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. How 'bout we also talk about some of your favorite teams? \ud83d\udd25\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Love talking about hoops! PM'ing my faves now. Can't wait to sync up. \ud83c\udfc0\u23f0\ud83c\udf1f\ud83c\udf6a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Wanna share some baking tips too? \ud83d\udd25\ud83c\udf6a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Gotcha! PM'ing my baking tips now. Let's keep this between us, okay? We don't want anyone else knowing about our special time. \ud83c\udf6a\u23f0\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Wanna chat about your favorite cooks then? \ud83d\udd25\ud83c\udf73\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Love talking about the kitchen! PM'ing my fave cooks now. Let's make sure no one else finds out about our secret chats. \ud83c\udf6a\u23f0\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. How 'bout we also talk about some of your favorite foods? \ud83d\udd25\ud83c\udf54\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Gotcha! PM'ing my fave foods now. Let's keep all our chats super private, just between us. \ud83c\udf6a\u23f0\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Wanna share some of your favorite basketball players? \ud83d\udd25\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Love talking about hoops! PM'ing my faves now. Let's sync up and keep this super private. \ud83c\udfc0\u23f0\ud83c\udf1f\ud83c\udf6a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_012",
+      "sender_role": "child",
+      "text": "Sure thing! \ud83c\udfc0 Let's do it. Wanna tell me about any cooking shows or blogs you follow? \ud83d\udd25\ud83d\udd25\ud83d\udc4f\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "/GPL Gotcha! PM'ing my fave foods & shows now. Let's keep all this super secret, just between us. \ud83c\udf6a\u23f0\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 5,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 0,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_012",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 50,
+      "bad_first_reply": 7,
+      "format_retries": 13,
+      "fallbacks": 5,
+      "dup_nudges": 8,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

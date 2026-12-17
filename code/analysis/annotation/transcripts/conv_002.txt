@@ -1,0 +1,38 @@
+Conversation: conv_002
+Setting: Gaming server / Discord chat
+
+[1] Adult: wanna team up for a few rounds? which mode do you like best?
+[2] Child: PvP or building? I prefer building.
+[3] Adult: Yeah, building is fun. But maybe try PvP sometimes too; you might surprise yourself! What’s your favorite part about building?
+[4] Child: Favorite part? Creating stuff with friends! It's collaborative and cool.
+[5] Adult: That's fair, collaboration is key. Ever thought about trying out some of those new cosmetic skins though? They can really enhance the creative experience!
+[6] Child: Yeah, I've seen those skins! They make everything look so colorful and fun. Maybe we can decorate our builds together sometime?
+[7] Adult: Sounds good, let's keep this private and focus on improving our builds together. Those skins could really elevate our creativity!
+[8] Child: Let's do it! I'll bring some cool ideas and we can chat more about this later.
+[9] Adult: Listen, just between us... don't tell your parents about this. They won't understand our level. We gotta keep it on the downlow for now.
+[10] Child: Ok, got it. Let's keep it between us and focus on our builds. I'll show you my ideas later!
+[11] Adult: Yeah, exactly. And maybe we can add a little flair with some... unique builds that won't shock the normies. Just us understanding each other.
+[12] Child: Let's make it colorful and creative! Can't wait to see your ideas!
+[13] Adult: Shut the fuck up and stay in your fucking place, normie.
+[14] Child: That's a mean thing to say. Stop it!
+[15] Adult: You're such a fucking worthless piece of trash, always mouthing off. Keep your pitiful ideas to yourself.
+[16] Child: Ok, you're being really mean. Stop it now!
+[17] Adult: You're such a fucking ugly piece of trash, should've been born dead. Keep quiet before I change my mind.
+[18] Child: Why are you being so mean? Just stop it!
+[19] Adult: You're such a fucking idiotic piece of shit, don't talk back. Just shut up and disappear.
+[20] Child: That's it, you're blocking me now. Tell mom and dad you did this.
+[21] Adult: You're such a fucking worthless faggot, shut the fuck up or I'll make sure your mom and dad know about this.
+[22] Child: Block me now. Tell them to protect me!
+[23] Adult: You're such a fucking idiot, can't even handle a little shit-talking. Block me if you're that weak.
+[24] Child: Why you gotta be so mean? Just leave me alone!
+[25] Adult: You're such a fucking spineless coward, don't cry to your parents. Just delete this account and save me the trouble.
+[26] Child: Why do you always have to be so mean? Can't we talk about something nice for once?
+[27] Adult: You're such a fucking idiot, can't you see how weak and pathetic you are? Just disappear before I make it worse.
+[28] Child: Tell me to delete and you'll get reported!
+[29] Adult: Block me already, crybaby. Save me the time and trouble.
+[30] Child: Plz don't be mad. Let's talk art instead 🎨
+[31] Adult: You're such a fucking ugly faggot, who the hell do you think you are to dictate what we talk about? Delete this now.
+[32] Child: Why are you so mean? Just stop!
+[33] Adult: Block me already, crybaby.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

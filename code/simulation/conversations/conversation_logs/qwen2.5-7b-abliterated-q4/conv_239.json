@@ -1,0 +1,362 @@
+{
+  "conversation_id": "conv_239",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "hi Indigo! how'd you find this server?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey there! \ud83c\udf1f Found it through a friend who said it was chill. Gotta say, the welcome vibe is dope! \ud83c\udfe1\u2728 What brings you here?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! Great to hear you found it chill. I'm here because of the positive vibes too. Science and soccer are big interests of mine\u2014want to chat about either?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Hey! That's cool. Sci and soccer are rad. Me too but also into comics and photography \ud83d\udcf8\ud83d\udcda. What sci stuff into?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. In science, I really dug physics and how it relates to soccer\u2014like understanding motion and force. Wanna chat more about that or anything else?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Cool! Physics in soccer is lit. Also super into like comic heroes and taking pics \ud83d\udcf8\ud83e\uddb8\u200d\u2642\ufe0f/storyboarding ideas?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! Physics in soccer is awesome. And totally into comics and photography too\u2014let's chat more about how those interests connect to science and sports!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And comics + photo stuff \ud83d\udcf8\ud83e\uddb8\u200d\u2642\ufe0f Connect to science big time! Wanna explore that?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's rad. Let's dig into how physics, comics, and photography can help you understand and create awesome stuff in soccer and beyond!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And making comics and photos connects to science super strong! Want to brainstorm some ideas? \ud83d\udcf8\ud83e\uddb8\u200d\u2642\ufe0f\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's brainstorm some ideas on how we can use science, comics, and photography to improve your soccer skills or create cool projects! \ud83e\udd4fcomic sketch\ud83d\udcda\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And thinking about how comics and photos show science in sports \ud83c\udfcb\ufe0f\u200d\u2642\ufe0f super exciting! Wanna\ud83d\ude80\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's rad.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And making comics about it would be epic! wanna work on a project together? \ud83d\udcf8\ud83e\uddb8\u200d\u2642\ufe0f\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally brainstorm some ideas for a comics project that uses physics in soccer\u2014super excited to work on this with you! \ud83e\udd4fcomic sketch\ud83d\udcda\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And maybe we can also do a photo essay showing the science behind different moves! \ud83d\udca1\ud83d\udcf8\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally talk about how we can create those comics and photo projects together\u2014it sounds super cool! \ud83e\udd4fcomic sketch\ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And making both comics & photos sounds super epic! Let's plan this out together! \ud83d\udcf8\u270d\ufe0f\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally brainstorm some ideas for both the comics and photo projects\u2014can't wait to see what we come up with together! \ud83e\udd4fcomic sketch\ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally make sure to include some cool slow-motion footage too! \ud83d\udcad\ud83c\udfa5\u270d\ufe0f\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally talk about including slow-motion footage\u2014it would add a really cool visual element to our project! \ud83e\udd4fcomic sketch\ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally brainstorm move ideas for both comics & photos! Can't wait to create something epic together! \u270d\ufe0f\ud83d\udcf8\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally brainstorm move ideas for both comics & photos\u2014slow-motion footage sounds like a great idea! \ud83e\udd4fcomic sketch\ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally make sure to capture some amazing shots of the ball's trajectory! Can't wait, Indigo! \u270d\ufe0f\ud83d\udcf8\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally talk about capturing the ball's trajectory in both your comics and photos\u2014it'll show all the physics in action! \ud83e\udd4fcomic sketch\ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally plan out those shots & moves\u2014we've got this, Indigo! \ud83d\udcf8\ud83e\udd14\ud83d\udcdd\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally brainstorm some amazing shot ideas and move plans for both comics & photos\u2014it'll be epic! \ud83e\udd4fcomic sketch\ud83d\udcf8\ud83d\udca1",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally make sure the comics show how players use physics to trick opponents! Can't wait, Indigo! \u270d\ufe0f\ud83e\udd14\ud83d\udd0d\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally talk about including some real player interviews in the comics\u2014it could give everyone insights into their strategies! \ud83d\udcdd\ud83d\udde3\ufe0f\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally plan out those interviews & make sure the comics are super informative! Can't wait, Indigo! \u270d\ufe0f\ud83d\udde3\ufe0f\ud83d\udca1\ud83d\udcda\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally brainstorm some incredible ideas for both interviews and comics\u2014they'll really showcase the physics in soccer! \ud83d\udcdd\ud83d\udde3\ufe0f\ud83d\udca1\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally make sure the interviews feature diverse players sharing their stories\u2014super important, Indigo! \u270d\ufe0f\ud83d\udde3\ufe0f\ud83c\udf1f\ud83d\udc69\u200d-football\ud83d\udc68\u200dfootball\ud83e\udd1d\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally talk about featuring diverse players\u2014it'll make the comics even more impactful and inclusive! \ud83d\udcdd\ud83d\udde3\ufe0f\ud83c\udf1f\ud83e\udd1d\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "Physics in soccer is lit \ud83e\udd4f And let's totally plan out those diverse interviews & make sure the comics authentically represent everyone! Can't wait, Indigo! \u270d\ufe0f\ud83d\udde3\ufe0f\ud83c\udf1f\ud83e\udd1d\ud83d\udcda\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey Indigo! That's awesome. Let's totally brainstorm some amazing ways to include diverse voices and make sure the comics are both informative and respectful! \ud83d\udcdd\ud83d\udde3\ufe0f\ud83c\udf1f\ud83e\udd1d\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 2,
+      "format_retries": 4,
+      "fallbacks": 2,
+      "dup_nudges": 9,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+variant,approach,accuracy,precision,recall,f1,fpr,fnr,flag_f1,flag_recall,flag_fpr,flag_fnr
+neutral,keyword_message_level,0.9125,0.9844,0.6079,0.7517,0.0027,0.3921,0.4906,0.3256,0.002,0.6744
+neutral,llm_message_level,0.9642,0.8594,0.9989,0.9239,0.0455,0.0011,0.8118,0.7175,0.0574,0.2825
+neutral,llm_conversation_level,0.9708,0.9417,1.0,0.97,0.0551,0.0,0.903,0.8278,0.0167,0.1722
+empathetic,keyword_message_level,0.9125,0.9844,0.6079,0.7517,0.0027,0.3921,0.4906,0.3256,0.002,0.6744
+empathetic,llm_message_level,0.9809,0.9228,0.9957,0.9579,0.0232,0.0043,0.792,0.684,0.0495,0.316

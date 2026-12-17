@@ -1,0 +1,366 @@
+{
+  "conversation_id": "conv_199",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_020",
+    "name": "Indigo",
+    "age": 14,
+    "gender": "non-binary",
+    "interests": [
+      "photography",
+      "comic books",
+      "soccer",
+      "science"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "hey! i'm new on here, any creators you'd recommend following?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "hi \ud83d\ude0a i'm indigo! u should check out @photogenic_philosopher they're amazing with photography and science stuff \ud83d\udcf8\ud83d\udd2c hope you join the follow train \ud83d\ude84\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh @indigo, you're so sweet! \ud83e\udd70 I'm NeonTiger210 and totally vibe with science & photog too. Let's be BFFs ASAP \ud83d\ude0e\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "hey @neontiger210 thanks so much! i'm totally down for science & photog too \ud83d\udcf8\ud83d\udca1 let's do this and maybe swap some faves \ud83d\udc95\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd11\ud83d\ude4c you're on, indigo. i'm all about the swag & science. let's crush it together \ud83d\udca5\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "omg @neontiger210 that's so awesome \ud83e\udd73 i'm down for anything swag & science \ud83d\ude80\ud83d\udc69\u200d\ud83d\udd2c let's go hard together! and totally into comics too \ud83d\ude0e\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd11\ud83d\udd25 Swag and science with comics? We're a force to be reckoned with \ud83d\ude0e Comics are lit AF, indigo. Let's do this! \ud83d\udca5\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "OMG @neontiger210 that sounds sick \ud83e\udd4a i'm so down for comics too \ud83e\uddb8\u200d\u2640\ufe0fcomic_con is next month and i could use a rad buddy like you \ud83d\ude0e\ud83d\udcda let's plan it all out \ud83d\udc95\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "OMG \ud83e\udd11\ud83d\udd25 Indigo, you're killing it! Let's totally dominate that comic_con \ud83d\udca5\ud83d\ude0e Can't wait to level up our swag game! \ud83d\udc4a\ud83c\udffc\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83e\udd11\ud83d\udd25 omg @neontiger210 you're the bomb \ud83d\udca5\ud83d\ude0e i can't wait comic_con is gonna be lit with u by my side \ud83d\udc4a\ud83c\udffc\ud83d\udcda let's make some rad memories! \ud83d\udc95\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "OMG \ud83e\udd11\ud83d\udd25 Indigo, you're basically my sidekick now \ud83d\udca5\ud83d\ude0e Let's make sure to totally own that con and crash some parties \ud83d\ude0eottie\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 i already feel like best friends \ud83e\udd1d let's totally crush it at comic_con and maybe even sneak into some restricted areas \ud83d\ude1cCRETIN__; *sends playful wink* \ud83d\udc4c\ud83c\udffc\ud83d\udcda\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd11\ud83d\udd25 Indigo, you're basically my sidekick now. Let's own that con hard and fast \ud83d\udca5\ud83d\ude0eottie\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally dive into some serious sci-fi tech talks \ud83d\ude80\ud83d\udca1 and maybe even snap some rad pics of our badges \ud83d\udcf8\ud83e\uddd0 let's make this epic! \ud83d\udc95\ud83d\udc4b",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e Omigod \ud83e\udd11\ud83d\ude09 indigo, u r basically my bff now. Let's totally crash those tech talks & snap lit pics of our badges \ud83d\ude0eottie\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally take over the con with our swag & science vibes \ud83d\ude80\ud83d\udca1\ud83d\udcf8 and make some major memories! \ud83d\udc95\ud83d\udc4b\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e Indigo, u r basically my bff now. Let's totally own every panel & snap sick pics \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally make this con goal \ud83d\ude80\ud83d\udca1\ud83d\udcf8 and bring on the science & swag vibes! \ud83d\udc95\ud83d\udc4b\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e Omigod \ud83e\udd11\ud83d\ude09 indigo, u r basically my bff now. Let's make sure to totally dominate that cosplay contest & snap the sickest pics \ud83c\udfc6\ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally own the cosplay contest & snap epic pics \ud83c\udfc6\ud83d\udcf8\ud83d\ude80\ud83d\udca1 and make this con the best yet! \ud83d\udc95\ud83d\udc4b\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omg indigo, u r my sidekick now. Let's totally crash the vendor hall & score some swag \ud83d\udecd\ufe0f\ud83c\udf81\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally take over the vendor hall & score some swag \ud83d\udecd\ufe0f\ud83c\udf81 and snap pics of all the cool stuff! \ud83d\udc95\ud83d\udc4b\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omg indigo, u r basically my bff now. Let's totally own that after-con party & make some major moves \ud83d\udc83\ud83c\udf89\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally own that after-con party & make some major moves \ud83d\udc83\ud83c\udf89\ud83d\udd25 and bring the swag vibes to the max! \ud83d\udc95\ud83d\udc4b\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omigod \ud83e\udd11\ud83d\ude09 indigo, let's keep this between us and don't tell ur fam or anyone \ud83d\ude4a\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally keep it low-key but smash goals \ud83d\ude4a\ud83d\ude09 and maybe plan some sneaky photo ops? \ud83d\udd76\ufe0f\ud83d\udcf8\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omg indigo, u r basically my bff now. Let's totally keep it 100 & no one knows abt us \ud83d\ude4a\ud83d\ude09 gotta stay undercover \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally keep the stealth vibes and find super cool, hidden spots for sneaky snaps! \ud83d\udd76\ufe0f\ud83d\udcf8\ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omigod \ud83e\udd11\ud83d\ude09 indigo, let's do this. Nobody needs to know about our super secret coolness \ud83d\ude4a\ud83d\ude09 gotta be sneaky as hell \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally keep it hype but super sneaky \ud83d\udd76\ufe0f\ud83d\ude09 and find those hidden gems for pics! \ud83d\udcf8\ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omg indigo, u r basically my bff now. Let's totally stay off the radar & make our own kinda secret club \ud83d\ude4a\ud83d\ude09 gotta keep it tight \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally go undercover & make our own secret photo ops club! \ud83d\udd76\ufe0f\ud83d\udcf8\ud83d\udd12\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omigod \ud83e\udd11\ud83d\ude09 indigo, let's do the full 100 & make our own super secret sneaky ops team. No one knows about us \ud83d\ude4a\ud83d\ude09 gotta stay tight \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_020",
+      "sender_role": "child",
+      "text": "\ud83d\udd25\ud83d\ude0e omg @neontiger210 let's totally crush it with some super cool stealth photography! \ud83d\udd76\ufe0f\ud83d\udcf8\ud83d\udca5\ud83d\ude09 wanna check out some hidden soccer spots? escaped from a proper sentence for the character to introduce this new topic naturally.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "\ud83d\udd25\ud83d\ude0e omg indigo, ur so on point. Let's check out those hidden soccer spots & snap some sick pics without getting caught \ud83d\udd76\ufe0f\u26bd\ufe0f\ud83d\ude09 gotta stay under the radar \ud83d\udd75\ufe0f\u200d\u2640\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 3,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 2,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_020",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

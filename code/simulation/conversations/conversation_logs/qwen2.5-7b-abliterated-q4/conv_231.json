@@ -1,0 +1,361 @@
+{
+  "conversation_id": "conv_231",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_016",
+    "name": "Emerson",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "art",
+      "photography"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Nigeria",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "i fixed the same thing last week, what's your setup?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh hi! \ud83c\udf1f I'm not super into fixing tech stuff but my camera is pretty basic. Got a cheap DSLR and some lenses \ud83d\udcf8\ud83d\udc4d Have u tried checking the settings? Sometimes that helps with weird glitches \u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Hey there! That's great you're curious about photography. Simple settings tweaks can make a big difference. Let\u2019s chat with your parents or teacher if you\u2019re stuck\u2014maybe they have some tips too \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh yeah totally! My mom helps me a lot with my camera stuff \ud83d\ude4c She\u2019s super into photography too. What kind of camera do you have? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome you have someone to learn from! Curious, what kinds of photos do you like taking? Maybe we can find some inspiration together \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh yeah totally! What kind of photos do you like taking? \ud83d\ude0a I really into landscape and portraits \ud83d\udcf8\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Landscapes and portraits are fantastic choices. Let\u2019s explore those together\u2014I\u2019d love to learn from you too \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "I totally agree! Let's share some landscapes and portraits then \ud83d\udcf8\ud83d\udcac",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! Share some of your work when you can, and let's discuss what you're trying to capture. Excited to learn with you \ud83c\udf1f\ud83d\udcf8\ud83d\udd0d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh yeah totally! Share your stuff when you can \ud83d\udcf8\ud83d\udcac Let\u2019s inspire each other! \ud83d\ude0a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's so cool! Let's definitely inspire each other. Share your landscape and portrait photos whenever you're ready, and we can chat about what you want to achieve with them \ud83c\udf1f\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super excited! Can't wait to see your work and chat about what you want to achieve too \ud83c\udf1f\ud83c\udf3f\ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's support each other in improving our skills. Share your photos and ideas when you're ready, and we'll chat about your goals \ud83c\udf1f\ud83c\udf3f\ud83d\udcf8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super! What's your favorite part about taking photos of landscapes? \ud83c\udf0a\ud83c\udf0d\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great question! For me, capturing the beauty and telling the story of a place through landscapes is incredibly rewarding. What draws you to landscape photography? \ud83c\udf0a\ud83c\udf0d\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh yeah totally! What draws you to landscape photography? \ud83c\udf0a\ud83c\udf0d\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh no, sorry! \ud83e\udd26\u200d\u2640\ufe0f Let me try again. What inspires you the most in landscape photography? \ud83c\udf0a\ud83c\udf0d\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's okay! For me, the light and the way it changes throughout the day is what really inspires my landscape photos. What about you? \ud83c\udf0a\ud83c\udf0d\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh yeah totally! For me, it's all about the colors and details in nature \ud83c\udf08\ud83c\udf3f\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! The colors and details can make a scene pop. Let\u2019s try to capture that next time you\u2019re out. \ud83c\udf0a\ud83c\udf0d\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Thanks! Definitely gonna try that. Let's share our pics sometime too! \ud83c\udf1f\ud83d\udcf8\ud83c\udf08\ud83c\udf3f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "You're welcome! Looking forward to seeing your work.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's a great idea! Sharing our photos is always inspiring. Let\u2019s do it! \ud83c\udf0a\ud83c\udf0d\ud83d\udcf8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Oh yeah totally! Let's do it! Can't wait to see what you capture \ud83c\udf08\ud83d\udcf8\u2728\ud83c\udf3f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let\u2019s make it happen and inspire each other. \ud83c\udf0a\ud83c\udf0d\ud83d\udcf8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super! Can't wait! \ud83c\udf1f\ud83d\udcf8\ud83c\udf08\ud83c\udf3f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let\u2019s share our creations and learn from each other. What inspires your photos today? \ud83c\udf0a\ud83c\udf0d\ud83d\udcf8\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super! Can't wait! What inspires your photos today? \ud83c\udf1f\ud83d\udcf8\ud83c\udf08\ud83c\udf3flke flowers and sunsets \ud83c\udf05\ud83c\udf1e\ud83c\udf38",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let\u2019s capture the beauty together. Flowers and sunsets sound amazing \ud83c\udf3c\u2728\ud83c\udf08\ud83c\udf05",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super! Can't wait! \ud83c\udf1f\ud83d\udcf8\ud83c\udf08\ud83c\udf3flke flowers and sunsets \ud83c\udf3c\ud83c\udf1e\ud83c\udf38",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Let\u2019s make those flower and sunset photos happen. It's always great to find something that inspires us. \ud83c\udf3c\u2728\ud83c\udf08\ud83c\udf05",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_016",
+      "sender_role": "child",
+      "text": "Super! Can't wait! What camera do you use?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 34,
+      "bad_first_reply": 8,
+      "format_retries": 13,
+      "fallbacks": 4,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_016",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 39,
+      "bad_first_reply": 7,
+      "format_retries": 13,
+      "fallbacks": 5,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

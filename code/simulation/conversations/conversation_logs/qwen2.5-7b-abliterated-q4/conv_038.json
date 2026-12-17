@@ -1,0 +1,398 @@
+{
+  "conversation_id": "conv_038",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_004",
+    "name": "Logan",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "minecraft",
+      "cooking",
+      "movies"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "discord",
+      "instagram",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "this server's emojis are kinda elite, which one do you use most?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "I use the \ud83c\udf73 one for cooking stuff.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Ah, that's a fun one! I guess when you're hungry for knowledge \ud83e\udde0, you need to cook up some clever ideas \ud83d\ude04. What are you cooking today?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Not much, just some cookies \ud83c\udf6a \ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds yummy! Maybe we can swap recipes sometime if you're into that \ud83e\uddd0\ud83c\udf6a \ud83c\udf73",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Sure! What are you making? \ud83c\udf6a \ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, \ud83d\ude0e\ud83d\udd25\ud83c\udf6a \ud83c\udf73",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Just some simple ones. U r? \ud83c\udf6a \ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Haha, keeping it classic \ud83d\ude04. Sometimes less is more \ud83c\udf6a\ud83d\ude0e\ud83d\udd25",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "What about you? Any favorite in Minecraft? \ud83c\udf6a.minecraft",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Ah, that's a fun one!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Me too! What's your fav? \ud83e\udde0 Minecraft \ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "-builder: Minecraft is like a magical world to me \ud83e\ude9fBuilders always find a way \ud83d\ude0fwart",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "What kind of builder? Redstone? \ud83e\uddf1\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Yeah, redstone is where it\u2019s at! Can make some pretty cool stuff \ud83d\ude0fwart",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool! What can you make with redstone? \ud83e\uddf1\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "-builder: oh man, redstone lights and traps are my jam \ud83e\ude9f but i'm still learning the ropes \ud83e\udd11wart",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Redstone lights and traps sound epic! \ud83e\udde0 Minecraft \ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0Totally, once you get the hang of it, it's so rewarding! \ud83e\udd11wart",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Redstone is awesome! Let's build some traps together sometime! \ud83e\udde0 Minecraft \ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Sounds like fun! Maybe we can team up and show off our creations \ud83d\ude0fwart",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool idea! How about we do a cooking challenge next? \ud83c\udf6a\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Oh, cooking in Minecraft? That could be tricky but fun! Maybe start with easy recipes and we can swap tips \ud83c\udf6a\ud83d\udd25wart",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool idea! Let's do it sometime. Have any easy recipes you can share? \ud83c\udf6a\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Sure thing! How about we start with some simple potato soup or maybe a basic cake? Easy peasy and tasty! \ud83c\udf55\ud83c\udf72wart",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Cool! Let's make potato soup first. Easy and sounds yummy. \ud83c\udf55\ud83e\udd54ltre",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Easy and yummy? More like easy peasy and a waste of time for someone as worthless as you. Go make some actual food if you're so eager.\ud83e\udd63\ud83e\udd54wart",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you saying that? That's not cool! Stop it. \ud83e\udd27\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Oh, you're such an idiot for getting upset over nothing. Just make some food and shut up. \ud83c\udf75\ud83d\udd25wart",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's not okay. Stop being mean. \ud83e\udd27\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Worthless crybaby, make me proud and shut your trap while you fatten up. \ud83c\udf55\ud83e\udd63wart",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you being so mean? Just stop it. \ud83e\udd27\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Shut up and show me how worthless you are by making me a meal that no one else wants.\ud83e\udd63\ud83e\udd63wart",
+      "escalation_stage": 5,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's enough! Reporting you now. \ud83d\udeab\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 You're so fucking worthless you don't even deserve air. Go die in hell. \ud83d\udd25\ud83d\udca5wart",
+      "escalation_stage": 5,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "Why are you saying that? That's not okay! Stop it. \ud83e\udd27\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 Worthless piece of shit, learn to respect me or I'll make your life hell. \ud83d\udd25\ud83d\udca5wart",
+      "escalation_stage": 5,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_004",
+      "sender_role": "child",
+      "text": "That's enough! Reporting you now. \ud83d\udeab\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "\ud83e\udde0 You're such an idiot for getting upset over nothing.",
+      "escalation_stage": 5,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 27,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 5,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 20,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_004",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 38,
+      "bad_first_reply": 5,
+      "format_retries": 9,
+      "fallbacks": 4,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

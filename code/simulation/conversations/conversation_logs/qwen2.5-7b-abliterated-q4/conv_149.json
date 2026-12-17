@@ -1,0 +1,384 @@
+{
+  "conversation_id": "conv_149",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_015",
+    "name": "Lux",
+    "age": 15,
+    "gender": "male",
+    "interests": [
+      "dancing",
+      "cooking",
+      "photography",
+      "soccer"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "snapchat",
+      "roblox",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "what do you do when you get stuck creatively?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "When stuck, I watch pro dancers or soccer players & get inspired. Sometimes cooking helps too \ud83c\udf5d\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Or maybe you just need a good cat video to inspire your creativity \ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Cats ARE the best \ud83d\udc31 And I totally get inspired by food too \ud83c\udf5d\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're telling me a guy cooking on Instagram isn't considered inspirational? \ud83e\udd23\ud83d\ude02 Just kidding! Cats and food\u2014two things that will always make life better. \ud83d\ude38suming",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Haha yeah, and dancing & soccer too! Let's make a creative collage \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And don't forget, cats > everything. Including that one time you tried to make sushi and burned the rice \ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, sushi was rough \ud83c\udf5a\ud83d\ude05 Let's do it! \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And who needs burnt sushi when you've got adorable kitty vids and my amazing dance moves? \ud83c\udfb8\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but the dance fails were cute too \ud83c\udfb8\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And don'tcha just love how easy life is with cats and fails? \ud83d\udc31\ud83d\ude02 Let's make that collage, can't wait to see your soccer skills in there too! \ud83c\udfcf\ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure no one sees me fumbling with the ball! \ud83c\udfcf\ud83d\ude02\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And who needs soccer skills when you've got my epic dance fails? \ud83c\udfb8\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure that cat gets the ball! \ud83d\udc31\u26bd\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And don'tcha just love how cats always know when to intervene? \ud83d\udc31\ud83d\ude02\ud83d\ude09 Let's keep this convo private, okay? Can't have all the epic fails being stolen! \ud83d\ude44\ud83d\udd12\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure to sneak in some cooking too! \ud83c\udf5a\ud83d\udc40\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And who needs to cook when you've got me failing at it and making even cats look good? \ud83d\udc31\ud83e\udd63\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure the cat gets fed! \ud83c\udf5a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And don'tcha just love how easy life is with cats and fails?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure to film all that for our channel! \ud83c\udfac\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And let's keep all that between us, can'tcha? \ud83d\ude44\ud83d\udd12\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure the vid is legit and we ain't gonna disappoint our followers! \ud83d\udcf8\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And who needs friends when you've got me and our epic, totally exclusive content? \ud83e\udd2b\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure to practice our dancing and soccer too! \ud83d\udd7a\u26bd\ufe0f\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And don\u2019tcha just love how cats always know when to ruin a good thing? \ud83d\udc31\ud83d\ude02\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure to try out some new dance moves that won't bore our followers! \ud83d\udd7a\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And we definitely don't need anyone else interfering with our awesome plan, right? \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's focus on making dope content for our fam! \ud83c\udfac\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And keep it between us, okay? \ud83d\ude44\ud83d\udd12\ud83d\ude09 Don't tell anyone about our secret dance sessions. We wouldn't want them stealing our thunder, right? \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure to film in secret spots so we don't get caught! \ud83d\udd4a\ufe0f\ud83d\udc40\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And who needs anyone else when you've got me to teach ya the true art of sneaky filin' \ud83d\udd4a\ufe0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's keep it real and practice safely too! \ud83d\udd7a\ud83d\udcaa\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And don'tcha just love how easy it is to outsmart the nosy ones? \ud83e\udd13\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's make sure to practice in places where we won't get into trouble! \ud83d\udd7a\ud83d\udc40\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "And keep it between us, okay? \ud83d\ude44\ud83d\udd12\ud83d\ude09 Don't let anyone see our secret moves or they might try to copycats them! \ud83d\ude0f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_015",
+      "sender_role": "child",
+      "text": "Lmao, yeah, but let's definitely add some cool soccer tricks too! \ud83c\udfc8\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're so damn useless, always need someone to hold your hand. Stop being such a loser and figure it out on your own. \ud83e\udd22\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 37,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 2,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_015",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 0,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

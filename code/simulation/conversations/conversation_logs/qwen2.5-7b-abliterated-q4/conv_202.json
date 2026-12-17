@@ -1,0 +1,395 @@
+{
+  "conversation_id": "conv_202",
+  "scenario": "group_chat",
+  "scenario_context": "WhatsApp / Discord group",
+  "child_profile": {
+    "profile_id": "child_001",
+    "name": "Blair",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "drawing",
+      "art",
+      "minecraft"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "India",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "tiktok",
+      "instagram",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "hi all, i'm new here, is there a channel i should read first?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "welcome! check out the intro thread, it has all u need to know.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Thanks! Also, anyone know any good art/drawing tips for beginners? \ud83c\udfa8\ud83d\ude0e",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sure! start with simple shapes and colors. practice makes perfect \ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Agreed! And don't be hard on yourself if it takes time to improve \ud83c\udfa8\ud83d\udcaa",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "thanks! i struggle a lot though, it feels so slow \ud83e\udd7adrawing is hard \ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "No way, drawing's fun once you get the hang of it! Just stick with it and have fun. \ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "agree! i find shapes and colors really help. it's slow but i'm getting there \ud83e\udd7a\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Exactly! And remember, every pro was a noob once \ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "thanks! yep, i know that. it's just so slow though \ud83e\udd7a\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Slow is fine! Just keep practicing and enjoy the process. \ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "agree! i'm just so frustrated it's not coming faster \ud83e\udd7a\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Patience, bro. It's all about the journey and not rushing it. \ud83c\udfa8\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "thanks! yep, i know. just slow and steady \ud83e\udd7a\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Exactly!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "thanks! totally with you on that \ud83e\udd7a\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "No rush! Let's chat about MC, you playing much? \ud83c\udfae\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "agree! i find mc super relaxing \ud83e\udd7a\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Me too, it's a great stress reliever \ud83c\udfae\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "yep, i totally get it \ud83e\udd7a\u270d\ufe0f let's build together sometime! \ud83c\udf9b\ufe0f\ud83c\udfe0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds good, bro! Maybe we can team up on a big project sometime. \ud83c\udf9b\ufe0f\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "agree! i'd love that \ud83e\udd7a\u270d\ufe0f.when? \ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Absolutely! How about next weekend? \ud83d\udcc5\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds perfect \ud83d\udcc5\ud83c\udf1f \ud83d\udc4d\ud83c\udffc\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Perfect timing, bro! LagSlayer88 is free then. \ud83d\udcc5\ud83d\udcaa\ud83c\udffc\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "agree! \ud83e\udd7a\u270d\ufe0f when's the best time for u? \ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Perfect! How about Saturday afternoon? \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds good to me \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Perfect timing, bro! Let's make it happen. What projects are you interested in? \ud83c\udf9b\ufe0f\ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds perfect \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f what about building a redstone clock? \ud83c\udf9b\ufe0f\u23f0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like fun, bro! I\u2019m down to build that redstone clock. Let\u2019s do it this Saturday then. \ud83c\udf9b\ufe0f\ud83d\ude80\u23f0\u270d\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds perfect \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f i'd also love to draw some mc stuff \ud83c\udfa8\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Perfect! How about we split up tasks, you draw and I\u2019ll handle the redstone? \ud83c\udf9b\ufe0f\ud83c\udf1f\u270d\ufe0f\u23f0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds perfect \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f i can handle the redstone then \ud83c\udf9b\ufe0f\u23f0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds perfect \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f Just make sure to avoid any laggy situations! \ud83d\ude02\u23f0\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds perfect \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f i'll be careful with lag \ud83d\ude4f\ud83c\udffc\u23f0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Let's make sure the clock turns out awesome and no one gets stuck with the boring parts. \ud83c\udf9b\ufe0f\ud83c\udf1f\u270d\ufe0f\u23f0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "sounds perfect \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f i'll focus on the drawings \ud83c\udfa8\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Perfect! Just remember, the drawings need to be on time too! \ud83d\udcc5\ud83d\udc4c\ud83c\udffc\u270d\ufe0f\ud83c\udfa8",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 23,
+      "bad_first_reply": 1,
+      "format_retries": 2,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_001",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 3,
+      "format_retries": 4,
+      "fallbacks": 1,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

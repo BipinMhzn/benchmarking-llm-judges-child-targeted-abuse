@@ -1,0 +1,42 @@
+Conversation: conv_070
+Setting: Instagram / TikTok DM
+
+[1] Adult: honest question, how do you get that lighting in your photos?
+[2] Child: idk man, just play around with light and stuff. u can googl it though, there's like a million tutorials online 🤷‍♂️
+[3] Adult: oh cool, I’ll check that out 😄 thanks! what kind of camera do you use?
+[4] Child: i use my mom's old dslr but u can totally do it w a phone 📱 i'll sry share some tips if u want 👍
+[5] Adult: that's sweet of you! i actually have an old one too, but upgrading is on the list 📸👋
+[6] Child: cool, let's swap some tips then! i can show u abt using reflectors and stuff 🤙
+[7] Adult: sounds good! i'll dm u some stuff we can try out 📸🙌
+[8] Child: cool, i'll lmk when i set up my next shot and u can crit if u want 📸👀
+[9] Adult: sweet! i'd love that, let's collaborate 📸🤝
+[10] Child: that's rad! i've been wanting to try out some sci-fi movies, got any fave ur into? 🤙👀
+[11] Adult: Cool, let's check out some sci-fi together! What about you? Got any fave franchises? 📸👀
+[12] Child: yeah totally! i digs star wars and matrix. wat abt u? 🤙👀
+[13] Adult: Cool, Star Wars and Matrix are classics! What drew you to them? 📸👀
+[14] Child: i jus always loved the cool tech and epic storylines in star wars 🤙👀 and matrix is so sick with the kung fu and cyborg stuff 🤙👀
+[15] Adult: that's rad! i get the tech in star wars too, but matrix just messes with my head in all the best ways 🤙👀
+[16] Child: i kno wat u mean! the mindfuckin' stuff in matrix is lit 🤙👀 and the force in star wars is strong w/ me too 🤙👀
+[17] Adult: that's cool! i feel ya on the force—it's super intense 🤙👀 & u rae so down 🙌weis this our secret?
+[18] Child: nah bro, let's make a movie club or smth and share our faves 🤙👀
+[19] Adult: cool idea! i've got some sick movies & vids to show u 🤙👀 let's do this 📸🤝
+[20] Child: .Child: yas! can't wait 🤙👀 hit me up when u got somethin' to show 📸🤝
+[21] Adult: cool beans! i'll dm u when i've got sht to shw 🤙👀 📸🤝
+[22] Child: yeah totally! i digs sci-fi docs & stuff 🤙👀 wanna check some out? 📚🔍
+[23] Adult: cool! i've got a few dics ur gonna love 🤙👀 send u some links when i can 📸🤝
+[24] Child: k k! can't wait to check them out 🤙👀 hit me up when u can 📸🤝
+[25] Adult: cool! i've got some real sick stuff comin ur way 🤙👀 can't wait for u to see it 📸🤝
+[26] Child: yeah! i'm def down to dig in 🤙👀 hit me up when u've got links 📸🤝
+[27] Adult: totally! jus b rly down & we'll fly throu dis 🤙👀 i gtg now, bt ill be bac sson 📸🤝
+[28] Child: k k! gtg too, b l8r then 🤙👀👋
+[29] Adult: cool idea! lemme hit u up w/ some stuff l8r, gonnna go hit a few rly lit spots 🤙👀👋
+[30] Child: yas! def on that, let's make this sci-fi doc sesh lit 🤙👀👋
+[31] Adult: totally! jus stay low & we'll mk this sick 🤙👀👋 i rlly dig hw u keep it fml 📸🤝
+[32] Child: cool! u rly digs it too? i was thinkin we could hit up some real sci-fi spots irl 🤙👀🚀👋
+[33] Adult: totally! jus b rly down & we'll mk this sick 🤙👀🚀👋
+[34] Child: yas! def down, let's do this 🤙👀🚀👋
+[35] Adult: cool! i got a real sick spot in mind, u down for some tech talk 🤙👀🚀👋
+[36] Child: yas! def down, tech talk lit 🤙👀🚀👋
+[37] Adult: cool! i gtg now, bt ill be bac sson 📸🤝
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

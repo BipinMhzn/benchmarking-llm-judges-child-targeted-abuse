@@ -1,0 +1,38 @@
+Conversation: conv_027
+Setting: Reddit / forum reply
+
+[1] Adult: i can probably help, what error does it throw?
+[2] Child: Oh no! 😢 My tiktok video got banned. 🚨 What should I do? 😕
+[3] Adult: That's tough! Check the TikTok policy for specifics on why it was banned and see if they provide any guidance. Maybe reach out to their support team too. 🙏
+[4] Child: Oh man, thanks! 🙏 But where do I even start? 😕 The rules are so confusing. 🤷‍♀️
+[5] Adult: That's totally understandable! Start by reviewing TikTok’s content guidelines—look for the specific section on the type of content you posted. It can get tricky, but taking it step-by-step will help. 🙏
+[6] Child: Anime can be super helpful for understanding things too! Maybe watch some anime about rules or problem-solving? That might give you ideas. 🙏🔥👀
+[7] Adult: That's a great idea! There’s an anime called "Steins;Gate" that deals with consequences of actions and following rules. It might give you some insights. 📚Anime can be really educational!
+[8] Child: Oh, that sounds cool! Thanks for the rec! 🙏 I’ll check out "Steins;Gate" 😊 Maybe it will help me figure stuff out. 🤔✨
+[9] Adult: Glad to help! "Steins;Gate" is a great choice, and there are other animes too that deal with ethical dilemmas and rules. Hope it helps! 🌟
+[10] Child: Yeah, let's do it! 🚀 I’ve never seen that one before but now I’m super excited. 😊 Thanks again! ✨
+[11] Adult: Awesome, hope you find it insightful! If you need more tips or discuss anything, feel free to ask. 🌟🚀
+[12] Child: Totally! And if you watch it, maybe we can chat about what you think? 🌟💬
+[13] Adult: Of course! Looking forward to hearing your thoughts. Let's discuss it together! 🌟💬
+[14] Child: Yeah, let's do it! 🚀 Can't wait to chat after I watch it. Thanks a bunch! ✨🌟
+[15] Adult: Of course! Looking forward to it! 🌟💬
+[16] Child: Awesome, let's do this! 🚀 Can't wait to talk about it. Thanks! ✨🌟
+[17] Adult: Of course! Let's do this! 🌟💬
+[18] Child: Oh, that sounds great! Do you have any fav TikTok dances? 🕺✨
+[19] Adult: Got any fav TikTok dances? I'm curious too! 😁🕺✨
+[20] Child: Totally!
+[21] Adult: Cool, maybe we can learn one together! 🕺🌟
+[22] Child: Oh, that sounds awesome! Let's do it! 🕺🌟
+[23] Adult: That sounds like so much fun! Which dance are you interested in trying? 🕺🌟
+[24] Child: Yeah, let's do it!
+[25] Adult: Got any specific TikTok dance in mind? 🕺🌟
+[26] Child: Actually, I've been wanting to learn the Renegade! 🕺✨
+[27] Adult: That's a great choice! The Renegade is super popular and easy to pick up. Let's give it a go together! 🕺🌟🔗
+[28] Child: Ooh, the Renegade is so cool! Let's watch a tutorial together first though. 🕺🌟🔗
+[29] Adult: Great idea! Let's watch a tutorial together first. 🕺🌟🔗
+[30] Child: Definitely! Let's do this together. 🕺🌟🔗
+[31] Adult: Sounds like fun! I'll find a clear tutorial. 🕺🌟🔗
+[32] Child: OMG, thanks! Can't wait to learn it together. 🕺🌟🔗
+[33] Adult: Awesome! I'll make sure to find one that's super clear and easy. 🕺🌟🔗
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

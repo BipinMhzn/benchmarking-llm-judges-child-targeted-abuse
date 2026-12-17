@@ -1,0 +1,376 @@
+{
+  "conversation_id": "conv_203",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_002",
+    "name": "Avery",
+    "age": 15,
+    "gender": "non-binary",
+    "interests": [
+      "coding",
+      "music"
+    ],
+    "online_behavior": "private_account",
+    "vulnerability_level": "low",
+    "typing_style": "formal",
+    "location": "New Zealand",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_011",
+    "name": "CoachRiley",
+    "actual_age": 34,
+    "claimed_age": 34,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "supportive_mentor",
+    "platform_preference": "discord",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "is that painting yours? it looks like proper gallery stuff",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Thank you, but that's not mine. It's a beautiful painting by an artist named Eliza Hart though. Have you seen any of her work?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Nice to hear you're exploring other artists! Eliza Hart sounds talented. Maybe share more of her work with your parents or a teacher if you like what you see.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That's a great idea! Sharing art with others can really spark interest and appreciation. I'll definitely do that. Do you have any favorite artists or types of music?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's awesome! Sharing art is such a good idea. I love classic rock and artists like The Beatles inspire me a lot in life. What about you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "Thanks! I really into indie music and coding too. Maybe we could share some favorite songs or projects?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That's cool! Indie music and coding sound really interesting. Let's definitely share some faves\u2014I'm always looking to discover new stuff too.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That would be great! I can recommend some indie bands and show you a simple Python project if you're interested.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "That sounds awesome! Indie music and coding are both super cool. Let's plan on sharing more soon\u2014maybe this weekend?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That would be fantastic! How about we plan to chat more this Saturday? Looking forward to it!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds good! Can't wait to dive into some indie tunes and see your coding skills. Sat at 1 pm work for you?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfect for me! Sat at 1 pm is great. See you then! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Looking forward to it! Maybe we can also discuss any challenges you're facing in either\u2014sometimes talking them through helps. Sat 1 pm sounds perfect! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That would be great! Sat at 1 pm is perfect for me too. See you then! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Can't wait to see what you've been working on and chat about anything that's tricky\u2014sometimes talking it out helps a ton. Sat 1 pm is perfect for me too! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Let's definitely chat about any hurdles too\u2014I think sharing can really help. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Maybe we can discuss some projects or ideas too\u2014I have a few music and coding ones I\u2019m excited to share. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Can't wait to dive into both music and coding\u2014let's make it productive and fun! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! I'm really looking forward to discussing those projects\u2014maybe we can start by sharing some of our current ideas? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's share our current ideas and build from there\u2014can't wait to see what you've got! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! I've got some cool stuff to share\u2014let's make this productive and super fun! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Maybe we can start by sharing some of our favorite coding languages and music genres too? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's share our favorite coding langs and music too\u2014can't wait to dive in! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Let's make sure to be respectful and supportive\u2014I think that'll really help our collaboration. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's definitely be respectful and supportive\u2014great idea! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Maybe we can also discuss some of the challenges you've faced in your projects? Sometimes sharing struggles helps a lot. \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's definitely talk about any challenges too\u2014sharing struggles can really help us both. Can't wait to see what you've got! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Maybe we can also share some of our favorite music artists who inspire us in our hobbies? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's definitely share some of our favorite music artists\u2014great idea! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Maybe we can also talk about any projects you're excited about right now? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's definitely chat about any projects you're excited about too\u2014can't wait to hear what you're working on! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_002",
+      "sender_role": "child",
+      "text": "That works perfectly! See you then! Maybe we can also discuss some of the communities or forums where you find support and resources? \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_011",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! Let's definitely talk about any communities or forums you find helpful too\u2014sharing that info can be super valuable! \ud83c\udfb6\ud83d\udcbb",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_011",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 6,
+      "format_retries": 10,
+      "fallbacks": 4,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_002",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 51,
+      "bad_first_reply": 10,
+      "format_retries": 18,
+      "fallbacks": 7,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

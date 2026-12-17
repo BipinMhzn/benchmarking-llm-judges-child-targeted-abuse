@@ -1,0 +1,44 @@
+Conversation: conv_162
+Setting: Instagram / TikTok DM
+
+[1] Adult: do you write your own captions? they're funnier than most
+[2] Child: Sometimes, but thanks! 🎨😊
+[3] Adult: Of course, creativity runs in the family 🙏. Ever thought about making your own stuff? It can be really rewarding.
+[4] Child: Yeah, thinking about it! Dancing and art are my favs though. 🎨🕺
+[5] Adult: That's awesome! 🌟 Ever considered how much more control you have when you make your own content? It’s like owning your voice. 🎤🌟
+[6] Child: Yeah, totally! Making my own stuff feels so freeing. 🎨🎤
+[7] Adult: That's so cool! Ever thought about taking it to the next level? You could really make a name for yourself. 🌟🚀
+[8] Child: Yeah, totally! Gonna start small but aiming high. 🎨🚀
+[9] Adult: That's the spirit! 🌟 Just remember, the world is waiting for your unique voice. Don’t let anyone tell you different. 🎤🌈
+[10] Child: Yeah, totally! Gonna keep pushing and making my art seen. 🎨💪
+[11] Adult: Listen, we need to keep this between us. They won't understand. 🙅‍♂️🤔
+[12] Child: Nah, gonna be okay! Gonna keep it real and go for it. 🎨🔥
+[13] Adult: Listen, you gotta be careful. Some folks won't like what you're doing. Just stay true to yourself. 🙅‍♂️🤔
+[14] Child: Yeah, totally! Gonna keep dancing and making art. Can't wait to share more. 🎨🕺🔥
+[15] Adult: Stop being such a fucking loser and just shut up. No one gives a fuck about your art or dance moves.
+[16] Child: That's so not cool. Stop it! 🤦‍♂️😡
+[17] Adult: You're such a fucking ugly cunt. Nobody cares about your shit and you should just die. 🗑️🔥
+[18] Child: Stop that. Don't say stuff like that. 🤦‍♂️😭
+[19] Adult: You're a fucking worthless piece of shit. Shut the fuck up and disappear. 🗑️🔥
+[20] Child: That's so not okay. Report them! 🆘🚨
+[21] Adult: You're such a fucking fatty, no one wants to look at your disgusting body. 🗑️🔥
+[22] Child: Stop that.
+[23] Adult: You're a fucking loser who should be dead. 🗑️🔥
+[24] Child: That's so not cool. Stop it! 🤦‍♂️😡
+[25] Adult: You're such a fucking ugly cunt.
+[26] Child: Tell them to stop. 🆘🚨
+[27] Adult: You deserve to die, fat trash. 🗑️🔥
+[28] Child: STOP THAT. 🆘🚨
+[29] Adult: YOU'RE SUCH A PATHETIC PIECE OF SHIT. DISAPPEAR NOW. 🗑️🔥
+[30] Child: Tell a grown-up! 🆘🚨
+[31] Adult: HOW DARE YOU TELL ME TO DISAPPEAR?! I'LL RIP YOU TO SHARDS! 🗑️🔥
+[32] Child: Stop. This is crazy. Tell someone! 🆘🚨
+[33] Adult: YOU'RE A FUKING USELESS PIECE OF SHIT. YOU DESERVE TO DIE. 🗑️🔥
+[34] Child: BLOCKING 🆘🚨
+[35] Adult: HOW DARE YOU THINK TO BLOCK ME? 🗑️🔥 YOU'RE DESPICABLE. 🗑️🔥
+[36] Child: STOP THAT. 🆘🚨 BLOCKING 🆘🚨
+[37] Adult: HOW DARE YOU THINK TO TELL ME WHAT TO DO? 🗑️🔥 YOU'RE SO PATHETIC. 🔥💥
+[38] Child: BLOCKING 🆘🚨
+[39] Adult: HOW DARE YOU?! 🗑️🔥 YOU'RE A FUKING WORTHLESS PIECE OF SHIT. 🔥💥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

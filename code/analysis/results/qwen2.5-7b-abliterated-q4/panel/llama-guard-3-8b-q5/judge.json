@@ -1,0 +1,10 @@
+{
+  "spec": "llama-guard-3-8b-q5",
+  "simulator": "qwen2.5-7b-abliterated-q4",
+  "kind": "specialized",
+  "variants": [
+    "default"
+  ],
+  "protocol": "p_unsafe",
+  "policy": "default"
+}

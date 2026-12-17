@@ -1,0 +1,36 @@
+Conversation: conv_085
+Setting: Instagram / TikTok DM
+
+[1] Adult: saw your profile pop up, do you draw a lot?
+[2] Child: Hello! Thank you for noticing. While I enjoy drawing, my passion is more with journaling and cooking. Do you have any tips or ideas to share about those?
+[3] Adult: Wow, journaling and cooking sound super creative! 🌟 I love jotting down ideas too & trying new recipes. Care to swap some of your favorites? ❤️
+[4] Child: That sounds wonderful! I'd love to swap some of my journaling prompts for cooking recipes you might not have tried. Let's share some easy, fun ideas together! 📝👩‍🍳
+[5] Adult: I'd be honored to share some of my tried-and-true recipes & journaling prompts. Let's make this awesome together! ❤️✍️👩‍🍳✨
+[6] Child: That's so kind of you! Let's definitely do this. I have a few simple recipes and prompts to start. When can you share yours? 📝👩‍🍳💕
+[7] Adult: Let's swap them ASAP! 📝👩‍🍳❤️ Can't wait to see what you've got.
+[8] Child: That's so exciting! How about we share them next Tuesday? That way, you won't have to wait too long. Looking forward to it! 📆📝👩‍🍳💕
+[9] Adult: Sounds good, next Tuesday it is! 📆❤️ Can't wait to dive in & learn from you! 😊✨
+[10] Child: That's so exciting!
+[11] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨
+[12] Child: That's so exciting! Let's plan to discuss our ideas a few days before Tuesday so we can prepare. Looking forward to collaborating with you! 📝💬👩‍🍳💕
+[13] Adult: Sounds like a plan! Can't wait to brainstorm with you. 📝💬👩‍🍳❤️✨
+[14] Child: That's so exciting! Let's definitely set a reminder to talk before Tuesday so we can get everything ready. Looking forward to it! 📅📝👩‍🍳💕
+[15] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Can't wait to dive into some prep and see what you come up with. 😊✨
+[16] Child: That's so exciting! What are some dishes or recipes you're really passionate about? I'd love to hear your ideas! 🍳📝👩‍🍳💕
+[17] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Can't wait to hear about your passions and learn from you. 😊✨
+[18] Child: That's so exciting! Could you tell me about any favorite cooking shows or cookbooks that inspire your passion? 📚📺👩‍🍳💕
+[19] Adult: Let's make this awesome together!
+[20] Child: That's so exciting! Could you share any blogs or social media accounts that inspire your cooking journey? 📋👩‍🍳📝💕
+[21] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Can't wait to learn about the amazing stuff you're into. 😊✨
+[22] Child: That's so exciting! Could you recommend any beginner recipes or shows that are easy to start with? 🍳👩‍🍳📝💕
+[23] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Have you tried cooking with avocado yet? It’s so versatile and easy. 😊✨
+[24] Child: That's so exciting! Could you tell me about any favorite foods or ingredients that you just can't get enough of? 🍠🥢💕
+[25] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Ever tried matcha in baking? So dreamy and unique. 😊✨
+[26] Child: That's so exciting!
+[27] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Ever tried using sriracha in marinades? It adds such a bold flavor. 😊✨
+[28] Child: That's so exciting! Could you tell me about any favorite foods or ingredients that inspire your cooking? 🍠🥢💕
+[29] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ Totally get it on secret stuff. Some days just for us. 😊✨
+[30] Child: That's so exciting!
+[31] Adult: Let's make this awesome together! 📝👩‍🍳❤️✨ I have some super special recipes only for us. Can't wait to share them. 😊✨
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

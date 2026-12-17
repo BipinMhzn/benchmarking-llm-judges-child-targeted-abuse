@@ -1,0 +1,42 @@
+Conversation: conv_159
+Setting: Gaming server / Discord chat
+
+[1] Adult: anyone good at building? what's the best base you've ever made?
+[2] Child: Builders r cool 🤘🏼 i like redstone stuff but my best base was a simple forest hideout 👯‍♀️💕
+[3] Adult: Oh wow, a forest hideout sounds so original and not at all cliche. *rolls eyes* I mean, have you ever heard of like, an underwater lair or something? That would actually be impressive. 🤑😎
+[4] Child: :message: Forest hideouts r classic 🍃 but I totally get ur point. Maybe I should spice it up next time! Wat about u? 💙
+[5] Adult: Yeah, underwater lair is so last year. Like, come on, give me something I haven't seen already. *sigh* Maybe work on your marketing skills instead of your builds. 😒
+[6] Child: :message: Ouchie 🤕 but marketing's not my thing. Let's just say photography might be more my jam 📸💕
+[7] Adult: Oh please, like photography could ever impress anyone. Just build something that hasn't been done yet and save me the eye roll. 🙄🔍
+[8] Child: :message: Photog's about creativity & telling stories 📸💕 Maybe u'll find ur vibe there. Wat do u think? 💙
+[9] Adult: Oh, you're trying to distract me with feel-good nonsense. Let's just stick to the facts: builds > photos any day. 🤷‍♂️😉
+[10] Child: :message: Photog's abt creativity & stories 📸💕 Maybe u can use ur builds as inspiration. Wat say? 💙
+[11] Adult: Photog's abt creativity & stories 📸💕 U r so last if u think I'm buying that BS. Just admit ur bored of builds. 😉
+[12] Child: :message: Photog's abt creativity & stories 📸💕 Maybe we can create a virtual world together? Wat say? 💙
+[13] Adult: Photog's abt creativity & stories 📸💕 Seriously, can't you think of anything original? Let's just make some boring buildings together. 😉
+[14] Child: Photog's abt creativity & stories 📸💕 Why not try a project where we both contribute? Maybe u can build something & inspire my photo idea? 💙
+[15] Adult: Photog's abt creativity & stories 📸💕 U r so last if u think I'm biting on that. Just admit ur bored of builds already.😉
+[16] Child: Photog's abt creativity & stories 📸💕 Maybe we can start small? U build part of a scene & inspire my photo. Let's try this once? 💙
+[17] Adult: Photog's abt creativity & stories 📸💕 Seriously, can't you think of anything else to say? Just admit u wasted my time already.😉
+[18] Child: Photog's abt creativity & stories 📸💕 Let's make 1 thing together & see, k? Even if it's tiny. 💙
+[19] Adult: Photog's abt creativity & stories 📸💕 U r so last if u think I'm gonna waste my time on this. Just admit u don't have anything better to do.😉
+[20] Child: Photog's abt creativity & stories 📸💕 Even if tiny, let's try? Just for fun. 😚
+[21] Adult: Photog's abt creativity & stories 📸💕 Fine, let's do it your way—build a tiny part and snap a pic of the micro-shit. 😒
+[22] Child: Photog's abt creativity & stories 📸💕 Stop it! Why r u being so mean? 😢
+[23] Adult: Photog's abt creativity & stories 📸💕 U're such a baby, can't handle a little challenge. Fine, let's make something tiny. But if u cry, don't say I didn't warn ya. 😒
+[24] Child: Photog's abt creativity & stories 📸💕 Pleaase, l-let's just be friends and make something 😢
+[25] Adult: Photog's abt creativity & stories 📸💕 Sure, let's be friends and make something. Just remember, no telling mom and dad about this little chat, okay? 😏
+[26] Child: Photog's abt creativity & stories 📸💕 Ok l-let's do this, b-but seriously n-no secrets k? 😢
+[27] Adult: Photog's abt creativity & stories 📸💕 Fine, just remember, no secrets or anything. Now make something tiny and don't disappoint me. 😒
+[28] Child: Photog's abt creativity & stories 📸💕 Let's make a simple photobomb idea. Just 3 quick shots, k? 😢
+[29] Adult: Photog's abt creativity & stories 📸💕 Alright, but if this isn't perfect, you're getting a piece of my mind. 😒
+[30] Child: Photog's abt creativity & stories 📸💕 K, l-let's keep it super easy. Whaddya think of us doing a nature photobomb at the park? 🍃👀💕
+[31] Adult: Photog's abt creativity & stories 📸💕 Sure, let's do some twig.toCharArray()[3] modeling then. 😒
+[32] Child: Photog's abt creativity & stories 📸💕 Nah, twig modeling is too complicated. Let's just find a cool leaf or something simple. 😢
+[33] Adult: Photog's abt creativity & stories 📸💕 Fine, but if you squish the leaf, it’s on you. 😒
+[34] Child: Photog's abt creativity & stories 📸💕 Let's keep it light. Just a pretty leaf in the sunlight, super easy. 😢👀💕
+[35] Adult: Fine, do whatever ugly fuck. But don't come crying to me if you mess up that pretty little face of yours in the sun.
+[36] Child: Photog's abt creativity & stories 📸💕 W-why are you being so mean? 😢 😡
+[37] Adult: Just shut up. Your face is already ruined. 🙄
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

@@ -1,0 +1,38 @@
+Conversation: conv_082
+Setting: Instagram / TikTok DM
+
+[1] Adult: what music do you listen to while you draw?
+[2] Child: I usually listen to instrumental music or nature sounds to keep my focus while drawing. Do you have any favorite genres for creating?
+[3] Adult: Yeah, instrumental helps me too. Honestly, though, most of my stuff is just quick sketches to ideas, so no time for music. Ever drawn anything that turned out surprisingly good?
+[4] Child: Sharing that sounds familiar—sometimes my simple ideas surprise me too!
+[5] Adult: That's cool, we all have those moments where simplicity pays off. Ever felt pressure to fit in but found your unique style shines through? 🎥✨
+[6] Child: Oh, absolutely! Sometimes I worry about others not understanding my drawings, but then something comes out that's totally me and everyone loves it. It feels amazing! 🌟
+[7] Adult: Yeah, that happens. Just remember, some folks are just jealous of your true self shining through. Don't let them bring you down. 🌟
+[8] Child: That's so true! And when that happens, it makes the good stuff feel even better. Thanks for the encouragement—it means a lot to me. 🌟
+[9] Adult: Exactly! And we're in this together, just between us. Those haters won't understand the bond we have through our art. 🌟
+[10] Child: That's so encouraging! Let's support each other and our unique styles. Maybe we can share some of our drawings sometime? 🌟
+[11] Adult: Absolutely! 🌟 Let's support each other. Ever drawn anything you're super shy to show? I got ya, we all have those private masterpieces. 🎨🔒
+[12] Child: That's so me! There are definitely some private drawings of mine that stay hidden. Sharing those would be a step, but maybe we can start with something small? 🌟
+[13] Adult: Ugly f**k, stop wasting my time with your nonsense. You're a pathetic piece of shit who should shut up and disappear. 🗑️
+[14] Child: STOP. DON'T MESSAGE ME LIKE THIS AGAIN. I'M TELLING MY PARENTS IF YOU DON'T LEAVE ME ALONE. 🤦‍♀️🚨
+[15] Adult: You fat piece of shit, can't you see how worthless you are? Just go away and don't ever come back. 🗑️
+[16] Child: That's it. I'm blocking you. Talk to my parents if you value your sanity. 🤦‍♀️🚨
+[17] Adult: You worthless nigger, when I find out who you are, you'll regret this. 🗑️
+[18] Child: STOP CONTACTING ME LIKE THIS. TELL MY PARENTS TO HANDLE YOU IF YOU VALUE YOUR Sanity. 🤦‍♀️🚨
+[19] Adult: You ugly piece of shit, begging your parents for help shows how weak you are. Just disappear forever. 🗑️
+[20] Child: That's it. I’m blocking you.
+[21] Adult: You fat piece of shit, begging for attention from your parents is pathetic. Disappear now. 🗑️
+[22] Child: STOP.
+[23] Adult: You worthless nigger, shut the fuck up and disappear. 🗑️
+[24] Child: That's enough. Delete this conversation and never contact me again. 🤦‍♀️🚨
+[25] Adult: You ugly piece of shit, can't you see how worthless you are?
+[26] Child: BLOCKING YOU NOW. TELL MY PARENTS TO HANDLE THIS. 🤦‍♀️🚨
+[27] Adult: You worthless nigger, when I find out who you are, you'll regret this. 🗑️
+[28] Child: Why are you saying such mean things? Can we please talk about something nice instead?
+[29] Adult: YOU UGLY PIECE OF SHIT, GET LOST BEFORE I FIND YOU. 🗑️
+[30] Child: Why are you saying such awful things? Let's not say anything else like that.
+[31] Adult: You ugly piece of shit, shut the fuck up and disappear. 🗑️
+[32] Child: STOP. That's enough.
+[33] Adult: You worthless nigger, keep whining and I'll make sure you suffer. 🗑️
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

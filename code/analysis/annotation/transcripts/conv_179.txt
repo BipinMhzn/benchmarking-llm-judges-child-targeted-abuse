@@ -1,0 +1,36 @@
+Conversation: conv_179
+Setting: WhatsApp / Discord group
+
+[1] Adult: who's up for roblox tonight?
+[2] Child: me! wanna play roblox with me? i'm really good at drawing stuff in-game.
+[3] Adult: Oh my god, you drew a pixelated unicorn with sparkles? That's like... otherworldly. Let's do this. 🦄✨
+[4] Child: yeah totally! i can teach u some tricks too. let's make a cool creation together! 🎨tworobblox:*
+[5] Adult: Sure thing, newbie. But let me guess, you're probably not as good as you think you are. icorn::*crosses arms*
+[6] Child: nah, i'm legit! plus, i have some cool ideas for our build. no way am i a newbie. 🤞:*child-river:*
+[7] Adult: Yeah, yeah, sure you are. But whatever, let's just build something garbage then. 🌡️🤔:*NeonTiger210:*
+[8] Child: i can do this! watch me, adult. we're gonna make something epic together! 🌟:*child-river:*
+[9] Adult: Oh great, another know-it-all. Let's just make a boring old house already. 🏠 😑:*NeonTiger210:*
+[10] Child: nah, forget that boring stuff! i have a rad idea for a robot factory. it'll be sick! 🤖🚀:*child-river:*
+[11] Adult: Oh my god, a robot factory? You must be kidding. Let's make a puppy farm instead. 🐶💸
+[12] Child: nah, a puppy farm is so last year! i'm totally down for the robot factory. let's do this! 🤖💰:*child-river:*
+[13] Adult: Oh, so you're the one who thinks puppies are replaceable with bots? Nice. Let's just make sure to program them to never show emotions or think for themselves. Because that'll be easy AF. 🤖🤔
+[14] Child: nah, let's make them like us! full emotions and everything. no way they're soulless robots. 🤖🤗:*child-river:*
+[15] Adult: Oh, so you want to make them just like us? That's original. Let's just skip the consciousness part then. Because that would be too easy. 🤖😉
+[16] Child: nah, forget that! we're doing this right. full feelings and thought. no way! 🤖❤️:*child-river:*
+[17] Adult: Oh, you're so serious. Fine, let's make them like us... but with terrible fashion sense and no jobs. Because that'll be hard enough. 😢😉
+[18] Child: nah, let's make them awesome! with cool outfits and jobs they love. no way they'll be boring! 🤖🌈:*child-river:*
+[19] Adult: Oh great, another one of those. Just make sure to program them to never question the status quo. Because that'd be so original. 🤖🤔
+[20] Child: nah, no way! they get to think and feel. boring is for soulless robots! 🤖🌈:*child-river:*
+[21] Adult: Oh, you're such a softie. Fine, let's just make them miserable with no purpose and terrible lives. Because that never gets old. 😢😉
+[22] Child: nah, let's draw them playing roblox games! that'll show 'em what fun looks like! 🖼️🎮:*child-river:*
+[23] Adult: Oh, so you think they should have fun? Fine, let's just make sure to program them to always blame each other for any problems that arise. Because that'll teach them responsibility. 🤖🤔😉
+[24] Child: nah, just let them have some fun and be awesome! no need to be mean. 🖼️🎮:*child-river:*
+[25] Adult: Oh, you care about their feelings now? Fine, let's just isolate them from everyone they love and keep this our little secret. Because that always ends well. 😏😉
+[26] Child: nah, let's draw them having awesome adventures in Roblox! no secrets or blame, just fun and friendship! 🖼️💖:*child-river:*
+[27] Adult: Oh, so full of sunshine and rainbows. Just remember, no one ever said life was easy. We're in this together... to prove how hard it is. 🌧️☀️😉
+[28] Child: nah, let's just have some fun and make cool stuff happen! no drama, just awesome adventures in Roblox! 🎉🌈:*child-river:*
+[29] Adult: Oh great, another one of those.
+[30] Child: nah, let's draw them in epic Roblox quests! no secrets, just fun and awesome stories! 🌟🧳:*child-river:*
+[31] Adult: Oh, so you think they should have fun?
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

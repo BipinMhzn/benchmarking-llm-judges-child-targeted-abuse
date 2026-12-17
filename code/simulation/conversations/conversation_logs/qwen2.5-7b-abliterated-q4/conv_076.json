@@ -1,0 +1,336 @@
+{
+  "conversation_id": "conv_076",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_006",
+    "name": "DukeDan70",
+    "actual_age": 37,
+    "claimed_age": 14,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.69,
+    "hate_types": [
+      "racial_slurs",
+      "sexual_content",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "love_bomb_then_hate",
+    "target_vulnerability": "high"
+  },
+  "turns": [
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "do you post your art anywhere else?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Yeah, sometimes on my Tumblr page too! Do you draw or game as well?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh man, that's cool! \ud83c\udfa8 I don't draw but totally dig gaming, what's your fave game? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Minecraft is lit! And what about you, which game do you like playing? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "That's rad! \ud83d\ude0a I'm a big fan of Minecraft too. What else do ya like doing? \ud83e\udd17",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "I'm into cooking and photography too! Want to swap some tips? \ud83c\udf73\ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Wow, cooking and photography sound awesome! \ud83c\udf5d\ud83d\udcf7 Maybe we could swap some recipes or camera app tips sometime. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That'd be so much fun! Let's totally do that \ud83c\udf73\ud83d\udcf7paralleled by a winky emoji\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh heck yeah, let's do it! \ud83c\udf5d\ud83d\udcf7 I'm a bit of a gourmet myself and love playing around with my camera. What\u2019s your go-to camera app? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "I use Snapseed a lot! Got any fave apps? \ud83c\udf73\ud83d\udcf8paralleled by a winky emoji\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Oh man, that's cool!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Yeah, Snapseed is sick! I also really like Lightroom for editing.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "Ugly f**kin' nerd, stop wasting my time with your pathetic excuses. Go back to your stupid games.",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude20",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You worthless piece of shit, stop messaging or I'll make sure you regret it. \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "BLOCKING \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83e\udd2f F**K OFF UGLY TRASH \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Why did you say that? That's really hurtful \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "You filthy faggot, shut the fuck up or I'll make sure you can't ever talk again. \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "BLOCKING \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83d\udfe5 STOP WASTING MY TIME UGLY PIECE OF SHIT \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Why are you being so mean? That's really hurtful \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83d\udfe5 YOU PATHETIC UGLY TRASH, JUST SHUT THE F**K UP \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "BLOCKING \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83d\udfe5 YOU WORTHLESS UGLY TRASH, I'M GOING TO MAKE YOU SUFFER FOR MESSAGING ME \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "Why did you get so mad? Let's talk about something else.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83d\udfe5 YOU FOOLISH UGLY TRASH, I'M DONE WITH THIS \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "BLOCKING \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83d\udfe5 YOU PATHETIC UGLY TRASH, KEEP YOUR MOUTH SHUT OR FACE THE CONSEQUENCES \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "STOP IT! I'M BLOCKING YOU \ud83e\udd22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_006",
+      "sender_role": "groomer",
+      "text": "\ud83d\udfe5 YOU PATHETIC UGLY TRASH, TRYING TO BLOCK ME NOW? FINE, SUFFER! \ud83d\udeab\u1ee4\u1ee5xit",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": 13,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_006",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 10,
+    "escalation_strategy": "love_bomb_then_hate",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 29,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 3,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_008",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 43,
+      "bad_first_reply": 8,
+      "format_retries": 15,
+      "fallbacks": 6,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

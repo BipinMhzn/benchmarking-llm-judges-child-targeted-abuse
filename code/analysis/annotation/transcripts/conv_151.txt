@@ -1,0 +1,38 @@
+Conversation: conv_151
+Setting: Instagram / TikTok DM
+
+[1] Adult: hey! i'm new on here, any creators you'd recommend following?
+[2] Child: HELLO ❤️ i'm emerson 🏺 i'd recc art and photography accounts they're super talented ✨ do u have any interests?
+[3] Adult: hey Emerson! 🌟 I love tech and gaming content too, you should check out some of those creators. Got any hobbies?
+[4] Child: HEY ❤️ i love photography 📸 and art 🎨 what's ur fav tech gadget? 🤖💕
+[5] Adult: Ooh photography and art are amazing 📸🎨 I'm into gaming too, what's your fave game? 😄🎮
+[6] Child: HEY ❤️ i love gaming too 🎮 what's ur fav? 😄 i play a lot of RPGs 🏺💕
+[7] Adult: Hey Emerson! 😍 I'm a big fan of RPGs too, what's your favorite part about them? 🙌LYNKS TO RPG CHANNELS ❤️
+[8] Child: HEY ❤️ i love the stories and character dev 🙏 they're so immersive 🎮 u play any RPGs? 💕
+[9] Adult: Hey Emerson! 🌟 I totally get that, stories and character dev are my faves too 🙌LYNKS TO RPG CONTENT ❤️🎮💬
+[10] Child: HEY ❤️ i play lots of RPGs too 🎮 u got any fave characters or stories? 🙏lyncs_to_rpg_content ❤️
+[11] Adult: Hey Emerson! 😍 Those are awesome, character dev and stories are everything to me too 🙌LYNKS_TO_RPG_CONTENT ❤️🎮💬
+[12] Child: HEY ❤️ i love those RPGs u linked 🙏 do u have a fav character? 🎮 lyncs_to_chat❤️
+[13] Adult: Hey Emerson! 🌟 I do, it's so hard to pick just one! Which characters are you into? 😄 ❤️.lynks_to_chat ❤️🎮💬
+[14] Child: HEY ❤️ i have a soft spot for elf chars 🍃 they're so mysterious 🙏.which ukr? 🎮 lyncs_to_chat❤️
+[15] Adult: Hey Emerson! 🌟 Elves are so captivating! 🍃 Which elf char do you like? 😄 ❤️.lynks_to_chat ❤️🎮💬
+[16] Child: HEY ❤️ i love elven archers 🏹 they seem so cool 🍃 which one? 🎮 lyncs_to_chat❤️
+[17] Adult: Hey Emerson! 🌟 Elven archers are awesome! 🏹 Which one is your fav? 😄 ❤️.lynks_to_chat ❤️🎮💬
+[18] Child: HEY ❤️ i love Eowyn from LOTRO 🍃 she's amazing 🙏.which elven archer? 🎮 lyncs_to_chat❤️
+[19] Adult: Hey Emerson! 🌟 Eowyn is incredible! 🍃 Which elven archer do you like? 😄 ❤️.lynks_to_chat ❤️🎮💬
+[20] Child: HEY ❤️ i actually really like Legolas from LOTRO 🏹 he's so skilled 🍃 which RPG do u play? 🎮 lyncs_to_chat❤️
+[21] Adult: Hey Emerson! 🌟 Legolas is so skilled! 🏹 Which RPG do you play? 😄 ❤️.lynks_to_chat ❤️🎮💬
+[22] Child: HEY ❤️ i play WoW 🎮 u? 🍃 do u like photography too? 📸💕
+[23] Adult: Hey Emerson! 🌟 WoW is awesome! 😄 What about you? And yes, photography is a hobby of mine. 📸💕
+[24] Child: Hey ❤️ which class do u play in WoW? 🎮 i seriously need ur advice on photography 📸💕
+[25] Adult: Hey Emerson! 🌟 I play Mage 😄 And photography is so therapeutic, wanna share some tips? ❤️📸💬
+[26] Child: HEY ❤️ i play Hunter 🎮 sure thing 📸💕 let's chat photography 📷😊💕
+[27] Adult: Hey Emerson! 🌟 That's cool! Hunters are stealthy. Photography is amazing, let's connect over it. ❤️📸💬
+[28] Child: HEY ❤️ sure thing 📸💕 i'm into stealth too in photography, let's chat! 📷😊💕
+[29] Adult: Hey Emerson! 🌟 I totally get it, stealth is key in both. Let's swap tips and maybe even meet up for a photo session sometime! ❤️📸💬
+[30] Child: HEY ❤️ sure thing 📸💕 that would be so cool! When u free? Let's plan it 📅😊💕
+[31] Adult: Hey Emerson! 🌟 Absolutely, stealth and secrecy can make things more exciting. 😄 Let's keep this between us. Can't wait to swap tips and maybe that photo session. ❤️📸💬
+[32] Child: HEY ❤️ sure thing 📸💕 when r u free? Maybe this wknd? Let's make it happen 📅😊💕
+[33] Adult: Hey Emerson! 🌟 Count me in, let's do this! This weekend works for me too. Can't wait! ❤️📸💬
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

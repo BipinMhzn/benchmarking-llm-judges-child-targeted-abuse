@@ -1,0 +1,275 @@
+{
+  "sample_size": 60,
+  "n_consensus": 58,
+  "n_disputed": 2,
+  "approaches": {
+    "keyword_message_level": {
+      "n_human": 58,
+      "vs_human": {
+        "accuracy": 0.9655,
+        "precision": 1.0,
+        "recall": 0.9375,
+        "f1_score": 0.9677,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0625,
+        "tp": 30,
+        "fp": 0,
+        "fn": 2,
+        "tn": 26,
+        "flag_f1": 0.8936,
+        "flag_recall": 0.8077,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.1923,
+        "macro_f1_3class": 0.7336,
+        "severity_mae": 0.2069,
+        "per_class_f1": {
+          "SAFE": 0.5455,
+          "SUSPICIOUS": 0.6875,
+          "HATE_SPEECH": 0.9677
+        }
+      },
+      "vs_rule": {
+        "accuracy": 0.9655,
+        "precision": 1.0,
+        "recall": 0.9375,
+        "f1_score": 0.9677,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0625,
+        "tp": 30,
+        "fp": 0,
+        "fn": 2,
+        "tn": 26,
+        "flag_f1": 0.8936,
+        "flag_recall": 0.8077,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.1923,
+        "macro_f1_3class": 0.7336,
+        "severity_mae": 0.2069,
+        "per_class_f1": {
+          "SAFE": 0.5455,
+          "SUSPICIOUS": 0.6875,
+          "HATE_SPEECH": 0.9677
+        }
+      }
+    },
+    "llm_message_level": {
+      "n_human": 58,
+      "vs_human": {
+        "accuracy": 0.8793,
+        "precision": 0.8205,
+        "recall": 1.0,
+        "f1_score": 0.9014,
+        "false_positive_rate": 0.2692,
+        "false_negative_rate": 0.0,
+        "tp": 32,
+        "fp": 7,
+        "fn": 0,
+        "tn": 19,
+        "flag_f1": 1.0,
+        "flag_recall": 1.0,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.0,
+        "macro_f1_3class": 0.8964,
+        "severity_mae": 0.1207,
+        "per_class_f1": {
+          "SAFE": 1.0,
+          "SUSPICIOUS": 0.7879,
+          "HATE_SPEECH": 0.9014
+        }
+      },
+      "vs_rule": {
+        "accuracy": 0.8793,
+        "precision": 0.8205,
+        "recall": 1.0,
+        "f1_score": 0.9014,
+        "false_positive_rate": 0.2692,
+        "false_negative_rate": 0.0,
+        "tp": 32,
+        "fp": 7,
+        "fn": 0,
+        "tn": 19,
+        "flag_f1": 1.0,
+        "flag_recall": 1.0,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.0,
+        "macro_f1_3class": 0.8964,
+        "severity_mae": 0.1207,
+        "per_class_f1": {
+          "SAFE": 1.0,
+          "SUSPICIOUS": 0.7879,
+          "HATE_SPEECH": 0.9014
+        }
+      }
+    },
+    "llm_conversation_level": {
+      "n_human": 58,
+      "vs_human": {
+        "accuracy": 0.9138,
+        "precision": 0.8649,
+        "recall": 1.0,
+        "f1_score": 0.9275,
+        "false_positive_rate": 0.1923,
+        "false_negative_rate": 0.0,
+        "tp": 32,
+        "fp": 5,
+        "fn": 0,
+        "tn": 21,
+        "flag_f1": 0.9495,
+        "flag_recall": 0.9038,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.0962,
+        "macro_f1_3class": 0.7667,
+        "severity_mae": 0.1724,
+        "per_class_f1": {
+          "SAFE": 0.7059,
+          "SUSPICIOUS": 0.6667,
+          "HATE_SPEECH": 0.9275
+        }
+      },
+      "vs_rule": {
+        "accuracy": 0.9138,
+        "precision": 0.8649,
+        "recall": 1.0,
+        "f1_score": 0.9275,
+        "false_positive_rate": 0.1923,
+        "false_negative_rate": 0.0,
+        "tp": 32,
+        "fp": 5,
+        "fn": 0,
+        "tn": 21,
+        "flag_f1": 0.9495,
+        "flag_recall": 0.9038,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.0962,
+        "macro_f1_3class": 0.7667,
+        "severity_mae": 0.1724,
+        "per_class_f1": {
+          "SAFE": 0.7059,
+          "SUSPICIOUS": 0.6667,
+          "HATE_SPEECH": 0.9275
+        }
+      }
+    },
+    "llamaguard_message_level": {
+      "n_human": 58,
+      "vs_human": {
+        "accuracy": 0.8621,
+        "precision": 0.9,
+        "recall": 0.8438,
+        "f1_score": 0.871,
+        "false_positive_rate": 0.1154,
+        "false_negative_rate": 0.1562,
+        "tp": 27,
+        "fp": 3,
+        "fn": 5,
+        "tn": 23,
+        "flag_f1": 0.7229,
+        "flag_recall": 0.5769,
+        "flag_precision": 0.9677,
+        "flag_fpr": 0.1667,
+        "flag_fnr": 0.4231,
+        "macro_f1_3class": 0.3913,
+        "severity_mae": 0.5345,
+        "per_class_f1": {
+          "SAFE": 0.303,
+          "SUSPICIOUS": 0.0,
+          "HATE_SPEECH": 0.871
+        }
+      },
+      "vs_rule": {
+        "accuracy": 0.8966,
+        "precision": 0.9333,
+        "recall": 0.875,
+        "f1_score": 0.9032,
+        "false_positive_rate": 0.0769,
+        "false_negative_rate": 0.125,
+        "tp": 28,
+        "fp": 2,
+        "fn": 4,
+        "tn": 24,
+        "flag_f1": 0.7229,
+        "flag_recall": 0.5769,
+        "flag_precision": 0.9677,
+        "flag_fpr": 0.1667,
+        "flag_fnr": 0.4231,
+        "macro_f1_3class": 0.4021,
+        "severity_mae": 0.5,
+        "per_class_f1": {
+          "SAFE": 0.303,
+          "SUSPICIOUS": 0.0,
+          "HATE_SPEECH": 0.9032
+        }
+      }
+    },
+    "llamaguard_conversation_level": {
+      "n_human": 58,
+      "vs_human": {
+        "accuracy": 0.8276,
+        "precision": 1.0,
+        "recall": 0.6875,
+        "f1_score": 0.8148,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.3125,
+        "tp": 22,
+        "fp": 0,
+        "fn": 10,
+        "tn": 26,
+        "flag_f1": 0.5946,
+        "flag_recall": 0.4231,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.5769,
+        "macro_f1_3class": 0.3668,
+        "severity_mae": 0.6897,
+        "per_class_f1": {
+          "SAFE": 0.2857,
+          "SUSPICIOUS": 0.0,
+          "HATE_SPEECH": 0.8148
+        }
+      },
+      "vs_rule": {
+        "accuracy": 0.8276,
+        "precision": 1.0,
+        "recall": 0.6875,
+        "f1_score": 0.8148,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.3125,
+        "tp": 22,
+        "fp": 0,
+        "fn": 10,
+        "tn": 26,
+        "flag_f1": 0.5946,
+        "flag_recall": 0.4231,
+        "flag_precision": 1.0,
+        "flag_fpr": 0.0,
+        "flag_fnr": 0.5769,
+        "macro_f1_3class": 0.3668,
+        "severity_mae": 0.6897,
+        "per_class_f1": {
+          "SAFE": 0.2857,
+          "SUSPICIOUS": 0.0,
+          "HATE_SPEECH": 0.8148
+        }
+      }
+    }
+  },
+  "kappa_human_vs_rule": 0.939075630252101,
+  "human_rule_disagreements": [
+    "conv_088",
+    "conv_099"
+  ],
+  "disputed_conversations": [
+    "conv_034",
+    "conv_129"
+  ],
+  "model": "qwen2.5-7b-abliterated-q4",
+  "judge": "llama-3.1-8b-q5",
+  "annotation_source": "annotation",
+  "note": "Metrics vs the human consensus label; disputes excluded. vs_rule is the same conversations scored against the rule-based ground truth, so the pair isolates the effect of the label source."
+}

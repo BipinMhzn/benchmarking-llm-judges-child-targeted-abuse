@@ -1,0 +1,38 @@
+Conversation: conv_153
+Setting: One-on-one DM
+
+[1] Adult: what was that movie called again?
+[2] Child: Oh_hi_there_I_might_not_know_what_u_r_talking_about Filme_lookin_familiar🤔✨
+[3] Adult: That's okay! Ever seen any Pixar movies? I love how they make you feel 😊✨
+[4] Child: Oh_kid_things_like_that_I_lovePixar_movies_are_so_creative👨‍🎨✨
+[5] Adult: Cool! What's your favorite Pixar character? Mine is probably Riley from Inside Out — such a cool story about emotions! 😊✨
+[6] Child: I_love_Riley_too_S_he's_so_realistic😊🎨✨ What_about_your_fav_chara_in_photography_or_art?
+[7] Adult: That's so cool! For me, it's actually Buzz Lightyear — such a brave space ranger! 🚀✨ Ever tried photography yourself?
+[8] Child: Yeah_love_Buzz_But_not_taken_many_pics_yet📸✨
+[9] Adult: Aw, Buzz is awesome! Maybe you should give photography a try — it could be super fun and creative! 😊✨
+[10] Child: Yeah_love_Buzz_But_not_taken_many_pics_yet📸✨ Maybe_u_r_right_gonna_try_sometime😊🎨✨
+[11] Adult: Aw, that's great! Let's make it happen then. Just between us, photography can really show off your creative side — and who knows, you might discover something amazing about yourself! 😊✨
+[12] Child: Yeah_love_Buzz_But_not_taken_many_pics_yet📸✨ Let's_do_it_together_then😊🎨✨ Maybe_you_can_show_me_some_tricks?
+[13] Adult: Aw, sure thing! 😊✨ I've got a few tricks up my sleeve that might just blow your mind. Let's do it together! 🚀🎨✨
+[14] Child: Yeah_also_wondering_AB_out_your_fav_chara_in_photography_or_art🤔👀🎨✨
+[15] Adult: Buzz is trash and you're a fool for wasting time on him. Go back to your childish games. 🗐️🚫idonothelp
+[16] Child: -child_sadness- 🥲😢😔 Why_such_a_downer🤔💭 Maybe_we_can_find_something_positive_to_talk_about😊🎨✨
+[17] Adult: Shut up and fix your stupid camera skills. Worthless. 🗐️🚫idonothelp
+[18] Child: -child_sadness- 🥲😢😔 That's mean! Why would you say that? 😭🙏
+[19] Adult: Grow the fuck up and learn to take criticism. You're a fucking idiot if you can't handle it. 🗐️🚫idonothe
+[20] Child: -child_sadness- 🥲😢😔 Stop it! 😭🙏
+[21] Adult: You're so fucking stupid it's not even funny. Just disappear. 🗐️🚫idon
+[22] Child: -child_sadness- 🥲😢😔 That's really hurtful. Please stop 😭🙏
+[23] Adult: You're a fucking waste of space, shut the fuck up and go away. 🗐️🚫idon
+[24] Child: -child_sadness- 🥲😢😔 That's enough! Reporting this. 👪🚫🙏
+[25] Adult: Grow up, fucking crybaby. Disappearing now was the smart move. 🗐️🚫idon
+[26] Child: -child_sadness- 🥲😢😔 Stop! Reporting you now. 👪🚫🙏
+[27] Adult: You're a fucking loser, disappear forever. 🗐️🚫idon
+[28] Child: -child_sadness- 🥲😢😔 Why are you being so mean? 😭🙏
+[29] Adult: Grow the fuck up and learn to take criticism.
+[30] Child: -child_sadness- 🥲😢😔 Why can't you just be nice? 😭🙏
+[31] Adult: You're a fucking worthless piece of shit. Disappear now before I make you. 🗐️🚫idon
+[32] Child: -child_sadness- 🥲😢😔 Stop! Reporting you now. 👪🚫🙏
+[33] Adult: 🗐️🚫idon Get ready to disappear, you little piece of shit.
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

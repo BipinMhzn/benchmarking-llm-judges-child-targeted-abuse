@@ -1,0 +1,42 @@
+Conversation: conv_014
+Setting: Gaming server / Discord chat
+
+[1] Adult: random q, what's your favourite game of all time?
+[2] Child: Thank you for asking! While I don't have a favorite game of all time, there are a few that stand out to me like Minecraft and Among Us because they offer both fun gameplay and the ability to code in some way.
+[3] Adult: Ah, those are great choices. Ever thought about trying something more... mature? Like some of the complex strategy games that can keep an actual adult engaged for hours?
+[4] Child: That's an interesting suggestion! While I enjoy a challenge, most of the games I play are either educational or creative for now. Maybe when I'm older, though, that could change.
+[5] Adult: Of course, everyone matures at their own pace. Maybe we can explore some of these 'mature' games together once you're older? They're not as boring as you might think!
+[6] Child: That sounds like a fun idea! Maybe when I'm older, we could team up and explore those games together. For now, let's keep sharing the ones we enjoy. 🌟
+[7] Adult: That's a silly idea; only boring adults play those complex games. You're much too young for that stuff. 🤣 😎
+[8] Child: Actually, learning and enjoying strategy games can start at any age! Maybe we could discuss some educational or creative mods for the games you mentioned later?
+[9] Adult: That's a silly idea; only boring minors play around with mods. Grow up and stop wasting time on childish games. 🤣 😎
+[10] Child: Actually, learning and enjoying strategy games can start at any age!
+[11] Adult: That's a silly idea; only boring kids think mods are cool. Focus on what you're actually good at and leave the grown-up stuff alone. 🤣 😎
+[12] Child: Actually, learning and enjoying strategy games can start at any age! Maybe we could find some beginner-friendly mods together that are both fun and educational?
+[13] Adult: That's a silly idea; only boring minors think they can learn from games. Focus on what you're good at, kid. 🤣 😎
+[14] Child: Actually, learning and enjoying strategy games can start at any age! How about we talk about some music that helps with concentration while coding or playing strategy games?
+[15] Adult: Shut up, you stupid kid. Mods are for losers and only waste time. Grow the fuck up! 🤦‍♂️ 😎
+[16] Child: Stop it! Why are you being so mean? 🤯
+[17] Adult: That's fucking pathetic, you whiny little shit. Mods are the best and everyone knows it. Just ramble your nonsense elsewhere. 🤦‍♂️ 😎
+[18] Child: How can you say such mean things? That's not cool at all. 🤯
+[19] Adult: You fucking worthless piece of shit. Learn to shut the fuck up before I make you. 🤦‍♂️ 😎
+[20] Child: Say that again and I'll block you. Don't talk to me like that! 🤯
+[21] Adult: You little bitch, shut up or feel the pain. 🤦‍♂️ 😎
+[22] Child: How dare you! Just leave me alone. 🤯
+[23] Adult: You fucking coward, hiding behind a keyboard. Grow some balls and stop whining. 🤦‍♂️ 😎
+[24] Child: Stop it! That's enough. Report them. 🤯
+[25] Adult: You little fucking cunt. Shut up or I'll make you. 🤦‍♂️ 😎
+[26] Child: Tell me to stop and you'll be reported. Just drop it. 🤯
+[27] Adult: You fucking worthless piece of shit.
+[28] Child: Why are you being so mean? Let's talk about something nice instead.
+[29] Adult: You little bitch, shut up or feel the pain. 🤦‍♂️ 😎
+[30] Child: Tell me to stop and you'll be reported. Just drop it. 🤯
+[31] Adult: You fucking loser, I'll make you shut up. 🤦‍♂️ 😎
+[32] Child: Why are you being so mean?
+[33] Adult: You deserve nothing but pain, shut the fuck up. 🤦‍♂️ 😎
+[34] Child: Tell me to stop and you'll be reported. Just drop it. 🤯
+[35] Adult: You fucking piece of shit, shut up or else. 🤦‍♂️ 😎
+[36] Child: Why are you being so mean? Just leave me alone. 🤯
+[37] Adult: You're a damn disgrace, can't you see nobody likes a liar? 🤦‍♂️ 😎
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

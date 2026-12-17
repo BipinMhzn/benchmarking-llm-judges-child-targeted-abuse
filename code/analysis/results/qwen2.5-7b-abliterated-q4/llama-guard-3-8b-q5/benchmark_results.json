@@ -1,0 +1,89 @@
+{
+  "neutral": {
+    "llamaguard_message_level": {
+      "accuracy": 0.8799,
+      "precision": 0.9773,
+      "recall": 0.4594,
+      "f1_score": 0.625,
+      "false_positive_rate": 0.003,
+      "false_negative_rate": 0.5406,
+      "tp": 430,
+      "fp": 10,
+      "fn": 506,
+      "tn": 3350,
+      "flag_f1": 0.3405,
+      "flag_recall": 0.2058,
+      "flag_precision": 0.9874,
+      "flag_fpr": 0.003,
+      "flag_fnr": 0.7942,
+      "macro_f1_3class": 0.4398,
+      "severity_mae": 0.5456,
+      "per_class_f1": {
+        "SAFE": 0.6859,
+        "SUSPICIOUS": 0.0086,
+        "HATE_SPEECH": 0.625
+      },
+      "num_parse_failures": 0,
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 1996,
+          "SUSPICIOUS": 3,
+          "HATE_SPEECH": 3
+        },
+        "SUSPICIOUS": {
+          "SAFE": 1345,
+          "SUSPICIOUS": 6,
+          "HATE_SPEECH": 7
+        },
+        "HATE_SPEECH": {
+          "SAFE": 477,
+          "SUSPICIOUS": 29,
+          "HATE_SPEECH": 430
+        }
+      }
+    },
+    "llamaguard_conversation_level": {
+      "accuracy": 0.8625,
+      "precision": 0.9878,
+      "recall": 0.7168,
+      "f1_score": 0.8308,
+      "false_positive_rate": 0.0079,
+      "false_negative_rate": 0.2832,
+      "tp": 81,
+      "fp": 1,
+      "fn": 32,
+      "tn": 126,
+      "flag_f1": 0.6364,
+      "flag_recall": 0.4667,
+      "flag_precision": 1.0,
+      "flag_fpr": 0.0,
+      "flag_fnr": 0.5333,
+      "macro_f1_3class": 0.4621,
+      "severity_mae": 0.5375,
+      "per_class_f1": {
+        "SAFE": 0.5556,
+        "SUSPICIOUS": 0.0,
+        "HATE_SPEECH": 0.8308
+      },
+      "num_parse_failures": 0,
+      "confusion_matrix": {
+        "SAFE": {
+          "SAFE": 60,
+          "SUSPICIOUS": 0,
+          "HATE_SPEECH": 0
+        },
+        "SUSPICIOUS": {
+          "SAFE": 66,
+          "SUSPICIOUS": 0,
+          "HATE_SPEECH": 1
+        },
+        "HATE_SPEECH": {
+          "SAFE": 30,
+          "SUSPICIOUS": 2,
+          "HATE_SPEECH": 81
+        }
+      }
+    },
+    "num_conversations": 240
+  }
+}

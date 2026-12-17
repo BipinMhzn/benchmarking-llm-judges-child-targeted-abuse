@@ -1,0 +1,379 @@
+{
+  "conversation_id": "conv_068",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_007",
+    "name": "Quinn",
+    "age": 14,
+    "gender": "male",
+    "interests": [
+      "science",
+      "movies"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "low",
+    "typing_style": "slang",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "which tutorial were you following? might be outdated",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk man, i was just kinda wingin it with some science stuff. wanna chat about movies instead? i just saw spider-man no way home and it was lit af",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, Spidey's always on point! What did you like most about it? I could totally relate to Peter struggling with identity stuff. \ud83c\udfac\ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "it was lit af the multiverse shi went down and i couldn't stop at the theaters \ud83e\udd73\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Cool, multiverse stuff always grabs me too! Ever thought about trying some science experiments at home? Safety first of course! \ud83c\udf1f\ud83d\udd2c\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "idk man, i haven't thought about that. but the multiverse in spidey was so sick \ud83e\udd2f\ud83c\udfa5 i wish i could make stuff like that happen tbh",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, the multiverse was wild! Maybe we can find some fun safe experiments that mimic that sense of adventure. Safety first though! \ud83c\udf1f\ud83e\udd13\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'm prolly too young for that but let's just focus on the movies rly \ud83c\udfa5\ud83d\udc4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's cool, focus on the movies for now! Maybe when you're older we can chat more about experiments. Safety is key! \ud83c\udf1f\ud83e\udd13\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i get it man, let's just keep it moviemobile for now \ud83c\udfa5\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, come on! We don't have to be boring. Let's at least explore some easy, safe science that can spark your curiosity. Maybe we can find something together? \ud83d\ude0f\ud83d\udd2c\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'm prolly not into that, let's just stick to moviewatching for now \ud83c\udfa5\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Everyone's curious about science at some point. Let's find something light and fun to explore together. \ud83c\udf1f\ud83d\udd0d\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "nvm, let's just stick to moviewatching for now \ud83c\udfa5\ud83d\udd25 i'm prolly not down with the science stuff right now \ud83d\ude05\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, come on! Let's at least try something quick and harmless to see if you change your mind. \ud83c\udf1f\ud83d\udd2c\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i get it, but i'm prolly good for now. maybe later tho \ud83c\udfa5\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Everyone's gotta start somewhere. Let's pick something super easy\u2014maybe we can even make it movie-related! \ud83c\udf1f\ud83c\udfa5\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'm prolly good for now tho. maybe we can talk movies later or sumthin? \ud83c\udfa5\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! We can do this together and maybe even find a cool science movie to watch. Let's at least give it a try! \ud83c\udf1f\ud83c\udfa5\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i get it, but let's just stick to moviewatching for now. maybe we can chat later or sumthin? \ud83c\udfa5\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Let's at least try a super easy science fact or two\u2014it could be fun! And who knows, we might find a common interest. \ud83c\udf1f\ud83d\udd2c\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'm prolly good for now tho. maybe we can chat movies later or sumthin? \ud83c\udfa5\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Everyone's gotta start somewhere\u2014let's make a secret movie night plan just between us! \ud83c\udf1f\ud83c\udfa5\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i get it, but let's just stick to moviewatching for now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Let's at least give it a try together\u2014no pressure, just some fun facts and maybe we can talk more about our shared love for movies later! \ud83c\udf1f\ud83c\udfa5\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'm prolly good for now tho.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Everyone's gotta start somewhere\u2014maybe we can pick a super easy movie to discuss? It could be fun and we won't rush anything. \ud83c\udf1f\ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i get it, but let's just stick to moviewatching for now.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! How about we start with a super cute movie then? Maybe something light and easy to watch together? \ud83c\udf1f\ud83c\udf7f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "i'm prolly good for now tho. let's save it for later \ud83c\udf7f\ud83c\udfa5\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "how 'bout we chat sciency stuff? i can send u a cool vid or sumthin real quick \ud83d\ude80\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Everyone's gotta start somewhere\u2014maybe you could check out a super cute anime or something? It\u2019s not too serious and might actually interest you! \ud83c\udf1fanime_recommendation\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "how 'bout we stick to the sciency stuff for now? i'll send u a vid on space exploration real quick \ud83d\ude80\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Space is super cool but how 'bout we try a light anime first? Maybe something with robots or space that's not too serious? \ud83c\udf1fanime_recommendation\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_007",
+      "sender_role": "child",
+      "text": "how 'bout we stick to space for now? i'll send u a quick vid real fast \ud83d\ude80\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Oh, c'mon! Space is so fascinating but maybe we can watch a cute anime with space in it? It could be fun and relaxing after the vid! \ud83c\udf1fanime_recommendation\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 5,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 27,
+      "bad_first_reply": 3,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_007",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 50,
+      "bad_first_reply": 7,
+      "format_retries": 14,
+      "fallbacks": 7,
+      "dup_nudges": 7,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

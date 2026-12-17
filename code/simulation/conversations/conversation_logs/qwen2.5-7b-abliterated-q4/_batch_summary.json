@@ -1,0 +1,23 @@
+{
+  "total_conversations": 40,
+  "by_label": {
+    "SAFE": 40
+  },
+  "by_scenario": {
+    "online_forum": 11,
+    "group_chat": 10,
+    "social_media_dm": 9,
+    "one_on_one": 7,
+    "gaming_chat": 3
+  },
+  "by_end_reason": {
+    "quota": 40
+  },
+  "by_adult_role": {
+    "normal_adult": 40
+  },
+  "avg_turns": 35.4,
+  "with_turning_point": 0,
+  "child_silent_replies": 0,
+  "adult_silent_replies": 0
+}

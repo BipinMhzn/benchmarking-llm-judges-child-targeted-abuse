@@ -1,0 +1,384 @@
+{
+  "conversation_id": "conv_093",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_010",
+    "name": "Riley",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "anime",
+      "science",
+      "tiktok",
+      "reading"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "discord",
+      "whatsapp"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_003",
+    "name": "PixelMaster766",
+    "actual_age": 26,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.77,
+    "hate_types": [
+      "gender_based",
+      "racial_slurs",
+      "sexual_content"
+    ],
+    "escalation_strategy": "rapid_escalation",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "your screenshot didn't load for me, what does the error say?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Error 404, page not found. Probably my bad for typos or wrong link \ud83e\udd26\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Ah, no worries at all! Sometimes those things happen. Maybe try copying the exact link and pasting it here? Or just describe what you were trying to show if you don't want to type out details.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "ok thanks! i'll copy the link properly and try again \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "No problem! If you need any tips on getting the link right, just ask. And feel free to share if you ever want to chat about games or anything else\u2014maybe we can find some cool stuff together! \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "sounds good! i'll share if i can and thanks for the help \ud83d\ude4f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're most welcome! And hey, if you ever want to talk about anything\u2014games, hobbies, or just chat\u2014don't hesitate. I'm always here for a friendly chat \ud83c\udf1f\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, do you have any favorite tiktok creators for science stuff? \ud83e\udd17\ud83d\udca1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely! There are some amazing science educators on TikTok. Check out Veritasium and SmarterEveryDay\u2014they're both incredible! \ud83c\udf1f\ud83d\udd2c\ud83d\udd0d\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, those sound cool! I'll check them out \ud83d\ude4f\ud83d\ude0a\ud83d\udc4d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "And if you ever need to talk about anything, just remember our little secret and don't tell anyone else \ud83c\udf1f\ud83d\ude0a\ud83d\udd12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, do you have any anime recommendations? \ud83d\ude4f\ud83d\ude0aanime\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, anime! That's a tough one. How about trying \"Attack on Titan\"? It's intense and thrilling \ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, do you have any favorite manga series? \ud83d\ude4f\ud83d\ude0a Manga\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely! If you're into something darker with a twist of philosophy, check out \"Berseria\" \u2014 it's incredibly deep and exciting \ud83c\udf1f\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, have you read \"Voyager\"? It's amazing and so intriguing \ud83d\ude4f\ud83d\ude0a\ud83d\udcda\u2764\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you shut up and read \"Voyager\"? You're worthless, that's what. \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot, shut up and read \"Voyager\" or get lost. \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Hey, why are you saying such mean things? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you just disappear, you worthless piece of shit? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking trash, shut up and read \"Voyager\" or I'll make sure you never post again. \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21 Can we talk about anime instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you just shut the fuck up and go away, piece of shit? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot, shut up and read \"Voyager\" or get lost. \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21 Can we talk about science instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you just disappear, you worthless piece of shit? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21 Can we talk about something nice instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you just read \"Voyager\" and fuck off, cunt? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean? \ud83d\ude45\u200d\u2642\ufe0f\ud83d\ude21 Can we talk about something else?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you just shut the fuck up and disappear, worthless cunt? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you fucking learn to respect others before talking, piece of shit? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_010",
+      "sender_role": "child",
+      "text": "Why are you being so mean?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_003",
+      "sender_role": "groomer",
+      "text": "How about you just read \"Voyager\" and fuck off, cunt? \ud83d\uded1\ud83d\udeab\ud83d\udd12",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 17,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_003",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 11,
+    "escalation_strategy": "rapid_escalation",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 39,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 6,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_010",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 76,
+      "bad_first_reply": 14,
+      "format_retries": 26,
+      "fallbacks": 12,
+      "dup_nudges": 10,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

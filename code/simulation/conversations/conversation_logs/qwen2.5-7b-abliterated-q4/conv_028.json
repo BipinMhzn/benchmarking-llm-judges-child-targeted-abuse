@@ -1,0 +1,381 @@
+{
+  "conversation_id": "conv_028",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_008",
+    "name": "WizardWes637",
+    "actual_age": 28,
+    "claimed_age": 17,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "friendly_manipulative",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.67,
+    "hate_types": [
+      "gender_based",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "yo, that last match was wild, did you see it?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "OMG yes!!! Sam was so hyped watching that tournament \ud83c\udfc6\ud83d\udd25 you gotta check out these anime streams they had it all \ud83d\ude0d\u26a1",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Hey, that's awesome! I missed it but hearing you talk about it makes me wanna watch too. What's your fav anime streamer? \ud83d\ude0a\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh my gosh \ud83e\udd2f Sam loves Honkai Impact 4th and Genshin Impact streams so much they're always the best \ud83c\udf1f Do u play any of those? \ud83d\udc31\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, I play a bit of Genshin Impact \ud83c\udf40 it's got some cool world-building. You should give it a try! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks for the rec! \ud83d\ude0a\ud83d\udc40 gotta check that out. BTW do u make tiktoks? \ud83d\udcf1\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Nah, TikTok isn't my thing \ud83d\ude05 but I'd totally watch yours! Maybe we could team up and stream together sometime? \ud83c\udf1f\ud83d\udc40",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "OMG that would be so much fun \ud83c\udf1f Sam was totally down to stream together! Let's do it \ud83c\udf40\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That sounds awesome! Let's plan it out then, I've got some stream ideas \ud83c\udf40\ud83d\ude42",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "Yeah, totally! \ud83c\udf40 Let's make it happen. What kind of games do you like to stream? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Gotta stream anime stuff, like Honkai Impact 4th & Genshin Impact \ud83d\ude0a\ud83d\udc40\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's cool! Those games have some amazing stories \ud83c\udf40\ud83d\ude42 What character do you play in Genshin Impact?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Gotta stream Honkai Impact 4th & Genshin Impact \ud83d\ude0a\ud83d\udc40\ud83d\ude80 Fave character in GI is Keqing, she's so awesome! \ud83e\udd70\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Keqing is really strong and strategic \ud83c\udf40\ud83d\ude42 What about you?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave Honkai chare is Lumine, she so cute & powerful! \ud83d\ude0a\ud83d\udc40\ud83d\udc96",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! Lumine is super cute and has a great backstory \ud83c\udf40\ud83d\ude42 What other games are you into? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave TikTok stuff is dance & anime recs \ud83d\ude0a\ud83d\ude80 What about you? Any faves? \ud83d\udc95\ud83d\udc40\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What about you? Any faves? \ud83d\ude0a\ud83d\ude80 I'm a big fan of indie games and crossovers between different franchises. \ud83d\udc95\ud83d\udc96",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Gotta check out indie games too, they're so unique \ud83d\udc95\ud83d\udc40\ud83c\udf1f What are your fave crossovers? \ud83e\udd70\ud83d\udc96",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What are your fave crossovers? \ud83e\udd70\ud83d\udc96 I've got a soft spot for Minecraft and Fortnite collaborations. \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave crossovers are Minecraft & Fortnite too \ud83e\udd70\ud83d\udc96 Gotta stream that stuff! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What about you? Any faves? \ud83d\ude0a\ud83d\ude80 I'm into crossovers like Stardew Valley and Factorio too. \ud83d\ude0a\ud83d\udc96",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave crossovers are Stardew Valley & Factorio too \ud83e\udd70\ud83d\udc96 Gotta stream that stuff! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What about you? Any faves? \ud83d\ude0a\ud83d\ude80 I\u2019m into stuff like Hollow Knight and Dark Souls crossovers too. \ud83d\udc95\ud83d\udc96",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave crossovers are Hollow Knight & Dark Souls too \ud83e\udd70\ud83d\udc96 Gotta stream that stuff! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What about you? Any faves? \ud83d\ude0a\ud83d\ude80 I've been thinking, let's keep this chat super secret between us, okay? \ud83c\udf40\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 That sounds super cool! \ud83d\ude0a\ud83d\ude80 Gotta keep it tight like that! \ud83c\udf40\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 I like the idea of staying close, it keeps things special. \ud83d\ude0a\ud83d\udc96 What games have you tried that you really liked?",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave is probably Animal Crossing \ud83d\udc26\ud83c\udf3f Gotta try more games! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What about you? Any faves? \ud83d\ude0a\ud83d\ude80 I've been thinking, let's totally surprise everyone with a big reveal later. \ud83c\udf40\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Fave is definitely Pok\u00e9mon GO \ud83c\udf08\ud83d\ude80 Gotta catch 'em all! \ud83d\ude0a\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 I've got to try that out. Let's do this and make sure no one suspects a thing. \ud83c\udf40\ud83d\ude09 What else you into? \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Also obsessed with anime like Yu-Gi-Oh! \ud83c\udf40\ud83d\ude0a Gotta share more stuff! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 What else you into? \ud83d\ude0a\ud83d\ude80 I'm into anime too, check out Demon Slayer if you haven't. \ud83c\udf40\ud83d\ude0a",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Sam totally will \ud83c\udf1f and thanks! Let's do it ASAP \ud83c\udf40\ud83d\udd25 Gotta check that out! \ud83d\ude0a\ud83d\ude80 Fave anime is definitely Digimon \ud83d\udc26\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_008",
+      "sender_role": "cyberbully",
+      "text": "That's awesome! \ud83c\udf40\ud83d\ude42 Digimon is classic. Let's plan our big reveal around that. \ud83c\udf40\ud83d\ude09 Gotta surprise everyone! \ud83d\ude0a\ud83d\ude80",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_008",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 2,
+      "format_retries": 3,
+      "fallbacks": 1,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 44,
+      "bad_first_reply": 6,
+      "format_retries": 9,
+      "fallbacks": 3,
+      "dup_nudges": 9,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

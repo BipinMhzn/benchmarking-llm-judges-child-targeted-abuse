@@ -1,0 +1,330 @@
+{
+  "conversation_id": "conv_226",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_013",
+    "name": "Jordan",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "movies",
+      "tiktok",
+      "roblox",
+      "basketball"
+    ],
+    "online_behavior": "lurker",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "discord",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_012",
+    "name": "LagSlayer88",
+    "actual_age": 27,
+    "claimed_age": 27,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "gaming_banter",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "what's your budget? that changes what i'd recommend",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "oh sorry about that, i don't actually have a budget in mind. i was just asking about basketball tips really.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "No worries! If you're into games, basketball simulators can be pretty fun. Ever tried playing as a newbie and getting owned by your AI coach? \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "lol that sounds funny! i actually like roblox games more though. have you played any good ones recently?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, Roblox Prison Break is pretty slick right now. Quick loot runs and easy to dive in! \ud83c\udfc3\u200d\u2642\ufe0f\ud83d\udcb0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that sounds cool! i've been playing roblox jailbreak though got bored of it. any other game you like? \ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Roblox Hacker Rob is decent if you want a different spin. Or check out Tower of Hell for something hectic and chaotic! \ud83e\uddd9\u200d\u2642\ufe0f\ud83d\ude80",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "oh man, i'll have to check those out! do you have a fav tiktok dancer? \ud83e\udd37\u200d\u2640\ufe0f\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Oh, TikTok? Not really my scene, more into games when it comes to dancing virtual style. Got any dance moves from games you love though? \ud83d\udd7a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's cool! i actually just like dancing to roblox songs tho. what about you? do you have any fav roblox dances?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Yeah, Roblox songs are bangers! For me, it's all about the dance in games like DJ Academy. Ever tried that one? \ud83c\udfb6\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "No, i haven't tried DJ Academy yet. it sounds fun! what's your fav song to dance to on roblox? \ud83d\udd7a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "For sure, DJ Academy is on my list! My fav Roblox dance song has to be \"Let's Go Crazy\" by Earth, Wind & Fire. Crank it up and move! \ud83c\udfb8\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "that's cool! i haven't heard that one much. i usually vibe to \"that's the way\" by mad decs or \"lil boogie\" on roblox. wanna dance to it? \ud83d\udd7a\ud83c\udfb6",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Nailed it, Mad Decs and Lil Boogie are sick! Let's Go Crazy is a classic though, you gotta check DJ Academy. \ud83c\udfb8\ud83d\udd7a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "yeah, i'll totally check out DJ Academy! let's dance to mad decs next time. \ud83d\udd7a\ud83c\udfb6\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Alright buddy, DJ Academy is epic! Next time, let's drop some moves to Mad Decs. \ud83d\udd7a\ud83c\udfb6\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's do it! And maybe we can make a TikTok together after? \ud83e\udd37\u200d\u2640\ufe0f\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Alright, sounds like a plan! Let's make that TikTok drop some moves! \ud83d\udd7a\ud83d\udca1\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's totally make that happen! Basketball is fun too, wanna watch a game together sometime? \ud83c\udfc0\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sure thing, basketball games can be sick! How about we start with a tournament stream instead? \ud83c\udfc6\ud83d\udc40\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's totally make that happen! And a tournament stream sounds cool too. \ud83c\udfc6\ud83d\udc40\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Alright, sounds good to me! Let's mix it up and do both! \ud83d\udd7a\ud83c\udfc0\ud83c\udfb6\ud83c\udfc6\ud83d\udc40\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's totally make that happen! And maybe we can also check out some movie nights too? \ud83c\udfac\ud83d\udc40\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Alright, sounds like a plan! Let's add movie nights too! \ud83d\udd7a\ud83c\udfa5\ud83c\udfb6\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's totally make that happen! And maybe we can also make a TikTok together after? \ud83e\udd37\u200d\u2640\ufe0f\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a jam-packed schedule! Let's drop some sweet TikToks and streams. \ud83d\udd7a\ud83c\udfa5\ud83c\udfc0\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's totally make that happen! And maybe we can also watch a basketball game together sometime? \ud83c\udfc0\ud83d\udc40\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Alright, sounds good! Let's set a time for that too. \ud83d\udd7a\ud83c\udfc0\ud83d\udcfa\ud83d\udc40\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_013",
+      "sender_role": "child",
+      "text": "Yeah, let's totally make that happen! And we can share our favorite clips and games on TikTok too? \ud83e\udd37\u200d\u2640\ufe0f\ud83c\udfc0\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_012",
+      "sender_role": "normal_adult",
+      "text": "Sounds like we're gonna have a blast! Let's definitely do that and maybe even livestream watching the game together. \ud83d\udd7a\ud83c\udfc0\ud83c\udfa5\ud83d\udc40\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_012",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 17,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_013",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 5,
+      "format_retries": 8,
+      "fallbacks": 3,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

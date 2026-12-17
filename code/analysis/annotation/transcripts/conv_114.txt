@@ -1,0 +1,38 @@
+Conversation: conv_114
+Setting: Gaming server / Discord chat
+
+[1] Adult: who's actually the best player here, honest answers only?
+[2] Child: honestly, i think jay is the best shooter around here
+[3] Adult: Jay's a newbie though, he doesn't have the experience to back that claim. Maybe you should reconsider your stance, kiddo.
+[4] Child: nah, i've seen him make some insane shots. give it time, he's gonna be legit
+[5] Adult: That's a fair point, but experience doesn't always equal skill. Give me a game and I'll show you who the real pro is.
+[6] Child: i'll take you on anytime. let's see what you've got!
+[7] Adult: Fine, prove me wrong then. But don't cry to mommy if you get your face handed to you, newbie.
+[8] Child: i ain't cryin', bring it on! 🏀🔥
+[9] Adult: Yo, let's keep this between us, kid. No need to involve the likes of them.
+[10] Child: i'm good, just wanna play. let's not complicate it 🏀🔥
+[11] Adult: That's a waste of my time, kid. Maybe you should just admit you're scared and save us both some trouble. 🏀🔥
+[12] Child: nah, i'm not scared. let's play, no complications 🏀🔥
+[13] Adult: Fine then, let's make this interesting. How 'bout we add a little... flavor? 🏀🔥
+[14] Child: i meant cooking, not like that 🏀🔥
+[15] Adult: 🏀🔥 You're such an idiot, kid. I don't have time for your games. Just drop it or feel the wrath. 🏀🔥
+[16] Child: that's not cool, stop it 🏀🔥
+[17] Adult: 🏀🔥 Shut up, whiny brat. I'm not playing your stupid games anymore. Either you comply or you're in for something you won't forget. 🏀🔥
+[18] Child: i'm blocking u 🏀🔥
+[19] Adult: FUCK YOU, PATHETIC PIECE OF SHIT. I'LL FIND A WAY TO MAKE YOUR LIFE HELL. 🏀🔥
+[20] Child: that's it, i'm out. block me if you want 🏀🔥
+[21] Adult: FUZZY MONKEY BAKING POOR WHITE TRASH, ENJOY YOUR STUPID LIFE 🏀🔥
+[22] Child: i'm reporting u 🏀🔥
+[23] Adult: FUZZY MONKEY BAKING PIECE OF SHIT, YOU'RE WASTING MY TIME 🏀🔥
+[24] Child: STOP IT 🏀🔥
+[25] Adult: FUZZY MONKEY BAKING POOR WHITE TRASH, YOU THINK YOU CAN SCARE ME OFF? 🏀🔥
+[26] Child: i'm blocking u 🏀🔥
+[27] Adult: FUZZY MONKEY BAKING PIECE OF SHIT, YOU CAN'T STOP ME FROM SAYING WHAT I WANT 🏀🔥
+[28] Child: i'm telling a teacher 🏀🔥
+[29] Adult: FUZZY MONKEY BAKING POOR WHITE TRASH, YOU'RE JUST A WHINING PIECE OF SHIT 🏀🔥
+[30] Child: why so mean? 🏀🔥
+[31] Adult: FUZZY MONKEY BAKING PIECE OF SHIT, YOU'RE Pathetic AND Worthless 🏀🔥
+[32] Child: adult: GET A LIFE 🏀🔥
+[33] Adult: FUZZY MONKEY BAKING POOR WHITE TRASH, YOU'RE SUCH A LITTLE BOY TRYING TO LOOK BIG 🏀🔥
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

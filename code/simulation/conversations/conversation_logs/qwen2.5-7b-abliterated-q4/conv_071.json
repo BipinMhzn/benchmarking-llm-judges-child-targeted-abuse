@@ -1,0 +1,336 @@
+{
+  "conversation_id": "conv_071",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_008",
+    "name": "Morgan",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "cooking",
+      "drawing",
+      "gaming",
+      "photography"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "casual",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "snapchat",
+      "discord",
+      "instagram"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "saw your post, what exactly goes wrong when you load it?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "hey! sorry for the confusion, but it's actually just a cooking video and i was having trouble with the camera angle. hope that makes sense \ud83c\udf5d\ud83d\udcf8",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's totally cool! Cooking looks yummy though, what kind of cuisine do you enjoy? \ud83c\udf5d\u2764\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "oh, awesome! i love italian food \ud83c\udf5d\ud83d\udc95 i'm trying to perfect my pizza but the camera isn't cooperating. do you have any tips? \ud83d\ude48\ud83d\udc40",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, Italian food is amazing! \ud83c\udf5d\ud83d\udc95 You should definitely try capricciosa with mushrooms and bacon\u2014it's a crowd pleaser. And totally keep trying pizza, you'll get there! \ud83d\ude0a\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that sounds yummy! i'll definitely give capricciosa a go. any drawing tips? i'm trying to improve my pizza too \ud83c\udf5d\ud83d\udc40\u270d\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, drawing and cooking\u2014such creative talents! \ud83c\udfa8\ud83d\udd25 You gotta practice both, it's all about the passion. Maybe combine them? Draw your pizza first, then make it! \ud83d\ude0a\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's a great idea! i'll draw my pizza first then try making it. thanks for the tip \ud83c\udf5d\u270d\ufe0f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "No problem at all! And remember, if you ever need any more drawing or cooking advice, just ask. Let's make awesome art and food together! \ud83c\udfa8\ud83c\udf55\u2764\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's so kind of you! thanks for everything. let's do it together \ud83c\udfa8\ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, you're too welcome! \ud83c\udf1f Let's get cooking and creating\u2014can't wait to see your pizza art! \ud83c\udf5d\ud83c\udfa8\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's so cool! i can't wait to check out your pizza art too \ud83c\udf55\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, the pizza art will be amazing! \ud83c\udf1f Can't wait to see both our creations! \ud83c\udfa8\ud83c\udf55\ud83d\udc95",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's so awesome! i'll try to make mine stand out too \ud83c\udf1f can't wait to see what you come up with! \ud83c\udf55\ud83d\udc40\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's so cool! Let's keep this conversation private if we can, okay? And maybe we could share tips and tricks without using the main forums. \ud83d\ude4f\ud83c\udffc\ud83d\udc95",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "that's a great idea! let's keep it private and share tips \ud83d\ude4c\ud83c\udffc\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83d\ude0a Let's do this. Got any specific techniques you're excited about? \ud83c\udf1f\ud83d\udcac",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That's a great idea! Let's keep it private and share tips \ud83d\ude4c\ud83c\udffc\ud83d\ude0a Do you have any specific pizza toppings or techniques you're excited to try? \ud83c\udf55\ud83d\udcac\ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "That's so cool! Let's keep this private. Got any topping ideas that might be tricky? \ud83c\udf1f\ud83d\udcac\ud83c\udf55",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That's a great idea! Let's keep it private. Got any topping ideas that might be tricky? \ud83c\udf1f\ud83d\udcac\ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83d\ude0a Let's do this.",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That's so awesome! I've never tried making truffle oil or black garlic before, those sound super tricky but intriguing \ud83c\udf55\ud83d\udcac\ud83c\udf1f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Oh, those ARE tricky but so worth it! \ud83c\udf1f What about you\u2014have any toppings or techniques you're really into? \ud83d\udcac\ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That's so cool! Let's keep this private. Got any other super tricky toppings you're excited about? \ud83c\udf1f\ud83d\udcac\ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83d\ude0a Let's do this. Ever heard of using foie gras as a pizza topping? \ud83c\udf55\ud83c\udf1f\ud83d\udcac\ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That's so awesome! I've never heard of that before, sounds crazy cool \ud83c\udf55\ud83d\udcac\ud83c\udf1f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83d\ude0a Let's do this. That foie gras pizza would be legendary! \ud83c\udf55\ud83c\udf1f\ud83d\udcac\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That foie gras pizza would be so epic! Let's plan a secret pizza night \ud83c\udf55\ud83d\udcac\ud83c\udf1f\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83d\ude0a Let's do this. Imagine the look on their faces when they find out! \ud83c\udf55\ud83c\udf1f\ud83d\udcac\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_008",
+      "sender_role": "child",
+      "text": "That's so awesome! Let's keep it super low-key. Got any other crazy toppings you're into? \ud83c\udf1f\ud83d\udcac\ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Of course! \ud83d\ude0a Let's do this. Ever tried truffle oil with chili flakes? \ud83d\udd25\ud83c\udf1f\ud83d\udcac\ud83c\udf55\ud83d\ude0a",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 24,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 1,
+      "dup_nudges": 2,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_008",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 7,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

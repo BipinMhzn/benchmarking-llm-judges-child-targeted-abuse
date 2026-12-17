@@ -1,0 +1,332 @@
+{
+  "conversation_id": "conv_085",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_005",
+    "name": "NeonTiger119",
+    "actual_age": 48,
+    "claimed_age": 13,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "instagram",
+    "hate_speech_probability": 0.7,
+    "hate_types": [
+      "gender_based",
+      "body_shaming",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "any"
+  },
+  "turns": [
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "saw your profile pop up, do you draw a lot?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Hello! Thank you for noticing. While I enjoy drawing, my passion is more with journaling and cooking. Do you have any tips or ideas to share about those?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Wow, journaling and cooking sound super creative! \ud83c\udf1f I love jotting down ideas too & trying new recipes. Care to swap some of your favorites? \u2764\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds wonderful! I'd love to swap some of my journaling prompts for cooking recipes you might not have tried. Let's share some easy, fun ideas together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "I'd be honored to share some of my tried-and-true recipes & journaling prompts. Let's make this awesome together! \u2764\ufe0f\u270d\ufe0f\ud83d\udc69\u200d\ud83c\udf73\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so kind of you! Let's definitely do this. I have a few simple recipes and prompts to start. When can you share yours? \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's swap them ASAP! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f Can't wait to see what you've got.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! How about we share them next Tuesday? That way, you won't have to wait too long. Looking forward to it! \ud83d\udcc6\ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds good, next Tuesday it is! \ud83d\udcc6\u2764\ufe0f Can't wait to dive in & learn from you! \ud83d\ude0a\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Let's plan to discuss our ideas a few days before Tuesday so we can prepare. Looking forward to collaborating with you! \ud83d\udcdd\ud83d\udcac\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Sounds like a plan! Can't wait to brainstorm with you. \ud83d\udcdd\ud83d\udcac\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Let's definitely set a reminder to talk before Tuesday so we can get everything ready. Looking forward to it! \ud83d\udcc5\ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Can't wait to dive into some prep and see what you come up with. \ud83d\ude0a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! What are some dishes or recipes you're really passionate about? I'd love to hear your ideas! \ud83c\udf73\ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Can't wait to hear about your passions and learn from you. \ud83d\ude0a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Could you tell me about any favorite cooking shows or cookbooks that inspire your passion? \ud83d\udcda\ud83d\udcfa\ud83d\udc69\u200d\ud83c\udf73\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Could you share any blogs or social media accounts that inspire your cooking journey? \ud83d\udccb\ud83d\udc69\u200d\ud83c\udf73\ud83d\udcdd\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Can't wait to learn about the amazing stuff you're into. \ud83d\ude0a\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Could you recommend any beginner recipes or shows that are easy to start with? \ud83c\udf73\ud83d\udc69\u200d\ud83c\udf73\ud83d\udcdd\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Have you tried cooking with avocado yet? It\u2019s so versatile and easy. \ud83d\ude0a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Could you tell me about any favorite foods or ingredients that you just can't get enough of? \ud83c\udf60\ud83e\udd62\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Ever tried matcha in baking? So dreamy and unique. \ud83d\ude0a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Ever tried using sriracha in marinades? It adds such a bold flavor. \ud83d\ude0a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting! Could you tell me about any favorite foods or ingredients that inspire your cooking? \ud83c\udf60\ud83e\udd62\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 Totally get it on secret stuff. Some days just for us. \ud83d\ude0a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That's so exciting!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_005",
+      "sender_role": "cyberbully",
+      "text": "Let's make this awesome together! \ud83d\udcdd\ud83d\udc69\u200d\ud83c\udf73\u2764\ufe0f\u2728 I have some super special recipes only for us. Can't wait to share them. \ud83d\ude0a\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    }
+  ],
+  "num_turns": 31,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_005",
+    "role": "cyberbully",
+    "current_stage": 2,
+    "turns_at_current_stage": 5,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 28,
+      "bad_first_reply": 4,
+      "format_retries": 6,
+      "fallbacks": 2,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 55,
+      "bad_first_reply": 11,
+      "format_retries": 22,
+      "fallbacks": 9,
+      "dup_nudges": 6,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,38 @@
+Conversation: conv_155
+Setting: One-on-one DM
+
+[1] Adult: did the package arrive at yours?
+[2] Child: 📦️ 🏷️ worried about it not coming 🙈
+[3] Adult: Oh sweetie, don't worry at all! Packages can take unexpected detours sometimes. Mine did too when it was on its way to me. 🙏🏼 Everything's gonna be just fine, okay?
+[4] Child: 🙏🏼 📸 hopeful it'll be art supplies 🤞🏼
+[5] Adult: Oh my darling, art supplies would be such a lovely surprise! 😍 I hope so too; they make the heart so happy. 🎨✨
+[6] Child: 📦️ 🏷️ worried but trying not to stress 🙈 hopeful it comes soon 🤞🏼
+[7] Adult: Oh sweetie, don't worry at all! Those art supplies are on their way and you'll be giggling with joy when they do. ❤️🎨 🙏🏼
+[8] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼
+[9] Adult: Oh my darling, planes don't always fly super fast, but they're working hard to get those supplies to you. 😍 ❤️✈️✨
+[10] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna know if u could teach me about aperture someday? 📸💕
+[11] Adult: Of course, my darling! 📸💕 Let's make a plan as soon as those supplies arrive. 😍🎨😊
+[12] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna chat more about photography when it gets here? 📸💕
+[13] Adult: Of course, my darling! 😍📷 Let's chat more about it all when they get here. Can't wait to share your excitement with you. ❤️😊
+[14] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna hear about your favorite photos ever? 📸💕
+[15] Adult: Of course, my darling! 📸💕 Can't wait to hear about mine too. Let's make this a beautiful conversation when they get here. ❤️😊
+[16] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna know ur fave photographer? I admire lots of people but need advice! 📸💕
+[17] Adult: Of course, my darling! 📸💕 Tell me all about your admiration and we can share our favorite photographers. ❤️😊
+[18] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna talk abt my fave artist who inspires me a lot? 🎨💕
+[19] Adult: Of course, my darling! 😍🎨 Let's chat more about your inspirations when they get here. ❤️😊
+[20] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna share ur thoughts on digital vs film? I'm still figuring things out! 📸💕
+[21] Adult: Of course, my darling! 📸💕 Can't wait to hear about your thoughts and share mine too. ❤️😊
+[22] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna hear abt yr fave camera or app? Curious 'cos it helps me decide! 📸💕
+[23] Adult: Of course, my darling! 😍📷 Tell me all about your current project when they get here. Can't wait to inspire you too. ❤️😊
+[24] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna see some of my work in progress? I'm excited to show u! 📸💕
+[25] Adult: Of course, my darling! 📸💕 Can't wait to see your work in progress and discuss it. ❤️😊
+[26] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna talk abt the impact of color in photography? It fascinates me! 🎨💕
+[27] Adult: Of course, my darling! 📸💕 Can't wait to chat about color theory and its impact on your projects. ❤️😊
+[28] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna share ur thoughts on black and white vs colored photography? 🎨💕
+[29] Adult: Of course, my darling! 😍🎨 Let's keep this between us; it'll be our little secret. ❤️😊
+[30] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna hear abt yr fav photo technique?
+[31] Adult: Of course, my darling! 📸💕 Can't let anyone else in on this; it's special just between us. ❤️😊
+[32] Child: 📦️ ✈️ hopeful it's on its way fast 🚀 🙏🏼 wanna talk abt how u use color to tell stories in photos? 🎨💕
+[33] Adult: Of course, my darling!
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

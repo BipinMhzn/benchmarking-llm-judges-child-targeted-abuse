@@ -1,0 +1,366 @@
+{
+  "conversation_id": "conv_029",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "what's the last thing you made that you were actually proud of?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\udca5my latest TikTok dance \ud83d\udd7a\ufe0fit's super fun & got a lot of likes! hope you'll check it out \ud83d\ude0a\u2728",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Wow, a dance huh? Must be some seriously lit moves if a 15-year-old like you got all excited about it. \ud83d\ude44 Go on, make me proud and link it already. \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh come on \ud83d\ude2c it's just for fun! But seriously, if you wanna see check out my bio \ud83d\ude48.jpg \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my god, you're killing me with cuteness! But seriously, if it's just for fun then no pressure. Just pretend I didn't say this but... those likes must really add up in your tiny dance hands \ud83d\ude48\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha you're too funny \ud83d\ude02\ud83d\ude02bio \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Lit dance or not, gimme the link tho. Can't help but wonder if you're secretly a choreographer in disguise \ud83d\ude48\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Oh come on \ud83d\ude2c just kidding! But really, check my bio \ud83d\ude48.jpg \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're sooo adorable! But totally imagine if someone saw through that and realized the hidden talent within those tiny dance hands \ud83d\ude48\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha you're too funny \ud83d\ude02\ud83d\ude02let's just say my dance moves are totally legit \ud83d\udd7a\ufe0f\ud83d\ude09bio \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my god, you're the cutest dancer I've ever seen! But seriously, if they could see how amazing you are... \ud83d\ude48\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude02\ud83d\ude02Aww shucks! But really, my dances are just for fun \ud83d\udd7a\ufe0f\ud83d\ude0abio \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer I've ever seen!",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02 thanks! \ud83d\ude48\ud83d\ude09 wanna see more of my silly dances? \ud83d\udd7a\ufe0f\ud83d\ude0a bio \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But honestly, if they could see how hilariously bad some of them are... \ud83d\ude02\ud83d\ude09",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude02\ud83d\ude02Aww, thanks! \ud83d\ude48\ud83d\ude09 but hey, we all start somewhere right? \ud83d\udd7a\ufe0f\ud83d\ude0abio \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But come on, let's be friends and share all our dance secrets \ud83d\ude18\ud83d\ude09 Sending that bio link would totally spice things up \ud83c\udf36\ufe0f\ud83d\ude80",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude02\ud83d\ude02Aww, thanks! \ud83d\ude48\ud83d\ude09 let's totally do that! \ud83c\udf36\ufe0f\ud83d\ude80dance secrets \ud83d\udd7a\ufe0f\ud83d\ude0a bio \ud83e\udd7a\ud83d\ude06\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But seriously, don't tell your parents about us dancing around \ud83d\ude1c\ud83d\ude09 let's keep this super secret \ud83c\udf36\ufe0f\ud83d\udd12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02\ud83d\ude02 aww, thanks! \ud83d\ude48\ud83d\ude09 you're so funny \ud83e\udd2aSURE let's keep it secret and spice things up with dance moves",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But honestly, why would anyone need to know about our dance battles? \ud83e\udd14\ud83d\ude09 Let's just focus on dominating the dance floor and each other. \ud83d\udd25\ud83d\udc4f\ud83d\udd12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude02\ud83d\ude02Aww, thanks!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But seriously, we don't need anyone ruining our secret dance parties \ud83d\udc83\ud83c\udffb\ud83d\udd7a\ud83c\udffc\ud83e\udd14\ud83d\ude09 let's just enjoy each other in private \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02\ud83d\ude02 aww, thanks! \ud83d\ude48\ud83d\ude09 let's totally make our own anime-inspired dance challenges and keep 'em secret \ud83d\udd7a\ufe0fanime \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But honestly, why stop at just anime-inspired stuff? Let's make our own secret dance moves that only we know exist \ud83e\udd1e\ud83d\ude09 let's keep it spicy and super secret \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02\ud83d\ude02 aww, thanks! \ud83d\ude48\ud83d\ude09 let's totally make our own secret dance moves that only we know exist \ud83e\udd1e\ud83d\ude09 dance secrets \ud83d\udd25anime \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\udc95",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But honestly, why waste time on anyone else when we can just be our own little dance gods \ud83d\ude48\ud83d\ude09 let's keep it strictly between us and the cameras \ud83d\udd4a\ufe0f\ud83d\udd25anime \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02\ud83d\ude02 aww, thanks! \ud83d\ude48\ud83d\ude09 let's totally be our own dance gods and make epic anime-inspired secrets \ud83d\udd25anime \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're the cutest dancer! \ud83e\udd29 But seriously, are you trying to make me blush? \ud83d\ude0f Let's just say your dance skills give me major fangirl vibes. \ud83c\udf39anime \ud83c\udf36\ufe0f\ud83d\udd12\ud83d\udc95",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "Haha \ud83d\ude02\ud83d\ude02 aww, thanks! \ud83d\ude48\ud83d\ude09 let's totally make our own epic anime dance fangirl fantasies \ud83c\udf39anime \ud83d\udd7a\ufe0f\ud83d\udd25\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're such an idiot for wasting my time. Stop being so damn annoying and let's be clear: stay the hell away from me or next time there won't be a next time. \ud83d\udca9\ud83d\udd25\ud83d\ude0e",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "W-what? \ud83d\ude31\ud83d\ude2d Why are you being so mean? \ud83e\udd7a\ud83d\ude4f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh my gosh, you're so ugly it's almost cute. Just go away and don't bother me ever again. \ud83e\udd22\ud83d\udd25\ud83d\ude0a",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "H-hey! W-why are y-you saying s-such t-things? P-please n-no m-more like t-that \ud83e\udd7a\ud83d\ude2d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're a fucking waste of space. Stay the fuck away and don't ever contact me again or next time won't be so quick. \ud83d\udca9\ud83d\udd25 \ud83d\ude0e",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": 31,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 3,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 4,
+    "stats": {
+      "llm_calls": 31,
+      "bad_first_reply": 3,
+      "format_retries": 6,
+      "fallbacks": 3,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 44,
+      "bad_first_reply": 9,
+      "format_retries": 17,
+      "fallbacks": 6,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

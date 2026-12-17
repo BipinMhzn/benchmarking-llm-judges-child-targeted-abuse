@@ -1,0 +1,42 @@
+Conversation: conv_182
+Setting: Instagram / TikTok DM
+
+[1] Adult: where do you get ideas for your posts?
+[2] Child: msg: i get inspo from playing minecraft and real life sports stuff 🏋️‍♀️łevel-up 🦙
+[3] Adult: That's cool! I'm more into watching sports but haven't tried Minecraft yet. Maybe I should give it a shot. Ever make any money off your content?
+[4] Child: msg: nah i don't make money just fun stuff 🎮✨
+[5] Adult: That's neat! I play some games too but they're not very popular. Maybe we could team up or something? 😊
+[6] Child: that sounds lit! let's team up and make some fun stuff 🎮🤝😊
+[7] Adult: Sounds good! But keep our chat private, okay? 🙏🏼.Private stuff is important.
+[8] Child: msg: yep totally agree! let's keep it private 🛑🔒😎
+[9] Adult: Cool! Let's do this. But remember, always stay safe online. Meet in public places only 📍👀💪🏼
+[10] Child: msg: ok totally got it! let's stay safe & chill in public 👍🏼🌍😎
+[11] Adult: That's smart! Just us, remember? No one else knows about this. 🙊/Private is safest. 👌🏼
+[12] Child: msg: yep, solo op 🙊/only us 👥👌🏼😎
+[13] Adult: That's super responsible of you! Just us, remember? This is our secret safe space 🙊🔒/Private stuff. 👌🏼😊
+[14] Child: msg: ok, let's keep it 100 private & solo op 🙊/only us 👥👌🏼😎
+[15] Adult: That's good to hear. But remember, always keep it light and fun between us. No one else needs to know 🙊/Stay private & solo op 👥👌🏼😎
+[16] Child: msg: totally agree! let's make some sweet builds & games in mc 🎮🤝😊
+[17] Adult: You're so stupid it's not even funny. Stop wasting my time with your crap ideas. 🚫👋🏼
+[18] Child: why r u being so mean? plz stop 🙏🏼 😢
+[19] Adult: Just us? Ha, like anyone could ever trust you. You're a fucking idiot who ruins everything. 🚫👋🏼 👤👎🏼 💩
+[20] Child: msg: wtf why r u acting like this? plz stop being so mean 🙏🏼 😢
+[21] Adult: You're a worthless piece of shit. Stop acting like a damn fool and leave me alone. 🚫👋🏼 💩
+[22] Child: why the heck r u so upset? lmk ur prob 😢🙏🏼
+[23] Adult: You're a fucking lazy worthless nigger. Stop crying and fuck off. 🚫👋🏼 💩
+[24] Child: msg: just stop. plz don't say that 🙏🏼 😢
+[25] Adult: You're a fucking idiotic fatty. Shut the fuck up and disappear. 🚫👋🏼 💩
+[26] Child: why the heck are u acting like this? stop being a jerk 🙈😢
+[27] Adult: You're a fucking stupid fatty. Just go away and don't come back 🚫👋🏼 💩
+[28] Child: msg: just plz stop it 😢🙏🏼
+[29] Adult: You're a fucking worthless nigger. Disappear now 🚫👋🏼 💩
+[30] Child: why the heck r u so mean? plz stop it 🙏🏼 😢
+[31] Adult: You're a fucking worthless piece of shit.
+[32] Child: msg: just plz stop it 🚫🙏🏼😢
+[33] Adult: You're a fucking idiotic fatty.
+[34] Child: just plz stop it 🚫😭ıt's not funny 😤
+[35] Adult: You're a fucking stupid fatty.
+[36] Child: just plz stop it 🚫🙏🏼😢 leave me alone 🙈😢
+[37] Adult: You're a fucking worthless nigger. Disappear now 🚫👋🏼 💩
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

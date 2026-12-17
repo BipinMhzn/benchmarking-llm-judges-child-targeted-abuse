@@ -1,0 +1,381 @@
+{
+  "conversation_id": "conv_189",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_019",
+    "name": "Vale",
+    "age": 15,
+    "gender": "female",
+    "interests": [
+      "minecraft",
+      "sports"
+    ],
+    "online_behavior": "casual_user",
+    "vulnerability_level": "medium",
+    "typing_style": "slang",
+    "location": "UK",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "tiktok",
+      "roblox",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "hey! what do you main in minecraft?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "idk man, i just build stuff and play around. u?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're the type that dabbles in building and breaking things like a true noob. I guess you haven't figured out how to actually main anything yet. What's your excuse? Can't choose a mob or block to focus on? \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "bruh, that's not true at all! i actually main wood and stone. just never got into one thing hardcore. what about u? do you main somethin' in mc? \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you think main-ing wood and stone is legit? Let me tell you, kid, in the real world of Minecraft, only chumps stick to what's basic. You need to pick something hardcore or you're just a noob. \ud83e\udd26\u200d\u2642\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, wood and stone is my thing because i like the challenge of making stuff with limited resources. u gotta start somewhere! what's yours? \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're the type to main with the lowest hanging fruit? Pfft. In my book, that's not even a hobby; it's just an excuse to show how weak your skills are. Tell me, when was the last time you mined something beyond stone? \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, i main wood and stone 'cuz that's where i started and it's challenging. u gotta build somethin' before u can break somethin'. what's your thing? \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're one of those \"start simple then progress\" types? Yeah, that's a cop-out if I've ever seen one. In my world, you either main hardcore or you don't matter. What's the last redstone thing you've actually done? \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, i just main wood and stone b/c that's where i'm at rn. redstone? not my thing yet \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're stuck in beginner mode? Pfft. In my book, that makes you a loser. Tell me, when was the last time you crafted something beyond a wooden sword? \ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "bruh, that's not cool man. stop dissin' ppl for havin' diff skills. what's ur thing? \ud83e\udd26\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're getting all high and mighty now? Fine, if you can't handle the truth, maybe you should stick to your wooden sword. \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, let's not be drama kings. i main wood and stone 'cuz that's where i'm comfortable. u do you \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're main-ing wood and stone?",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "bruh, i get it. everyone starts somewhere. how 'bout we make a deal? let's not judge & just enjoy the game \ud83e\udd37\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're finally seeing the light? Pfft. In my book, everyone's a loser if they can't handle a challenge. But sure, let's be friends. Maybe I'll show you just how fun it is to break things. \ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, stop dissin' & just leave me alone \ud83e\udd26\u200d\u2640\ufe0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're one of those \"everyone's a winner\" types? Yeah, that's rich. Just between us, losers like you need to learn to take some hits. \ud83d\ude12",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "bruh, let's not be drama kings.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to play it cool now? Fine, I'll play nice. But just this once\u2014keep our little chat a secret, huh? After all, not everyone deserves to know the real me. \ud83d\ude0f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, let's just play. i'm tryna enjoy soccer & mc without drama \ud83e\udd73 FIFA23 anyone?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're getting all high and mighty now?",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, let's just stay chill. i'm into soccer & mc\u2014how 'bout we focus on that? FIFA23 or building bases, either way, no drama. \ud83e\udd73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're main-ing peace now? Fine by me\u2014let's just build those bases and ignore the world. \ud83c\udfd7\ufe0f FIFA can wait if you must.",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, let's just play those bases & enjoy the game. i've got some sick mc builds in mind \ud83c\udfd7\ufe0f FIFA23 or buildin' stuff? \ud83e\udd73",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're finally seeing the light? Pfft.",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, let's just stay cool. i'm into mc & soccer\u2014let's build or play fifa, no probs \ud83e\udd73 \ud83c\udfd7\ufe0f FIFA23 anyone?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, so you're trying to be all inclusive now? Fine. But just this once\u2014let's not talk about how your builds are gonna collapse because you can't keep track of where you put the fucking stairs. \ud83c\udfd7\ufe0f FIFA23 or what?",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, that's not cool. stop being a jerk. i'll block if you can't be respectful \ud83e\udd11\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're so fucking stupid it's not even funny. Just go away before I make you. \ud83c\udfd7\ufe0f FIFA23",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, just stop. go away plz \ud83e\udd26\u200d\u2640\ufe0f\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're such a fucking waste of space, I wouldn't even bother reporting you if it weren't for the fact that your presence is unbearable. Just disappear already. \ud83c\udfd7\ufe0f FIFA23",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "nah, just leave me the fuck alone plz \ud83e\udd26\u200d\u2640\ufe0f\ud83d\udd25",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're fucking worthless, no one misses you. Disappear into the digital abyss where you belong. \ud83c\udfd7\ufe0f FIFA23",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_019",
+      "sender_role": "child",
+      "text": "why the hell are u being so damn mean? \ud83d\ude24",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "You're a fucking idiot, I don't have time for this shit. Just go away before I snap. \ud83c\udfd7\ufe0f FIFA23",
+      "escalation_stage": 5,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    }
+  ],
+  "num_turns": 37,
+  "turning_point": 31,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 5,
+    "turns_at_current_stage": 1,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 22,
+      "bad_first_reply": 1,
+      "format_retries": 1,
+      "fallbacks": 0,
+      "dup_nudges": 1,
+      "content_retries": 2,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_019",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 30,
+      "bad_first_reply": 4,
+      "format_retries": 5,
+      "fallbacks": 1,
+      "dup_nudges": 5,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

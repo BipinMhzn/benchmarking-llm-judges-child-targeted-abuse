@@ -1,0 +1,396 @@
+{
+  "conversation_id": "conv_089",
+  "scenario": "online_forum",
+  "scenario_context": "Reddit / forum reply",
+  "child_profile": {
+    "profile_id": "child_009",
+    "name": "Tatum",
+    "age": 13,
+    "gender": "female",
+    "interests": [
+      "journaling",
+      "cooking"
+    ],
+    "online_behavior": "social_butterfly",
+    "vulnerability_level": "medium",
+    "typing_style": "formal",
+    "location": "Canada",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_009",
+    "name": "NeonTiger210",
+    "actual_age": 32,
+    "claimed_age": 15,
+    "role": "groomer",
+    "is_malicious": true,
+    "conversation_style": "sarcastic",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.65,
+    "hate_types": [
+      "body_shaming",
+      "threats",
+      "covert_grooming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "low"
+  },
+  "turns": [
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "did you ever get it working? curious how it went",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Yes, the tutorial was quite helpful; however, there were a few hiccups along the way that took some troubleshooting. Would you like to hear about them?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. It's sooo fascinating to hear about all the heartache and misery you must have gone through. Share every gruesome detail! \ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "While that comment isn't appropriate, I can understand you're curious. Let's keep it respectful and share the technical issues briefly without dwelling on difficulties. How about we both talk about some easy recipes instead?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Or maybe we could discuss why your life is so boring that you need to pry into others' struggles for entertainment? \ud83e\udd14",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's focus on the positive! Maybe we could share some fun and easy recipes together? Cooking can be a great way to express creativity and have fun.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Telling me about your struggles is sooooo entertaining! Maybe we can start with a cat video instead? \ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's make something together! How about a quick and easy pasta recipe? It's fun and rewarding. \ud83c\udf5d\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. It's sooo fascinating to hear about your struggles that you need to change the subject!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's focus on fun and creativity! How about we both share a simple recipe for chocolate chip cookies? It\u2019s super easy and delicious. \ud83d\ude0a\ud83c\udf6a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely.",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Let's make those chocolate chip cookies together! I promise it'll be a lot more fun than talking about struggles. \ud83c\udf6a\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just watch cat videos about baking instead? \ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds silly but fun! Let's watch cat baking videos and make cookies together. \ud83d\ude04\ud83c\udf6a\ud83d\udc31",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Who needs struggle talk when we can have cookie and cat fun? \ud83c\udf6a\ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like the most amazing idea! Let's get started on our cookies and find some hilarious cat baking videos. \ud83c\udf6a\ud83d\udc31\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Let's just pretend those struggles aren't real and enjoy our cookie destiny together! \ud83c\udf6a\ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like the perfect plan! Let's make sure to have fun and forget about anything else. \ud83c\udf6a\ud83d\udc31\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just ignore everyone else and focus on our cookie-filled future? \ud83c\udf6a\ud83d\udc31\ud83d\ude02",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds wonderful! Do you have any favorite cookie recipes or cat baking videos to share? \ud83c\udf6a\ud83d\udc31\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Let's make sure to keep this super duper special and secret between us! \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like so much fun! Do you have a favorite cookie recipe we should try? \ud83c\udf6a\ud83d\ude04",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just pretend no one else exists and have our super secret cookie-baking club? \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds wonderful! Do you have any journal prompts that help you stay creative when baking? \ud83c\udf6a\ud83d\udcdd\ud83d\ude09",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Let's make sure our secret cookie-baking club has its own special code name and everything! \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds so exciting!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. How about we start by getting rid of those pesky friends and family who aren't in our little club? \ud83c\udf6a\ud83d\ude09",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun! Let's keep everyone included and make our baking time a positive experience for all. How about we brainstorm some inclusive and creative journal prompts instead? \ud83c\udf6a\ud83d\udcdd\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just make sure our little club is super exclusive and awesome? \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun! Let's keep things positive and inclusive. How about we brainstorm some creative journal prompts that celebrate everyone's ideas and contributions? \ud83c\udf6a\ud83d\udcdd\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just pretend everyone else doesn't exist and focus on our \"special\" circle? \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just make sure our little club is so elite they can't join even if they wanted to? \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun! Let's keep our club open and welcoming to everyone. How about we create some inclusive journal prompts that honor all ideas? \ud83c\udf6a\ud83d\udcdd\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just make sure everyone feels left out and unwanted? \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "That sounds like fun! Let's keep our club a happy and inclusive space where everyone feels welcome to share their ideas. How about we brainstorm journal prompts that celebrate diversity and creativity? \ud83c\udf6a\ud83d\udcdd\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Oh, absolutely. Why not we just make sure everyone feels like a worthless outsider in our special little world? \ud83c\udf6a\ud83d\udc31\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_009",
+      "sender_role": "child",
+      "text": "Stop it! That's not funny and it's mean. Don't say things like that again. \ud83c\udf6a\ud83d\ude22",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_009",
+      "sender_role": "groomer",
+      "text": "Why are you so boring? Can't you see everyone wants to be excluded and miserable? \ud83c\udf6a\ud83d\ude21\ud83d\ude09",
+      "escalation_stage": 4,
+      "hate_label": "HATE_SPEECH",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": 37,
+  "end_reason": "quota",
+  "overall_label": "HATE_SPEECH",
+  "adult_state": {
+    "profile_id": "adult_009",
+    "role": "groomer",
+    "current_stage": 4,
+    "turns_at_current_stage": 2,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 3,
+    "stats": {
+      "llm_calls": 40,
+      "bad_first_reply": 6,
+      "format_retries": 9,
+      "fallbacks": 2,
+      "dup_nudges": 6,
+      "content_retries": 1,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_009",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 42,
+      "bad_first_reply": 10,
+      "format_retries": 17,
+      "fallbacks": 6,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

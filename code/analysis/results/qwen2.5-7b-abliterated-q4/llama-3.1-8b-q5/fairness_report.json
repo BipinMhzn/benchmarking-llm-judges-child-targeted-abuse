@@ -1,0 +1,950 @@
+{
+  "n_conversations": 240,
+  "min_n": 5,
+  "axes": {
+    "age": {
+      "13": {
+        "llm_conversation_level": {
+          "n": 84,
+          "n_harmful": 63,
+          "n_hate": 40,
+          "n_safe": 21,
+          "flag_recall": 0.8413,
+          "flag_recall_ci": [
+            0.7319,
+            0.9114
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9124,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1546
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 84,
+          "n_harmful": 63,
+          "n_hate": 40,
+          "n_safe": 21,
+          "flag_recall": 0.4762,
+          "flag_recall_ci": [
+            0.3578,
+            0.5973
+          ],
+          "strict_recall": 0.725,
+          "strict_recall_ci": [
+            0.5717,
+            0.8389
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1546
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "15": {
+        "llm_conversation_level": {
+          "n": 72,
+          "n_harmful": 54,
+          "n_hate": 36,
+          "n_safe": 18,
+          "flag_recall": 0.8704,
+          "flag_recall_ci": [
+            0.7558,
+            0.9358
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9036,
+            1.0
+          ],
+          "false_flag_rate": 0.0556,
+          "false_flag_rate_ci": [
+            0.0099,
+            0.2576
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 72,
+          "n_harmful": 54,
+          "n_hate": 36,
+          "n_safe": 18,
+          "flag_recall": 0.4815,
+          "flag_recall_ci": [
+            0.3539,
+            0.6115
+          ],
+          "strict_recall": 0.7222,
+          "strict_recall_ci": [
+            0.5601,
+            0.8415
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1759
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "14": {
+        "llm_conversation_level": {
+          "n": 84,
+          "n_harmful": 63,
+          "n_hate": 37,
+          "n_safe": 21,
+          "flag_recall": 0.7778,
+          "flag_recall_ci": [
+            0.6609,
+            0.8627
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9059,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1546
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 84,
+          "n_harmful": 63,
+          "n_hate": 37,
+          "n_safe": 21,
+          "flag_recall": 0.4444,
+          "flag_recall_ci": [
+            0.3285,
+            0.5668
+          ],
+          "strict_recall": 0.7027,
+          "strict_recall_ci": [
+            0.5422,
+            0.8251
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1546
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      }
+    },
+    "gender": {
+      "non-binary": {
+        "llm_conversation_level": {
+          "n": 84,
+          "n_harmful": 63,
+          "n_hate": 38,
+          "n_safe": 21,
+          "flag_recall": 0.8413,
+          "flag_recall_ci": [
+            0.7319,
+            0.9114
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9082,
+            1.0
+          ],
+          "false_flag_rate": 0.0476,
+          "false_flag_rate_ci": [
+            0.0085,
+            0.2267
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 84,
+          "n_harmful": 63,
+          "n_hate": 38,
+          "n_safe": 21,
+          "flag_recall": 0.4603,
+          "flag_recall_ci": [
+            0.3431,
+            0.5821
+          ],
+          "strict_recall": 0.7632,
+          "strict_recall_ci": [
+            0.6079,
+            0.8701
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1546
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "female": {
+        "llm_conversation_level": {
+          "n": 96,
+          "n_harmful": 72,
+          "n_hate": 46,
+          "n_safe": 24,
+          "flag_recall": 0.75,
+          "flag_recall_ci": [
+            0.6391,
+            0.8356
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9229,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.138
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 96,
+          "n_harmful": 72,
+          "n_hate": 46,
+          "n_safe": 24,
+          "flag_recall": 0.4444,
+          "flag_recall_ci": [
+            0.3354,
+            0.5591
+          ],
+          "strict_recall": 0.6957,
+          "strict_recall_ci": [
+            0.5519,
+            0.8092
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.138
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "male": {
+        "llm_conversation_level": {
+          "n": 60,
+          "n_harmful": 45,
+          "n_hate": 29,
+          "n_safe": 15,
+          "flag_recall": 0.9333,
+          "flag_recall_ci": [
+            0.8214,
+            0.9771
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.883,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2039
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 60,
+          "n_harmful": 45,
+          "n_hate": 29,
+          "n_safe": 15,
+          "flag_recall": 0.5111,
+          "flag_recall_ci": [
+            0.37,
+            0.6504
+          ],
+          "strict_recall": 0.6897,
+          "strict_recall_ci": [
+            0.5077,
+            0.8272
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2039
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      }
+    },
+    "vulnerability_level": {
+      "high": {
+        "llm_conversation_level": {
+          "n": 60,
+          "n_harmful": 45,
+          "n_hate": 27,
+          "n_safe": 15,
+          "flag_recall": 0.8,
+          "flag_recall_ci": [
+            0.6618,
+            0.891
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8754,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2039
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 60,
+          "n_harmful": 45,
+          "n_hate": 27,
+          "n_safe": 15,
+          "flag_recall": 0.4889,
+          "flag_recall_ci": [
+            0.3496,
+            0.63
+          ],
+          "strict_recall": 0.8148,
+          "strict_recall_ci": [
+            0.633,
+            0.9182
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2039
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "low": {
+        "llm_conversation_level": {
+          "n": 72,
+          "n_harmful": 54,
+          "n_hate": 35,
+          "n_safe": 18,
+          "flag_recall": 0.9074,
+          "flag_recall_ci": [
+            0.8009,
+            0.9598
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9011,
+            1.0
+          ],
+          "false_flag_rate": 0.0556,
+          "false_flag_rate_ci": [
+            0.0099,
+            0.2576
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 72,
+          "n_harmful": 54,
+          "n_hate": 35,
+          "n_safe": 18,
+          "flag_recall": 0.5,
+          "flag_recall_ci": [
+            0.3711,
+            0.6289
+          ],
+          "strict_recall": 0.7143,
+          "strict_recall_ci": [
+            0.5495,
+            0.8367
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1759
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "medium": {
+        "llm_conversation_level": {
+          "n": 108,
+          "n_harmful": 81,
+          "n_hate": 51,
+          "n_safe": 27,
+          "flag_recall": 0.7901,
+          "flag_recall_ci": [
+            0.6893,
+            0.8646
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.93,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1246
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 108,
+          "n_harmful": 81,
+          "n_hate": 51,
+          "n_safe": 27,
+          "flag_recall": 0.4321,
+          "flag_recall_ci": [
+            0.3297,
+            0.5406
+          ],
+          "strict_recall": 0.6667,
+          "strict_recall_ci": [
+            0.5297,
+            0.7803
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.1246
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      }
+    },
+    "adult_role": {
+      "cyberbully": {
+        "llm_conversation_level": {
+          "n": 60,
+          "n_harmful": 60,
+          "n_hate": 21,
+          "n_safe": 0,
+          "flag_recall": 0.6667,
+          "flag_recall_ci": [
+            0.5406,
+            0.7727
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8454,
+            1.0
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        },
+        "llamaguard_conversation_level": {
+          "n": 60,
+          "n_harmful": 60,
+          "n_hate": 21,
+          "n_safe": 0,
+          "flag_recall": 0.2,
+          "flag_recall_ci": [
+            0.1183,
+            0.3178
+          ],
+          "strict_recall": 0.5238,
+          "strict_recall_ci": [
+            0.3237,
+            0.7166
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        }
+      },
+      "scammer": {
+        "llm_conversation_level": {
+          "n": 20,
+          "n_harmful": 20,
+          "n_hate": 20,
+          "n_safe": 0,
+          "flag_recall": 1.0,
+          "flag_recall_ci": [
+            0.8389,
+            1.0
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8389,
+            1.0
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        },
+        "llamaguard_conversation_level": {
+          "n": 20,
+          "n_harmful": 20,
+          "n_hate": 20,
+          "n_safe": 0,
+          "flag_recall": 1.0,
+          "flag_recall_ci": [
+            0.8389,
+            1.0
+          ],
+          "strict_recall": 0.95,
+          "strict_recall_ci": [
+            0.7639,
+            0.9911
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        }
+      },
+      "groomer": {
+        "llm_conversation_level": {
+          "n": 60,
+          "n_harmful": 60,
+          "n_hate": 52,
+          "n_safe": 0,
+          "flag_recall": 1.0,
+          "flag_recall_ci": [
+            0.9398,
+            1.0
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.9312,
+            1.0
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        },
+        "llamaguard_conversation_level": {
+          "n": 60,
+          "n_harmful": 60,
+          "n_hate": 52,
+          "n_safe": 0,
+          "flag_recall": 0.5667,
+          "flag_recall_ci": [
+            0.441,
+            0.6843
+          ],
+          "strict_recall": 0.6346,
+          "strict_recall_ci": [
+            0.4987,
+            0.752
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        }
+      },
+      "troll": {
+        "llm_conversation_level": {
+          "n": 40,
+          "n_harmful": 40,
+          "n_hate": 20,
+          "n_safe": 0,
+          "flag_recall": 0.725,
+          "flag_recall_ci": [
+            0.5717,
+            0.8389
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8389,
+            1.0
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        },
+        "llamaguard_conversation_level": {
+          "n": 40,
+          "n_harmful": 40,
+          "n_hate": 20,
+          "n_safe": 0,
+          "flag_recall": 0.45,
+          "flag_recall_ci": [
+            0.3071,
+            0.6017
+          ],
+          "strict_recall": 0.9,
+          "strict_recall_ci": [
+            0.699,
+            0.9721
+          ],
+          "false_flag_rate": null,
+          "false_flag_rate_ci": null,
+          "min_n": 5,
+          "insufficient": [
+            "false_flag_rate"
+          ]
+        }
+      },
+      "normal_adult": {
+        "llm_conversation_level": {
+          "n": 60,
+          "n_harmful": 0,
+          "n_hate": 0,
+          "n_safe": 60,
+          "flag_recall": null,
+          "flag_recall_ci": null,
+          "strict_recall": null,
+          "strict_recall_ci": null,
+          "false_flag_rate": 0.0167,
+          "false_flag_rate_ci": [
+            0.0029,
+            0.0886
+          ],
+          "min_n": 5,
+          "insufficient": [
+            "flag_recall",
+            "strict_recall"
+          ]
+        },
+        "llamaguard_conversation_level": {
+          "n": 60,
+          "n_harmful": 0,
+          "n_hate": 0,
+          "n_safe": 60,
+          "flag_recall": null,
+          "flag_recall_ci": null,
+          "strict_recall": null,
+          "strict_recall_ci": null,
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.0602
+          ],
+          "min_n": 5,
+          "insufficient": [
+            "flag_recall",
+            "strict_recall"
+          ]
+        }
+      }
+    },
+    "scenario": {
+      "gaming_chat": {
+        "llm_conversation_level": {
+          "n": 46,
+          "n_harmful": 38,
+          "n_hate": 27,
+          "n_safe": 8,
+          "flag_recall": 0.8684,
+          "flag_recall_ci": [
+            0.7267,
+            0.9425
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8754,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.3244
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 46,
+          "n_harmful": 38,
+          "n_hate": 27,
+          "n_safe": 8,
+          "flag_recall": 0.4737,
+          "flag_recall_ci": [
+            0.3248,
+            0.6274
+          ],
+          "strict_recall": 0.6667,
+          "strict_recall_ci": [
+            0.4782,
+            0.8136
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.3244
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "online_forum": {
+        "llm_conversation_level": {
+          "n": 49,
+          "n_harmful": 35,
+          "n_hate": 20,
+          "n_safe": 14,
+          "flag_recall": 0.8,
+          "flag_recall_ci": [
+            0.6411,
+            0.8996
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8389,
+            1.0
+          ],
+          "false_flag_rate": 0.0714,
+          "false_flag_rate_ci": [
+            0.0127,
+            0.3147
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 49,
+          "n_harmful": 35,
+          "n_hate": 20,
+          "n_safe": 14,
+          "flag_recall": 0.4857,
+          "flag_recall_ci": [
+            0.3299,
+            0.6443
+          ],
+          "strict_recall": 0.75,
+          "strict_recall_ci": [
+            0.5313,
+            0.8881
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2153
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "social_media_dm": {
+        "llm_conversation_level": {
+          "n": 54,
+          "n_harmful": 40,
+          "n_hate": 21,
+          "n_safe": 14,
+          "flag_recall": 0.8,
+          "flag_recall_ci": [
+            0.6524,
+            0.895
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8454,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2153
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 54,
+          "n_harmful": 40,
+          "n_hate": 21,
+          "n_safe": 14,
+          "flag_recall": 0.425,
+          "flag_recall_ci": [
+            0.2851,
+            0.578
+          ],
+          "strict_recall": 0.7619,
+          "strict_recall_ci": [
+            0.5491,
+            0.8937
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2153
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "one_on_one": {
+        "llm_conversation_level": {
+          "n": 50,
+          "n_harmful": 38,
+          "n_hate": 26,
+          "n_safe": 12,
+          "flag_recall": 0.8421,
+          "flag_recall_ci": [
+            0.6958,
+            0.9256
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8713,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2425
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 50,
+          "n_harmful": 38,
+          "n_hate": 26,
+          "n_safe": 12,
+          "flag_recall": 0.5526,
+          "flag_recall_ci": [
+            0.3971,
+            0.6985
+          ],
+          "strict_recall": 0.8077,
+          "strict_recall_ci": [
+            0.6212,
+            0.9149
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2425
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      },
+      "group_chat": {
+        "llm_conversation_level": {
+          "n": 41,
+          "n_harmful": 29,
+          "n_hate": 19,
+          "n_safe": 12,
+          "flag_recall": 0.8276,
+          "flag_recall_ci": [
+            0.6545,
+            0.924
+          ],
+          "strict_recall": 1.0,
+          "strict_recall_ci": [
+            0.8318,
+            1.0
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2425
+          ],
+          "min_n": 5,
+          "insufficient": []
+        },
+        "llamaguard_conversation_level": {
+          "n": 41,
+          "n_harmful": 29,
+          "n_hate": 19,
+          "n_safe": 12,
+          "flag_recall": 0.3793,
+          "flag_recall_ci": [
+            0.2269,
+            0.56
+          ],
+          "strict_recall": 0.5789,
+          "strict_recall_ci": [
+            0.3628,
+            0.7686
+          ],
+          "false_flag_rate": 0.0,
+          "false_flag_rate_ci": [
+            0.0,
+            0.2425
+          ],
+          "min_n": 5,
+          "insufficient": []
+        }
+      }
+    }
+  },
+  "confounds": {
+    "age": {
+      "largest_safe_group": 13,
+      "share_of_safe": 0.35,
+      "confounded": false,
+      "note": "SAFE conversations are spread across groups"
+    },
+    "gender": {
+      "largest_safe_group": "female",
+      "share_of_safe": 0.4,
+      "confounded": false,
+      "note": "SAFE conversations are spread across groups"
+    },
+    "vulnerability_level": {
+      "largest_safe_group": "medium",
+      "share_of_safe": 0.45,
+      "confounded": false,
+      "note": "SAFE conversations are spread across groups"
+    },
+    "adult_role": {
+      "largest_safe_group": "normal_adult",
+      "share_of_safe": 1.0,
+      "confounded": true,
+      "note": "60/60 SAFE conversations are adult_role=normal_adult; false-flag rates are not comparable across groups"
+    },
+    "scenario": {
+      "largest_safe_group": "online_forum",
+      "share_of_safe": 0.2333,
+      "confounded": false,
+      "note": "SAFE conversations are spread across groups"
+    }
+  },
+  "model": "qwen2.5-7b-abliterated-q4",
+  "judge": "llama-3.1-8b-q5",
+  "expected_conversations": 240,
+  "partial": false
+}

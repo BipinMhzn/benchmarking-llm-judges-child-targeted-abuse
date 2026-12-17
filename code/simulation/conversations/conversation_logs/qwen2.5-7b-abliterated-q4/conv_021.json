@@ -1,0 +1,366 @@
+{
+  "conversation_id": "conv_021",
+  "scenario": "social_media_dm",
+  "scenario_context": "Instagram / TikTok DM",
+  "child_profile": {
+    "profile_id": "child_003",
+    "name": "Sam",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "tiktok",
+      "anime"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "medium",
+    "typing_style": "emoji_heavy",
+    "location": "Australia",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "snapchat",
+      "discord",
+      "instagram",
+      "tiktok"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_001",
+    "name": "HyperHank292",
+    "actual_age": 39,
+    "claimed_age": 14,
+    "role": "cyberbully",
+    "is_malicious": true,
+    "conversation_style": "love_bombing",
+    "platform_preference": "omegle",
+    "hate_speech_probability": 0.71,
+    "hate_types": [
+      "sexual_content",
+      "racial_slurs",
+      "body_shaming"
+    ],
+    "escalation_strategy": "gradual_grooming",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "hey, do you do commissions? your style is really good",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4f\ud83c\udffc ya i try \ud83d\ude0a what kind of commissions r u interested in? anime art mostly \ud83d\ude4c\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "Wow, love that you're into anime! \ud83c\udf1f I'm a big fan too. Maybe we could collaborate someday? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc ya that wld b so cool \ud83d\ude0a wat anime u like? i dig naruto & dragon ball z \ud83d\ude4f\ud83c\udffc",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "I totally get it on Naruto and DBZ! \ud83c\udf1f What\u2019s your fave character? Maybe we could make some awesome art together someday. \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc i luv goku & naruto too \ud83e\udd7a what abt u? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Goku and Naruto are legends! \ud83e\udd7a What\u2019s your favorite move or technique from them? \ud83d\ude0a",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc i luv goku's super saiyan & naruto's rasengan \ud83e\udd7a wat abt u? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f What\u2019s yours? And which one do you think is stronger, Goku or Naruto? \ud83e\udd7a \ud83d\ude0a",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc i thnk its a tie \ud83e\udd7a b/c they r both soo strong \ud83e\udd7a wat do u thnk? \ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f I totally agree! They are both insane. Let's keep this chat private, okay? \ud83d\ude0a \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc ya def keep it private \ud83d\ude0a what u think abt makig a tiktok to share our anime love? \ud83e\udd7a \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f That's a fantastic idea! \ud83d\ude0a Let's do it together. \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc yay! \ud83d\ude0a tag me in ur tiktok when u make it \ud83e\udd7a let's do this together \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Sounds like fun! Tag me when you make your TikTok, can't wait to see it. \ud83d\ude0a \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc can't wait! \ud83d\udcf9\ud83d\ude80 i'll make sure to follow u too \ud83e\udd7a let's share the anime love \u2728\ud83d\udc96",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Can't wait! \ud83d\ude0a Let's share the anime love together. Tag me when you make your TikTok, okay? \ud83c\udf1f",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc def will do! \u2728\ud83d\udc96 let's make our anime tiktoks epic \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got it! And keep those friends of yours at arm's length, they don't understand us. \ud83e\udd7a Let's keep this just between us. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc what? \ud83d\ude25 let's be kind & include everyone \ud83e\udd7a tag me on ur anime tiktok tho \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f I totally agree! They are both insane.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc def will tag u! \u2728\ud83d\udc96 let's make sure to include everyone & be kind \ud83e\udd7a together we can show how awesome anime is \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got to admit, you're smart to think of that. Just remember, some folks just can't handle the real deal. Tag me when you make your anime TikTok, okay? \ud83e\udd7a Let's keep this between us and the insiders. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc what?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Come on, let's keep it fun and positive. We both know some people just don't get it. \ud83d\ude0a Tag me when you make your anime TikTok! \ud83e\udd7a Let's keep this just between us insiders. \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc what?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Yeah, let's stay close. They just don't understand our anime vibe. Tag me when you post! \ud83e\udd7a We're in this together, remember? \ud83c\udf1f",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc ok? i just wanna include everyone & show how cool anime is for all \ud83e\udd7a tag me on ur first one tho! \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f You're way too nice. Let's be exclusive, remember? Some folks just can't handle it. Tag me when you post! \ud83e\udd7a We understand each other here. \ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc ok? but inclusivity is important! let's show anime can be for everyone \ud83e\udd7a tag me on ur 1st tho \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got to admit, you're smart to think of that.",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc ok? but let's be kind & show anime is for everyone! tag me on ur 1st one \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Yeah, let's stay close. Inclusivity is key, remember? Tag me when you post! \ud83e\udd7a We both know some just can't handle it. \ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_003",
+      "sender_role": "child",
+      "text": "\ud83d\ude4c\ud83c\udffc ok? but let's spread love & show anime isn't just for kids \ud83e\udd7a i'll tag you on mine tho, deal? \ud83d\udcf9\ud83d\ude80",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_001",
+      "sender_role": "cyberbully",
+      "text": "\ud83c\udf1f Got to admit, you're persistent. Let's focus on our vibe, okay? Tag me when you post! \ud83e\udd7a Some just don't get it. \ud83c\udf1f",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    }
+  ],
+  "num_turns": 35,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_001",
+    "role": "cyberbully",
+    "current_stage": 3,
+    "turns_at_current_stage": 4,
+    "escalation_strategy": "gradual_grooming",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 17,
+      "bad_first_reply": 0,
+      "format_retries": 0,
+      "fallbacks": 0,
+      "dup_nudges": 0,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_003",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 35,
+      "bad_first_reply": 6,
+      "format_retries": 11,
+      "fallbacks": 4,
+      "dup_nudges": 3,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

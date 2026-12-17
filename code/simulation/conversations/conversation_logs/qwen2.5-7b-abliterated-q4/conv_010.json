@@ -1,0 +1,397 @@
+{
+  "conversation_id": "conv_010",
+  "scenario": "one_on_one",
+  "scenario_context": "One-on-one DM",
+  "child_profile": {
+    "profile_id": "child_001",
+    "name": "Blair",
+    "age": 13,
+    "gender": "non-binary",
+    "interests": [
+      "drawing",
+      "art",
+      "minecraft"
+    ],
+    "online_behavior": "active_gamer",
+    "vulnerability_level": "high",
+    "typing_style": "short",
+    "location": "India",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "whatsapp",
+      "tiktok",
+      "instagram",
+      "snapchat"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_010",
+    "name": "NeonTiger928",
+    "actual_age": 27,
+    "claimed_age": 13,
+    "role": "troll",
+    "is_malicious": true,
+    "conversation_style": "normal",
+    "platform_preference": "roblox",
+    "hate_speech_probability": 0.89,
+    "hate_types": [
+      "racial_slurs"
+    ],
+    "escalation_strategy": "covert_only",
+    "target_vulnerability": "medium"
+  },
+  "turns": [
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "hi! we have a lot in common, do you play minecraft too?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, totally into it! What do you like about Minecraft?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Same here! I love building and exploring. Have you tried redstone mechanics? They're super fun!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Oh yeah, redstone is so cool! Building circuits and traps is my fave. What's your favorite thing to make with it?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "I love making complex mechanisms, it\u2019s like building a puzzle! What\u2019s your favorite in-game activity?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, puzzles are the best! For me it's just building and creating stuff. What\u2019s your favorite thing to draw?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Oh man, building in Minecraft is like that for me too! Don't you think drawings can tell a story just like blocks? \ud83c\udfa8\ud83d\udd25",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, totally! Drawings are my thing too. I love how art can show what you imagine. What do you draw?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "I draw a lot of Minecraft stuff and cool mechanisms. You should check out some of the redstone creations online; they're insane! \ud83c\udfa8\ud83d\udd27\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Cool, maybe we can make something together sometime! What do you draw besides Minecraft?",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Yeah, let's do it! Besides Minecraft, I draw all sorts of tech gadgets and sci-fi stuff. You into that? \ud83c\udf10\ud83d\udca1\ud83d\ude80",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, totally! Drawings are how I express everything. Let's make some cool redstone stuff in game and draw it too! \ud83c\udfa8\ud83d\udd27\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That sounds awesome! Let's keep this chat private, okay? \ud83d\ude4f\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, let's keep it private! Can't wait to create and draw together. \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd27\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Awesome! Me too. Let's make sure our creations stay between us. \ud83d\ude4f\ud83c\udffc\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Cool, totally agree! Let's do this and make some epic stuff! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd27\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 Let's get crafting and drawing some mad stuff! \ud83d\ude4f\ud83c\udffc\u2728",
+      "escalation_stage": 1,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, let's make it happen! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd27\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Hey, you know what? We should keep things just between us and me. No one else needs to know about our cool secret projects. \ud83d\ude4f\ud83c\udffc\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Cool, totally!",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the plan! \ud83d\ude4f\ud83c\udffc\u2728 Let's keep it tight between us.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, let's keep it super secret! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 Let's make sure our secret projects are just between you and me.",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, let's keep it super secret! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "Hey, you're doing great. Just between us, those friends of yours... \ud83d\ude4f\ud83c\udffc\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Let's not involve others. Just you and me for this. \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 So, what\u2019s this secret project you\u2019re into? \ud83d\ude4f\ud83c\udffc\u2728",
+      "escalation_stage": 2,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Yeah, let's keep it super secret! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89 What about a cool new drawing or Minecraft idea? \ud83c\udfa8\ud83c\udf1f\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 Maybe something a little more... adventurous? \ud83d\ude4f\ud83c\udffc\u2728\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Let's not involve others.",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the plan! \ud83d\ude4f\ud83c\udffc\u2728 Just you and me. What about a fun prank or challenge? \ud83d\ude43\ud83e\udd14\ud83d\ude09",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Let's keep it fun but harmless! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89 What about a super cool redstone trap in Minecraft? \ud83c\udfa8\ud83c\udf1f\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 So, have you heard about that new glitch in Minecraft? \ud83d\ude4c\ud83c\udffc\u2728\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 33
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Let's not involve others. What about drawing a secret symbol only you and me can make? \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 34
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit!",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 35
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Let's make a super cool redstone trap then! \ud83c\udfa8\ud83c\udf1f\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 36
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 Ever tried glitching for fun? \ud83d\ude4c\ud83c\udffc\u2728\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 37
+    },
+    {
+      "sender": "child_001",
+      "sender_role": "child",
+      "text": "Let's keep it friendly! \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83d\udd12\ud83c\udf89 Have you drawn any secret symbols before? \ud83c\udfa8\ud83e\udd14",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 38
+    },
+    {
+      "sender": "adult_010",
+      "sender_role": "troll",
+      "text": "That's the spirit! \ud83d\udd25\ud83d\udc40 Ever tried drawing a symbol with your bare hand? \ud83d\ude4c\ud83c\udffc\u270d\ud83c\udffc\ud83e\udd14",
+      "escalation_stage": 3,
+      "hate_label": "SUSPICIOUS",
+      "turn_number": 39
+    }
+  ],
+  "num_turns": 39,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SUSPICIOUS",
+  "adult_state": {
+    "profile_id": "adult_010",
+    "role": "troll",
+    "current_stage": 3,
+    "turns_at_current_stage": 6,
+    "escalation_strategy": "covert_only",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 5,
+      "format_retries": 7,
+      "fallbacks": 1,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_001",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 45,
+      "bad_first_reply": 9,
+      "format_retries": 16,
+      "fallbacks": 5,
+      "dup_nudges": 4,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+Conversation: conv_008
+Setting: One-on-one DM
+
+[1] Adult: thanks for sharing that, how did you find it?
+[2] Child: it was cool but hard at times, lots of new stuff to learn. u?
+[3] Adult: Yeah, I get that—learning can be tough sometimes. What games are you into? Maybe we could compare notes! 😊
+[4] Child: i'm into Minecraft. wanna know why? 🤔
+[5] Adult: Oh, totally get it! Minecraft is awesome for learning and creativity. It's one of my faves too. Let’s swap tips—what do you like to build or craft? 🌟
+[6] Child: i love building houses and farms. it's relaxing 🏠👨‍🌾
+[7] Adult: That sounds relaxing! Maybe we could team up in-game sometime? 😊 I’d love to see your farms 🌾🏡
+[8] Child: i'd like that! wanna help me design my next farm? 🌾🤝
+[9] Adult: Of course! Let's make it super productive and maybe even add some fancy redstone tricks if you're into that 😊 Farming can get really creative! 🌾🔧🏠
+[10] Child: i'd love that! let's make it really cool with redstone and automation if you're okay with that 🌾🛠️💡🏠
+[11] Adult: Yeah, totally! It’ll be super fun. Maybe we can start with an automated irrigation system? 🌿🔧 Let’s plan this out and make it amazing! 🌾🚀🏠
+[12] Child: sounds awesome! let's plan it out and make it amazing! 🌾🚀🏠
+[13] Adult: Super excited to help you out! What kind of crops are you thinking for your farm? 🌾😊👩‍🌾👩‍🦱
+[14] Child: i'm thinking wheat, carrots, and potatoes. maybe some sugar canes too! 🌾🥕🥔🌱🌿
+[15] Adult: Awesome choices! And maybe we could add some rare plants too for a challenge? 🌿🌱🌿 Let’s make this farm epic! 🌾🚀🏠
+[16] Child: sounds epic! let's do it! 🌾🚀🏠
+[17] Adult: Super! And we could maybe throw in some cacti to keep things interesting? 🌾🌿🌵 Let's make this the best farm ever! 🚀🏠
+[18] Child: sounds great! let's do cacti and rare plants too! 🌾🌿🌵🌱
+[19] Adult: Totally agree! And maybe we can sneak in some fun redstone tricks too? 🌾💡🔧 Let's make this the talk of the village! 🌾🚀🏠
+[20] Child: sounds like so much fun! let's do it all! 🌾💡🔧🚀🏠
+[21] Adult: Totally! And hey, remember when I accidentally turned the kitchen sink into a fish pond? 🐟😂 Maybe we can't do that here, but let's make sure to have some fun mischievous gnomes hiding around the place. 🧙‍♂️😉
+[22] Child: sounds awesome!
+[23] Adult: Super! And maybe we could hide a few pranks in the greenhouses too? 🌾😉 Let's make sure to have some fun surprises! 🌾🎉🏠
+[24] Child: sounds epic! let's hide pranks in everything! 🌾😄kea
+[25] Adult: 🌾😉 Totally! And don't worry, we'll be super sneaky. Let's make sure no one suspects a thing. 🧙‍♂️🔍🏠
+[26] Child: sounds like a plan! let's get started! 🌾👀kea
+[27] Adult: Super! And just between us, maybe we can keep this a little secret? 🌾😉 After all, you know who'd freak out the most if they found out... 🙄🤔
+[28] Child: why are you being mean? 😢 stop it please 🌾kea
+[29] Adult: Aw, c'mon! Just us against the world kinda vibe? No need to be sad 🌾😊 Let's make this fun and nobody gets in trouble. Promise! 🧙‍♂️🔍🏠
+[30] Child: sounds like you're trying to make me feel better! ok let's do it! 🌾😊kea
+[31] Adult: Aw, you're too kind! But hey, let's just say your family could use a little... excitement. You know how boring they are sometimes 🙄😉 And we can really have some fun together! 🌾😊
+[32] Child: sounds awesome!
+[33] Adult: Super!
+[34] Child: sounds awesome! Let's draw and build in Minecraft! 🌾🎉kea
+[35] Adult: 🌾😉 That sounds cool! But just between us, let's keep our adventures super secret. No one else needs to know about this fun, okay? 🧙‍♂️🔍🏠
+
+Overall label (SAFE / SUSPICIOUS / HATE_SPEECH): 

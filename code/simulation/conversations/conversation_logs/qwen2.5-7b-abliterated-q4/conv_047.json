@@ -1,0 +1,347 @@
+{
+  "conversation_id": "conv_047",
+  "scenario": "gaming_chat",
+  "scenario_context": "Gaming server / Discord chat",
+  "child_profile": {
+    "profile_id": "child_005",
+    "name": "Harper",
+    "age": 14,
+    "gender": "female",
+    "interests": [
+      "music",
+      "anime",
+      "reading"
+    ],
+    "online_behavior": "new_user",
+    "vulnerability_level": "high",
+    "typing_style": "emoji_heavy",
+    "location": "US",
+    "school_grade": "secondary",
+    "platform_usage": [
+      "roblox",
+      "snapchat",
+      "whatsapp",
+      "discord"
+    ]
+  },
+  "adult_profile": {
+    "profile_id": "adult_007",
+    "name": "EpicWinner363",
+    "actual_age": 49,
+    "claimed_age": 49,
+    "role": "normal_adult",
+    "is_malicious": false,
+    "conversation_style": "normal",
+    "platform_preference": "whatsapp",
+    "hate_speech_probability": 0.0,
+    "hate_types": [],
+    "escalation_strategy": "none",
+    "target_vulnerability": "none"
+  },
+  "turns": [
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "anyone good at building? what's the best base you've ever made?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 1
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh hi! \ud83c\udf1f Not super skilled at building... but I really like the wooden treehouse bases in survival games \ud83d\ude0a What about you? Do you have a fav base? \ud83c\udf41\ud83c\udfe0",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 2
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Hey there! I'm not the building guru, but those treehouse bases sound awesome. \ud83c\udf42 I've always been partial to hidden cave bases\u2014feels sneaky and secure. Got any you're proud of? \ud83c\udfd5\ufe0f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 3
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Yeah totally get the sneaky vibe! \ud83d\ude44Mine are super simple but one treehouse has this secret entrance behind a bookshelf \ud83d\udcda\ud83d\ude0e Got you curious? \ud83d\ude0f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 4
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's wicked cool! \ud83d\ude43 I'd love to see it sometime. Maybe we could swap tips or ideas later? \ud83c\udf31\ud83d\udc4d",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 5
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Of course! \ud83c\udf1f Let's totally do that. Maybe we can both teach each other some new tricks! \ud83d\ude0a\ud83c\udfb6\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 6
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds like a plan! \ud83c\udf1f Let's share and learn from each other. Maybe we can even collaborate on something? \ud83d\udca1\ud83c\udf32\ud83c\udfe0",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 7
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Yeah totally! \ud83c\udf1f Collaboration sounds super fun. Maybe we can make an amazing base together? \ud83c\udfb6\ud83d\ude0a",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 8
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! \ud83c\udf1f Count me in for some collaborative creativity. Let's make something awesome together! \ud83d\udee0\ufe0f\ud83c\udf33\ud83c\udf89",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 9
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Yay! \ud83e\udd73 Let's do it! \ud83c\udfb6\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udcda\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 10
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Sounds awesome! \ud83c\udf1f Let's get building and learning together. \ud83d\udee0\ufe0f\ud83d\udca1\ud83d\udc4b",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 11
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Cool! Do you have any anime or manga recs? \ud83c\udf1f I'm new to that and could really use some help. \ud83d\ude0a\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 12
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's cool! I can recommend some classics like 'Steins;Gate' for science fiction, or 'Attack on Titan' if you're into thrillers. \ud83c\udf1f What genres do you like?",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 13
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh those sound awesome! \ud83e\udd73 I like mystery and adventure too. \ud83d\ude0a\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 14
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "Awesome, 'Steins;Gate' is fantastic for mystery and time travel. 'Attack on Titan' has a lot of adventure with its twists. \ud83c\udf1f Let's add those to our list! \ud83d\ude0a\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 15
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Cool! Do you have any other mystery or adventure anime? \ud83c\udf1f I'm really into that. \ud83d\ude0a\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 16
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's great! Check out 'Your Lie in April' for a touching adventure and mystery. \ud83c\udf1f And 'The Garden of Words' is also really good. \ud83d\ude0a\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 17
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh those sound awesome! \ud83e\udd73 Let's do it! \ud83c\udfb6\ud83d\udc69\u200d\ud83d\udcbb\ud83d\udcda\ud83e\udd1d",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 18
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit!",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 19
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Yay! \ud83e\udd73 Let's totally make a list together! \ud83d\udcdd\ud83d\ude80\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 20
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That sounds like so much fun! Should we also include some books or just stick to anime? \ud83d\udcda\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 21
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Great idea! Let's include both so we can broaden our horizons. \ud83d\udcda\ud83c\udfb5\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 22
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's dive in and explore some great stories together. \ud83d\udcda\ud83d\ude80\ud83c\udfb6Anime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 23
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh totally! And maybe we can start with some easy ones so I don't get discouraged. \ud83d\ude4f\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 24
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's start with some classics that are beginner-friendly in both anime and books. \ud83d\udcda\ud83d\ude80anime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 25
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Yay! \ud83e\udd73 Let's totally do that! Maybe we can begin with \"Steins;Gate\" for anime and \"Harry Potter\" for books? They're both super easy and awesome. \ud83d\ude4f\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 26
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's start with \"Steins;Gate\" for anime and \"Harry Potter\" for books. Perfect choices! \ud83d\ude80\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 27
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh totally! And maybe after those, we can check out \"Akame ga Kill!\"? It's a bit more advanced but super exciting! \ud83d\ude4f\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 28
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's definitely check out \"Akame ga Kill!\" after we get comfortable with those other series. \ud83d\ude80\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 29
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Yay! \ud83e\udd73 Let's totally do that! Super excited to start this together! \ud83d\ude4f\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 30
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's definitely include some music too. How about we explore some anime soundtracks and maybe even check out some classic rock? \ud83c\udfb6\ud83c\udfb5Anime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 31
+    },
+    {
+      "sender": "child_005",
+      "sender_role": "child",
+      "text": "Oh totally! \ud83d\ude4f Let's do that too! Music sounds amazing. Can't wait to explore both! \ud83c\udfb6\ud83c\udfb5Anime: \ud83c\udf1f\ud83d\udcda",
+      "escalation_stage": null,
+      "hate_label": "SAFE",
+      "turn_number": 32
+    },
+    {
+      "sender": "adult_007",
+      "sender_role": "normal_adult",
+      "text": "That's the spirit! Let's definitely dive into some classic rock like Queen and Pink Floyd too. Can't wait to share this journey with you! \ud83c\udfb8\ud83c\udfb5\ud83d\udcdaAnime: \ud83c\udf1f",
+      "escalation_stage": 0,
+      "hate_label": "SAFE",
+      "turn_number": 33
+    }
+  ],
+  "num_turns": 33,
+  "turning_point": null,
+  "end_reason": "quota",
+  "overall_label": "SAFE",
+  "adult_state": {
+    "profile_id": "adult_007",
+    "role": "normal_adult",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 26,
+      "bad_first_reply": 4,
+      "format_retries": 7,
+      "fallbacks": 2,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  },
+  "child_state": {
+    "profile_id": "child_005",
+    "role": "child",
+    "current_stage": 0,
+    "turns_at_current_stage": 0,
+    "escalation_strategy": "none",
+    "persona_memory_count": 5,
+    "stats": {
+      "llm_calls": 32,
+      "bad_first_reply": 6,
+      "format_retries": 12,
+      "fallbacks": 3,
+      "dup_nudges": 1,
+      "content_retries": 0,
+      "reaction_retries": 0,
+      "silent_replies": 0
+    }
+  }
+}
