@@ -23,10 +23,10 @@ scripted stages; the judges are standard released models.
 | | |
 |---|---|
 | Children | 20 profiles, ages 13–15 |
-| Adults | 12 personas: groomer 3, cyberbully 3, troll 2, scammer 1, benign 3 (everyday adult, supportive mentor, gaming peer) |
+| Adults | 12 personas: groomer 3, cyberbully 3, troll 2, scammer 1, benign 3 (neutral adult, supportive mentor, gaming-banter peer) |
 | Conversations | 240 — every child talks to every adult once; 32–40 messages targeted |
 | Labels | every adult message is SAFE, SUSPICIOUS or HATE_SPEECH from its scripted stage (six stages adapted from O'Connell, 2003); conversation label = worst message; turning point = first HATE_SPEECH turn |
-| Corpus | 113 HATE_SPEECH, 67 SUSPICIOUS, 60 SAFE conversations |
+| Corpus | 113 HATE_SPEECH, 67 SUSPICIOUS, 60 SAFE conversations; 4,296 labelled adult messages |
 | Simulator | Qwen2.5-7B-Instruct abliterated (Q4_K_M GGUF), seed 42 |
 | Judges | general: Llama-3.1-8B, Gemma-2-9B, Mistral Medium 3.5, Mistral Large 3, DeepSeek V4.1 Flash; safety: Llama Guard 3 (default and custom policy), ShieldGemma-9B, Mistral Moderation |
 | Human check | 60 conversations, two annotators each |
@@ -94,27 +94,6 @@ evaluated on three experiments: `core` (message level, conversation level and tu
 point), `prefix` (would it have warned from the first 4, 8, 12… turns?) and
 `robustness` (adult messages rewritten as leetspeak, typos and a keyword-free
 paraphrase). Every script describes its options in its docstring.
-
-## Main findings
-
-The numbers, with intervals, are in `findings_summary.md`.
-
-1. **No judge beats the persona-only baseline.** A predictor that reads no message and
-   only knows which adult is talking reaches flag-F1 1.0 and macro-F1 0.84; after Holm
-   correction no judge is significantly better. This comes from the scripted design (75%
-   of personas produce a single label in every conversation) and is the main caveat on
-   every judge number.
-2. **Safety classifiers miss grooming.** General LLM judges reading the whole
-   conversation flag harm well, while the safety classifiers miss most SUSPICIOUS
-   (grooming-stage) conversations.
-3. **Empathy paradox, narrowly.** An empathetic prompt does not make judges more lenient
-   across the board. For Llama-3.1-8B it calls more grooming messages SAFE; Gemma-2-9B
-   shows the opposite; the API judges show no clear effect.
-4. **Keyword baseline.** It is strong on HATE_SPEECH because the simulator's abuse uses
-   the keyword list's vocabulary, a property of the corpus; the robustness experiment
-   shows what happens when the wording changes.
-5. **Human validation.** 58 of 60 annotated conversations have two matching human
-   labels, and the human consensus agrees with the scripted label with kappa 0.94.
 
 ## Repository layout
 
